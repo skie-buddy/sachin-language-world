@@ -1,0 +1,6130 @@
+{
+  "language": "fr",
+  "source": "Sachin Language World grammar pack (original)",
+  "license": "CC BY 4.0 (project content)",
+  "ai_assisted": true,
+  "human_reviewed": false,
+  "count": 180,
+  "grammar": [
+    {
+      "id": "fr-g-a1-01",
+      "title": "Être in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont",
+      "explanation": "Être means to be and is fully irregular, so learn it as a set. Use it for identity, origin, profession and descriptions.",
+      "examples": [
+        {
+          "target": "Je suis étudiante.",
+          "en": "I am a student.",
+          "note": "identity"
+        },
+        {
+          "target": "Ils sont fatigués.",
+          "en": "They are tired.",
+          "note": "description"
+        }
+      ],
+      "commonErrors": [
+        "Saying *je est instead of je suis."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ en retard.",
+        "options": [
+          "sommes",
+          "êtes",
+          "sont",
+          "suis"
+        ],
+        "answer": 0,
+        "explanation": "Nous sommes is the nous form of être."
+      }
+    },
+    {
+      "id": "fr-g-a1-02",
+      "title": "Avoir in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont",
+      "explanation": "Avoir means to have and also expresses age and some feelings. French says j'ai vingt ans, literally I have twenty years.",
+      "examples": [
+        {
+          "target": "Elle a un vélo rouge.",
+          "en": "She has a red bike.",
+          "note": "possession"
+        },
+        {
+          "target": "J'ai faim.",
+          "en": "I am hungry.",
+          "note": "feeling with avoir"
+        }
+      ],
+      "commonErrors": [
+        "Using être for age: *je suis vingt ans."
+      ],
+      "exercise": {
+        "question": "Choose: Tu ___ un frère ?",
+        "options": [
+          "a",
+          "ai",
+          "avez",
+          "as"
+        ],
+        "answer": 3,
+        "explanation": "Tu as is the tu form."
+      }
+    },
+    {
+      "id": "fr-g-a1-03",
+      "title": "Subject pronouns",
+      "level": "A1",
+      "category": "Pronouns",
+      "form": "je, tu, il/elle/on, nous, vous, ils/elles",
+      "explanation": "Subject pronouns come before the verb. Tu is informal singular, vous is formal or plural, and on often means we in speech.",
+      "examples": [
+        {
+          "target": "On va au marché.",
+          "en": "We are going to the market.",
+          "note": "on = we"
+        },
+        {
+          "target": "Vous parlez français ?",
+          "en": "Do you speak French?",
+          "note": "formal/plural"
+        }
+      ],
+      "commonErrors": [
+        "Dropping the pronoun as in some languages."
+      ],
+      "exercise": {
+        "question": "Which pronoun is formal singular?",
+        "options": [
+          "tu",
+          "ils",
+          "vous",
+          "je"
+        ],
+        "answer": 2,
+        "explanation": "Vous addresses one person politely."
+      }
+    },
+    {
+      "id": "fr-g-a1-04",
+      "title": "Definite articles",
+      "level": "A1",
+      "category": "Articles",
+      "form": "le (m), la (f), l' before a vowel, les (plural)",
+      "explanation": "Definite articles mean the and agree with the noun. Use them for specific things and for general likes, as in j'aime le café.",
+      "examples": [
+        {
+          "target": "Le train arrive.",
+          "en": "The train is arriving.",
+          "note": "masculine"
+        },
+        {
+          "target": "J'aime la musique.",
+          "en": "I like music.",
+          "note": "general taste"
+        }
+      ],
+      "commonErrors": [
+        "Using le before a feminine noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ école est grande.",
+        "options": [
+          "Le",
+          "L'",
+          "Les",
+          "Un"
+        ],
+        "answer": 1,
+        "explanation": "L' before a vowel sound."
+      }
+    },
+    {
+      "id": "fr-g-a1-05",
+      "title": "Indefinite articles",
+      "level": "A1",
+      "category": "Articles",
+      "form": "un (m), une (f), des (plural)",
+      "explanation": "Indefinite articles mean a, an or some. Des is used for an unspecified plural quantity.",
+      "examples": [
+        {
+          "target": "Je vois un chat.",
+          "en": "I see a cat.",
+          "note": "masculine"
+        },
+        {
+          "target": "Elle achète des pommes.",
+          "en": "She is buying some apples.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using un with plural nouns."
+      ],
+      "exercise": {
+        "question": "Choose: C'est ___ maison.",
+        "options": [
+          "un",
+          "des",
+          "le",
+          "une"
+        ],
+        "answer": 3,
+        "explanation": "Maison is feminine singular."
+      }
+    },
+    {
+      "id": "fr-g-a1-06",
+      "title": "Noun gender",
+      "level": "A1",
+      "category": "Nouns",
+      "form": "masculine / feminine; learn le/la with each noun",
+      "explanation": "Every French noun is masculine or feminine, even for objects. Endings give clues, but the article is the safest memory hook.",
+      "examples": [
+        {
+          "target": "La table est ronde.",
+          "en": "The table is round.",
+          "note": "feminine"
+        },
+        {
+          "target": "Le livre est ouvert.",
+          "en": "The book is open.",
+          "note": "masculine"
+        }
+      ],
+      "commonErrors": [
+        "Guessing gender from English meaning."
+      ],
+      "exercise": {
+        "question": "Which is feminine?",
+        "options": [
+          "le mur",
+          "le ciel",
+          "la porte",
+          "le pain"
+        ],
+        "answer": 2,
+        "explanation": "La porte shows feminine gender."
+      }
+    },
+    {
+      "id": "fr-g-a1-07",
+      "title": "Plural nouns",
+      "level": "A1",
+      "category": "Nouns",
+      "form": "usually +s; -eau/-eu +x; -al often -aux",
+      "explanation": "Most plurals add a silent s. Some endings change, for example un cheval, des chevaux.",
+      "examples": [
+        {
+          "target": "Les enfants jouent.",
+          "en": "The children are playing.",
+          "note": "regular"
+        },
+        {
+          "target": "Des chevaux blancs.",
+          "en": "White horses.",
+          "note": "-al to -aux"
+        }
+      ],
+      "commonErrors": [
+        "Pronouncing the final plural s."
+      ],
+      "exercise": {
+        "question": "Plural of un bateau?",
+        "options": [
+          "des bateaus",
+          "des bateau",
+          "des bateausx",
+          "des bateaux"
+        ],
+        "answer": 3,
+        "explanation": "Nouns in -eau add x."
+      }
+    },
+    {
+      "id": "fr-g-a1-08",
+      "title": "Adjective agreement",
+      "level": "A1",
+      "category": "Adjectives",
+      "form": "masc. grand, fem. grande, masc. pl. grands, fem. pl. grandes",
+      "explanation": "Adjectives agree in gender and number with their noun. Many feminine forms add e and plurals add s.",
+      "examples": [
+        {
+          "target": "Une robe verte.",
+          "en": "A green dress.",
+          "note": "feminine"
+        },
+        {
+          "target": "Des idées nouvelles.",
+          "en": "New ideas.",
+          "note": "feminine plural"
+        }
+      ],
+      "commonErrors": [
+        "Leaving adjectives in masculine form."
+      ],
+      "exercise": {
+        "question": "Choose: une voiture ___",
+        "options": [
+          "blanc",
+          "blanche",
+          "blancs",
+          "blanches"
+        ],
+        "answer": 1,
+        "explanation": "Voiture is feminine singular."
+      }
+    },
+    {
+      "id": "fr-g-a1-09",
+      "title": "Adjective position",
+      "level": "A1",
+      "category": "Adjectives",
+      "form": "most after noun; petit, grand, bon, beau, jeune before",
+      "explanation": "Most adjectives follow the noun, unlike English. A small group of common short adjectives usually comes before it.",
+      "examples": [
+        {
+          "target": "Un film intéressant.",
+          "en": "An interesting film.",
+          "note": "after"
+        },
+        {
+          "target": "Une petite maison.",
+          "en": "A small house.",
+          "note": "before"
+        }
+      ],
+      "commonErrors": [
+        "Putting every adjective before the noun."
+      ],
+      "exercise": {
+        "question": "Which is correct?",
+        "options": [
+          "un grand arbre",
+          "un arbre grand vert",
+          "un intéressant film",
+          "une rouge voiture"
+        ],
+        "answer": 0,
+        "explanation": "Grand normally precedes the noun."
+      }
+    },
+    {
+      "id": "fr-g-a1-10",
+      "title": "Possessive adjectives",
+      "level": "A1",
+      "category": "Determiners",
+      "form": "mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs",
+      "explanation": "Possessives agree with the thing owned, not the owner. Before a vowel, mon replaces ma: mon amie.",
+      "examples": [
+        {
+          "target": "Mon frère habite ici.",
+          "en": "My brother lives here.",
+          "note": "masculine noun"
+        },
+        {
+          "target": "Ses clés sont là.",
+          "en": "His/her keys are there.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Choosing son/sa by the owner's gender."
+      ],
+      "exercise": {
+        "question": "Choose: ___ amie s'appelle Léa. (my)",
+        "options": [
+          "Mon",
+          "Ma",
+          "Mes",
+          "Ton"
+        ],
+        "answer": 0,
+        "explanation": "Mon before a vowel sound."
+      }
+    },
+    {
+      "id": "fr-g-a1-11",
+      "title": "Demonstratives ce/cette/ces",
+      "level": "A1",
+      "category": "Determiners",
+      "form": "ce (m), cet (m before vowel), cette (f), ces (plural)",
+      "explanation": "These words mean this or that and agree with the noun. Add -ci or -là after the noun to contrast near and far.",
+      "examples": [
+        {
+          "target": "Ce bus va au centre.",
+          "en": "This bus goes downtown.",
+          "note": "masculine"
+        },
+        {
+          "target": "Cette semaine, je travaille.",
+          "en": "This week I am working.",
+          "note": "feminine"
+        }
+      ],
+      "commonErrors": [
+        "Using ce before a feminine noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ hôtel est calme.",
+        "options": [
+          "Ce",
+          "Cet",
+          "Cette",
+          "Ces"
+        ],
+        "answer": 1,
+        "explanation": "Cet before masculine vowel sound."
+      }
+    },
+    {
+      "id": "fr-g-a1-12",
+      "title": "Present tense: -er verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent",
+      "explanation": "Regular -er verbs drop -er and add the endings shown. The je, tu, il and ils forms sound alike in many verbs.",
+      "examples": [
+        {
+          "target": "Nous parlons lentement.",
+          "en": "We speak slowly.",
+          "note": "nous form"
+        },
+        {
+          "target": "Elles dansent bien.",
+          "en": "They dance well.",
+          "note": "ils/elles form"
+        }
+      ],
+      "commonErrors": [
+        "Writing *nous parle for nous parlons."
+      ],
+      "exercise": {
+        "question": "Choose: Vous ___ français.",
+        "options": [
+          "parle",
+          "parlons",
+          "parlent",
+          "parlez"
+        ],
+        "answer": 3,
+        "explanation": "Vous takes -ez."
+      }
+    },
+    {
+      "id": "fr-g-a1-13",
+      "title": "Present tense: -ir verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "finir: je finis, nous finissons, vous finissez",
+      "explanation": "Many -ir verbs like finir add -iss- in plural forms. Not every -ir verb follows this pattern, so check new verbs.",
+      "examples": [
+        {
+          "target": "Je finis à six heures.",
+          "en": "I finish at six.",
+          "note": "singular"
+        },
+        {
+          "target": "Ils finissent le travail.",
+          "en": "They finish the work.",
+          "note": "plural -iss-"
+        }
+      ],
+      "commonErrors": [
+        "Omitting -iss-: *nous finons."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ le repas.",
+        "options": [
+          "finons",
+          "finissez",
+          "finissons",
+          "finis"
+        ],
+        "answer": 2,
+        "explanation": "Nous finissons."
+      }
+    },
+    {
+      "id": "fr-g-a1-14",
+      "title": "Present tense: -re verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "attendre: j'attends, tu attends, il attend, nous attendons",
+      "explanation": "Regular -re verbs drop -re; the il form has no extra ending. Attendre means to wait for, with no extra preposition.",
+      "examples": [
+        {
+          "target": "J'attends le bus.",
+          "en": "I am waiting for the bus.",
+          "note": "no preposition"
+        },
+        {
+          "target": "Vous attendez ici.",
+          "en": "You wait here.",
+          "note": "vous form"
+        }
+      ],
+      "commonErrors": [
+        "Adding pour after attendre."
+      ],
+      "exercise": {
+        "question": "Choose: Il ___ son ami.",
+        "options": [
+          "attends",
+          "attend",
+          "attendent",
+          "attendez"
+        ],
+        "answer": 1,
+        "explanation": "Il attend, no -s."
+      }
+    },
+    {
+      "id": "fr-g-a1-15",
+      "title": "Aller in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "je vais, tu vas, il va, nous allons, vous allez, ils vont",
+      "explanation": "Aller means to go and is irregular. Use à with cities and places: aller à Paris, aller au marché.",
+      "examples": [
+        {
+          "target": "Je vais à la gare.",
+          "en": "I am going to the station.",
+          "note": "destination"
+        },
+        {
+          "target": "Nous allons bien.",
+          "en": "We are well.",
+          "note": "health"
+        }
+      ],
+      "commonErrors": [
+        "Using *je aller instead of je vais."
+      ],
+      "exercise": {
+        "question": "Choose: Elles ___ à l'école.",
+        "options": [
+          "va",
+          "vont",
+          "allez",
+          "allons"
+        ],
+        "answer": 1,
+        "explanation": "Elles vont."
+      }
+    },
+    {
+      "id": "fr-g-a1-16",
+      "title": "Faire in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "je fais, tu fais, il fait, nous faisons, vous faites, ils font",
+      "explanation": "Faire means to do or make and appears in many expressions. Weather uses il fait: il fait froid.",
+      "examples": [
+        {
+          "target": "Il fait beau aujourd'hui.",
+          "en": "The weather is nice today.",
+          "note": "weather"
+        },
+        {
+          "target": "Nous faisons du sport.",
+          "en": "We do sport.",
+          "note": "activity"
+        }
+      ],
+      "commonErrors": [
+        "Saying *il est froid for weather."
+      ],
+      "exercise": {
+        "question": "Choose: Vous ___ la cuisine ?",
+        "options": [
+          "faites",
+          "faisons",
+          "font",
+          "fais"
+        ],
+        "answer": 0,
+        "explanation": "Vous faites is irregular."
+      }
+    },
+    {
+      "id": "fr-g-a1-17",
+      "title": "Vouloir, pouvoir, devoir",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "je veux / je peux / je dois + infinitive",
+      "explanation": "These modal verbs are followed directly by an infinitive. Devoir can mean must or to owe, depending on context.",
+      "examples": [
+        {
+          "target": "Je peux entrer ?",
+          "en": "May I come in?",
+          "note": "permission"
+        },
+        {
+          "target": "Tu dois partir.",
+          "en": "You must leave.",
+          "note": "obligation"
+        }
+      ],
+      "commonErrors": [
+        "Adding à before the infinitive after pouvoir."
+      ],
+      "exercise": {
+        "question": "Choose: Je ___ boire de l'eau. (want)",
+        "options": [
+          "veux",
+          "veut",
+          "voulons",
+          "voulez"
+        ],
+        "answer": 0,
+        "explanation": "Je veux."
+      }
+    },
+    {
+      "id": "fr-g-a1-18",
+      "title": "Negation ne...pas",
+      "level": "A1",
+      "category": "Negation",
+      "form": "ne + verb + pas; n' before a vowel",
+      "explanation": "Wrap the conjugated verb with ne and pas to negate it. In casual speech ne is often dropped, but keep it in writing.",
+      "examples": [
+        {
+          "target": "Je ne comprends pas.",
+          "en": "I do not understand.",
+          "note": "standard"
+        },
+        {
+          "target": "Elle n'aime pas le thé.",
+          "en": "She does not like tea.",
+          "note": "n' before vowel"
+        }
+      ],
+      "commonErrors": [
+        "Placing pas before the verb."
+      ],
+      "exercise": {
+        "question": "Negate: Il parle. → Il ___ parle ___.",
+        "options": [
+          "pas / ne",
+          "ne / pas",
+          "ne / rien ici",
+          "non / pas"
+        ],
+        "answer": 1,
+        "explanation": "Ne before, pas after the verb."
+      }
+    },
+    {
+      "id": "fr-g-a1-19",
+      "title": "Yes/no questions",
+      "level": "A1",
+      "category": "Questions",
+      "form": "intonation; est-ce que + statement; inversion (formal)",
+      "explanation": "The easiest question keeps statement order and raises intonation. Est-ce que makes the question explicit without inversion.",
+      "examples": [
+        {
+          "target": "Tu viens demain ?",
+          "en": "Are you coming tomorrow?",
+          "note": "intonation"
+        },
+        {
+          "target": "Est-ce que vous avez l'heure ?",
+          "en": "Do you have the time?",
+          "note": "est-ce que"
+        }
+      ],
+      "commonErrors": [
+        "Using est-ce que with inversion together."
+      ],
+      "exercise": {
+        "question": "Which is a correct question?",
+        "options": [
+          "Est-ce que viens-tu ?",
+          "Tu est-ce que viens ?",
+          "Viens est-ce que tu ?",
+          "Est-ce que tu viens ?"
+        ],
+        "answer": 3,
+        "explanation": "Est-ce que precedes statement order."
+      }
+    },
+    {
+      "id": "fr-g-a1-20",
+      "title": "Question words",
+      "level": "A1",
+      "category": "Questions",
+      "form": "où, quand, comment, pourquoi, qui, quoi, combien",
+      "explanation": "Question words can start the sentence with est-ce que or follow the verb in speech. Pourquoi is answered with parce que.",
+      "examples": [
+        {
+          "target": "Où habites-tu ?",
+          "en": "Where do you live?",
+          "note": "place"
+        },
+        {
+          "target": "Combien ça coûte ?",
+          "en": "How much does it cost?",
+          "note": "price"
+        }
+      ],
+      "commonErrors": [
+        "Confusing qui (who) with que (what)."
+      ],
+      "exercise": {
+        "question": "___ vas-tu ? — À Lyon.",
+        "options": [
+          "Où",
+          "Quand",
+          "Qui",
+          "Combien"
+        ],
+        "answer": 0,
+        "explanation": "Où asks about place."
+      }
+    },
+    {
+      "id": "fr-g-a1-21",
+      "title": "Il y a",
+      "level": "A1",
+      "category": "Structures",
+      "form": "il y a + noun = there is/are",
+      "explanation": "Il y a introduces existence for both singular and plural. Its negative is il n'y a pas de.",
+      "examples": [
+        {
+          "target": "Il y a un parc ici.",
+          "en": "There is a park here.",
+          "note": "singular"
+        },
+        {
+          "target": "Il n'y a pas de pain.",
+          "en": "There is no bread.",
+          "note": "negative de"
+        }
+      ],
+      "commonErrors": [
+        "Using il y a des after negation."
+      ],
+      "exercise": {
+        "question": "Choose: ___ deux chaises.",
+        "options": [
+          "Il est",
+          "Il y a",
+          "C'est des",
+          "Ils ont"
+        ],
+        "answer": 1,
+        "explanation": "Il y a works for plural too."
+      }
+    },
+    {
+      "id": "fr-g-a1-22",
+      "title": "Prepositions à and de",
+      "level": "A1",
+      "category": "Prepositions",
+      "form": "à = at/to; de = of/from; de + city, à + city",
+      "explanation": "À marks destination or location, de marks origin or possession. Cities take à for to and de for from.",
+      "examples": [
+        {
+          "target": "Je viens de Lyon.",
+          "en": "I come from Lyon.",
+          "note": "origin"
+        },
+        {
+          "target": "Elle va à Lyon.",
+          "en": "She is going to Lyon.",
+          "note": "destination"
+        }
+      ],
+      "commonErrors": [
+        "Using de for destination."
+      ],
+      "exercise": {
+        "question": "Choose: le livre ___ Marie",
+        "options": [
+          "à",
+          "en",
+          "de",
+          "chez"
+        ],
+        "answer": 2,
+        "explanation": "De shows possession."
+      }
+    },
+    {
+      "id": "fr-g-a1-23",
+      "title": "Contractions au, du, aux, des",
+      "level": "A1",
+      "category": "Prepositions",
+      "form": "à+le=au, à+les=aux, de+le=du, de+les=des",
+      "explanation": "À and de must contract with le and les, but never with la or l'. These contractions are obligatory.",
+      "examples": [
+        {
+          "target": "Je vais au cinéma.",
+          "en": "I am going to the cinema.",
+          "note": "à+le"
+        },
+        {
+          "target": "La porte du jardin.",
+          "en": "The garden door.",
+          "note": "de+le"
+        }
+      ],
+      "commonErrors": [
+        "Writing *à le cinéma."
+      ],
+      "exercise": {
+        "question": "Choose: Nous allons ___ magasins.",
+        "options": [
+          "à les",
+          "au",
+          "aux",
+          "des"
+        ],
+        "answer": 2,
+        "explanation": "À + les = aux."
+      }
+    },
+    {
+      "id": "fr-g-a1-24",
+      "title": "Partitive articles (intro)",
+      "level": "A1",
+      "category": "Articles",
+      "form": "du, de la, de l' for some of a mass noun",
+      "explanation": "Partitives express an unspecified amount of food or substance. Je bois du café means some coffee, not the coffee in general.",
+      "examples": [
+        {
+          "target": "Je mange du pain.",
+          "en": "I eat some bread.",
+          "note": "masculine mass"
+        },
+        {
+          "target": "Elle boit de l'eau.",
+          "en": "She drinks some water.",
+          "note": "before vowel"
+        }
+      ],
+      "commonErrors": [
+        "Using le for an unspecified amount eaten."
+      ],
+      "exercise": {
+        "question": "Choose: Il prend ___ soupe.",
+        "options": [
+          "du",
+          "de la",
+          "des",
+          "le"
+        ],
+        "answer": 1,
+        "explanation": "Soupe is feminine: de la."
+      }
+    },
+    {
+      "id": "fr-g-a1-25",
+      "title": "C'est vs il est",
+      "level": "A1",
+      "category": "Structures",
+      "form": "c'est + noun/name; il est + adjective/profession",
+      "explanation": "Use c'est to identify someone or something, il est to describe. Professions after il est take no article.",
+      "examples": [
+        {
+          "target": "C'est mon professeur.",
+          "en": "This is my teacher.",
+          "note": "identification"
+        },
+        {
+          "target": "Il est professeur.",
+          "en": "He is a teacher.",
+          "note": "no article"
+        }
+      ],
+      "commonErrors": [
+        "Saying *il est un professeur in simple statements."
+      ],
+      "exercise": {
+        "question": "Choose: ___ Marie.",
+        "options": [
+          "C'est",
+          "Il est",
+          "Elle a",
+          "Il y a"
+        ],
+        "answer": 0,
+        "explanation": "C'est identifies a person."
+      }
+    },
+    {
+      "id": "fr-g-a1-26",
+      "title": "Reflexive verbs (present)",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "se lever: je me lève, tu te lèves, nous nous levons",
+      "explanation": "Reflexive verbs include a pronoun matching the subject. Many daily routine verbs work this way: se coucher, s'habiller.",
+      "examples": [
+        {
+          "target": "Je me lève tôt.",
+          "en": "I get up early.",
+          "note": "routine"
+        },
+        {
+          "target": "Ils se préparent.",
+          "en": "They are getting ready.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the reflexive pronoun."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ couchons tard.",
+        "options": [
+          "me",
+          "se",
+          "nous",
+          "vous"
+        ],
+        "answer": 2,
+        "explanation": "Nous nous couchons."
+      }
+    },
+    {
+      "id": "fr-g-a1-27",
+      "title": "Venir and origin",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "je viens, tu viens, il vient, nous venons, vous venez, ils viennent",
+      "explanation": "Venir means to come and pairs with de for origin. Je viens de France states where you come from.",
+      "examples": [
+        {
+          "target": "Elle vient du Canada.",
+          "en": "She comes from Canada.",
+          "note": "origin"
+        },
+        {
+          "target": "Vous venez avec nous ?",
+          "en": "Are you coming with us?",
+          "note": "invitation"
+        }
+      ],
+      "commonErrors": [
+        "Using *je venis for je viens."
+      ],
+      "exercise": {
+        "question": "Choose: Ils ___ de Paris.",
+        "options": [
+          "viennent",
+          "vient",
+          "venons",
+          "venez"
+        ],
+        "answer": 0,
+        "explanation": "Ils viennent."
+      }
+    },
+    {
+      "id": "fr-g-a1-28",
+      "title": "Verb + infinitive",
+      "level": "A1",
+      "category": "Structures",
+      "form": "aimer / préférer / vouloir + infinitive",
+      "explanation": "After aimer, adorer, préférer and modal verbs, the second verb stays in the infinitive. No preposition is needed.",
+      "examples": [
+        {
+          "target": "J'aime lire le soir.",
+          "en": "I like reading in the evening.",
+          "note": "aimer + inf."
+        },
+        {
+          "target": "Elle préfère marcher.",
+          "en": "She prefers to walk.",
+          "note": "préférer + inf."
+        }
+      ],
+      "commonErrors": [
+        "Conjugating both verbs."
+      ],
+      "exercise": {
+        "question": "Choose: Nous aimons ___ .",
+        "options": [
+          "voyageons",
+          "voyage",
+          "voyager",
+          "voyagez"
+        ],
+        "answer": 2,
+        "explanation": "Infinitive after aimons."
+      }
+    },
+    {
+      "id": "fr-g-a1-29",
+      "title": "Frequency adverbs",
+      "level": "A1",
+      "category": "Adverbs",
+      "form": "toujours, souvent, parfois, rarement, jamais; after the verb",
+      "explanation": "Short frequency adverbs usually follow the conjugated verb. Jamais pairs with ne: je ne fume jamais.",
+      "examples": [
+        {
+          "target": "Il arrive souvent en retard.",
+          "en": "He often arrives late.",
+          "note": "position"
+        },
+        {
+          "target": "Je ne bois jamais de café.",
+          "en": "I never drink coffee.",
+          "note": "ne...jamais"
+        }
+      ],
+      "commonErrors": [
+        "Placing souvent before the verb in neutral style."
+      ],
+      "exercise": {
+        "question": "Choose: Elle lit ___ le soir. (always)",
+        "options": [
+          "jamais pas",
+          "toujours",
+          "toujours pas",
+          "pas toujours"
+        ],
+        "answer": 1,
+        "explanation": "Toujours follows the verb here."
+      }
+    },
+    {
+      "id": "fr-g-a1-30",
+      "title": "Imperative tu/vous",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "Parle ! Parlez ! Allons ! (no subject pronoun)",
+      "explanation": "The imperative gives commands without a subject. Regular -er tu forms drop the final s: parle, not parles.",
+      "examples": [
+        {
+          "target": "Écoutez, s'il vous plaît.",
+          "en": "Listen, please.",
+          "note": "vous"
+        },
+        {
+          "target": "Allons au parc !",
+          "en": "Let's go to the park!",
+          "note": "nous"
+        }
+      ],
+      "commonErrors": [
+        "Keeping tu: *tu parle ! as a command."
+      ],
+      "exercise": {
+        "question": "Command to one friend: ___ la porte ! (open)",
+        "options": [
+          "Ouvres",
+          "Ouvrez",
+          "Ouvre",
+          "Ouvrir"
+        ],
+        "answer": 2,
+        "explanation": "Tu imperative of ouvrir is ouvre."
+      }
+    },
+    {
+      "id": "fr-g-a2-01",
+      "title": "Passé composé with avoir",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "avoir (present) + past participle: j'ai parlé, nous avons fini",
+      "explanation": "The passé composé reports completed past events. Most verbs use avoir, and regular participles end in -é, -i or -u.",
+      "examples": [
+        {
+          "target": "Hier, j'ai travaillé tard.",
+          "en": "Yesterday I worked late.",
+          "note": "completed"
+        },
+        {
+          "target": "Elle a vendu sa voiture.",
+          "en": "She sold her car.",
+          "note": "-re verb, -u"
+        }
+      ],
+      "commonErrors": [
+        "Using être with every verb."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ mangé.",
+        "options": [
+          "sommes",
+          "avez",
+          "ont",
+          "avons"
+        ],
+        "answer": 3,
+        "explanation": "Avoir: nous avons mangé."
+      }
+    },
+    {
+      "id": "fr-g-a2-02",
+      "title": "Passé composé with être",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "être + participle for movement/change verbs and reflexives",
+      "explanation": "A set of verbs like aller, venir, partir, arriver and naître use être. Their participles agree with the subject.",
+      "examples": [
+        {
+          "target": "Elle est arrivée tôt.",
+          "en": "She arrived early.",
+          "note": "feminine agreement"
+        },
+        {
+          "target": "Ils sont partis hier.",
+          "en": "They left yesterday.",
+          "note": "masculine plural"
+        }
+      ],
+      "commonErrors": [
+        "Saying *elle a arrivée."
+      ],
+      "exercise": {
+        "question": "Choose: Marie ___ née à Lille.",
+        "options": [
+          "a",
+          "est",
+          "sont",
+          "avons"
+        ],
+        "answer": 1,
+        "explanation": "Naître uses être."
+      }
+    },
+    {
+      "id": "fr-g-a2-03",
+      "title": "Participle agreement with être",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "il est allé, elle est allée, ils sont allés, elles sont allées",
+      "explanation": "With être, add e for feminine and s for plural to the participle. This agreement is written even when barely heard.",
+      "examples": [
+        {
+          "target": "Elles sont rentrées.",
+          "en": "They (f.) came home.",
+          "note": "f. plural"
+        },
+        {
+          "target": "Il est tombé.",
+          "en": "He fell.",
+          "note": "m. singular"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the extra e for a woman."
+      ],
+      "exercise": {
+        "question": "Choose: Sophie est ___. (partir)",
+        "options": [
+          "partie",
+          "parti",
+          "partis",
+          "parties"
+        ],
+        "answer": 0,
+        "explanation": "Feminine singular: partie."
+      }
+    },
+    {
+      "id": "fr-g-a2-04",
+      "title": "Imparfait formation",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "nous stem + -ais, -ais, -ait, -ions, -iez, -aient",
+      "explanation": "Take the nous present stem and add imparfait endings; être is the exception with ét-. Je parlais, nous parlions.",
+      "examples": [
+        {
+          "target": "Je regardais la mer.",
+          "en": "I was looking at the sea.",
+          "note": "ongoing"
+        },
+        {
+          "target": "Vous étiez jeunes.",
+          "en": "You were young.",
+          "note": "être stem ét-"
+        }
+      ],
+      "commonErrors": [
+        "Using the infinitive stem: *je parlerais for imparfait."
+      ],
+      "exercise": {
+        "question": "Imparfait of nous finissons → je ___",
+        "options": [
+          "finirais",
+          "finis",
+          "finissais",
+          "finissait"
+        ],
+        "answer": 2,
+        "explanation": "Stem finiss- + -ais."
+      }
+    },
+    {
+      "id": "fr-g-a2-05",
+      "title": "Imparfait: habits and description",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "imparfait for background, habits, feelings in the past",
+      "explanation": "Use the imparfait for what used to happen and for scene-setting. Completed plot events usually take the passé composé.",
+      "examples": [
+        {
+          "target": "Quand j'étais enfant, je jouais dehors.",
+          "en": "When I was a child, I played outside.",
+          "note": "habit"
+        },
+        {
+          "target": "Il faisait froid ce soir-là.",
+          "en": "It was cold that evening.",
+          "note": "background"
+        }
+      ],
+      "commonErrors": [
+        "Using passé composé for childhood habits."
+      ],
+      "exercise": {
+        "question": "Choose: Autrefois, on ___ à pied.",
+        "options": [
+          "a voyagé une fois",
+          "voyageait",
+          "voyagera",
+          "voyage"
+        ],
+        "answer": 1,
+        "explanation": "Habit in past: imparfait."
+      }
+    },
+    {
+      "id": "fr-g-a2-06",
+      "title": "Futur proche",
+      "level": "A2",
+      "category": "Future",
+      "form": "aller (present) + infinitive: je vais partir",
+      "explanation": "The near future expresses plans and imminent events. It is the most common future in everyday speech.",
+      "examples": [
+        {
+          "target": "Nous allons déménager en juin.",
+          "en": "We are going to move in June.",
+          "note": "plan"
+        },
+        {
+          "target": "Attention, tu vas tomber !",
+          "en": "Careful, you are going to fall!",
+          "note": "imminent"
+        }
+      ],
+      "commonErrors": [
+        "Conjugating the second verb."
+      ],
+      "exercise": {
+        "question": "Choose: Elle va ___ demain.",
+        "options": [
+          "arrive",
+          "arriver",
+          "arrivée",
+          "arrivant"
+        ],
+        "answer": 1,
+        "explanation": "Infinitive after va."
+      }
+    },
+    {
+      "id": "fr-g-a2-07",
+      "title": "Futur simple (regular)",
+      "level": "A2",
+      "category": "Future",
+      "form": "infinitive + -ai, -as, -a, -ons, -ez, -ont",
+      "explanation": "The simple future adds endings to the infinitive; -re verbs drop the final e. It suits promises, forecasts and formal plans.",
+      "examples": [
+        {
+          "target": "Je te téléphonerai ce soir.",
+          "en": "I will phone you tonight.",
+          "note": "promise"
+        },
+        {
+          "target": "Ils vendront la maison.",
+          "en": "They will sell the house.",
+          "note": "-re stem vendr-"
+        }
+      ],
+      "commonErrors": [
+        "Writing *je parlerais (conditional) for future."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ en août. (voyager)",
+        "options": [
+          "voyageons",
+          "voyagerions",
+          "voyagerons",
+          "voyagés"
+        ],
+        "answer": 2,
+        "explanation": "Future nous: voyagerons."
+      }
+    },
+    {
+      "id": "fr-g-a2-08",
+      "title": "Je voudrais: polite requests",
+      "level": "A2",
+      "category": "Conditionnel",
+      "form": "je voudrais / j'aimerais + infinitive or noun",
+      "explanation": "The conditional of vouloir softens requests. Je voudrais un café is politer than je veux un café.",
+      "examples": [
+        {
+          "target": "Je voudrais réserver une table.",
+          "en": "I would like to book a table.",
+          "note": "polite"
+        },
+        {
+          "target": "Vous pourriez répéter ?",
+          "en": "Could you repeat?",
+          "note": "pouvoir"
+        }
+      ],
+      "commonErrors": [
+        "Using je veux in formal service situations."
+      ],
+      "exercise": {
+        "question": "Polite request: ___ l'addition, s'il vous plaît.",
+        "options": [
+          "Je veux que",
+          "Je voudrai hier",
+          "Je voulant",
+          "Je voudrais"
+        ],
+        "answer": 3,
+        "explanation": "Je voudrais is the polite form."
+      }
+    },
+    {
+      "id": "fr-g-a2-09",
+      "title": "Direct object pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "me, te, le/la, nous, vous, les — before the verb",
+      "explanation": "Direct object pronouns replace a noun already mentioned and precede the conjugated verb. Le and la become l' before a vowel.",
+      "examples": [
+        {
+          "target": "Tu connais ce film ? — Oui, je le connais.",
+          "en": "Do you know this film? Yes, I know it.",
+          "note": "le = film"
+        },
+        {
+          "target": "Elle les invite souvent.",
+          "en": "She invites them often.",
+          "note": "les before verb"
+        }
+      ],
+      "commonErrors": [
+        "Placing the pronoun after the verb."
+      ],
+      "exercise": {
+        "question": "Replace: Je vois Marie. → Je ___ vois.",
+        "options": [
+          "la",
+          "le",
+          "lui",
+          "les"
+        ],
+        "answer": 0,
+        "explanation": "Marie is feminine singular: la."
+      }
+    },
+    {
+      "id": "fr-g-a2-10",
+      "title": "Indirect object pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "me, te, lui, nous, vous, leur + verb (à quelqu'un)",
+      "explanation": "Lui and leur replace à + person. Téléphoner à quelqu'un becomes je lui téléphone.",
+      "examples": [
+        {
+          "target": "Je lui écris chaque semaine.",
+          "en": "I write to him/her every week.",
+          "note": "lui"
+        },
+        {
+          "target": "Elle leur parle doucement.",
+          "en": "She speaks to them softly.",
+          "note": "leur"
+        }
+      ],
+      "commonErrors": [
+        "Using le instead of lui after téléphoner à."
+      ],
+      "exercise": {
+        "question": "Choose: Je ___ téléphone ce soir. (to Paul)",
+        "options": [
+          "le",
+          "la",
+          "les",
+          "lui"
+        ],
+        "answer": 3,
+        "explanation": "Téléphoner à → lui."
+      }
+    },
+    {
+      "id": "fr-g-a2-11",
+      "title": "Pronoun y",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "y replaces à + place/thing: j'y vais, j'y pense",
+      "explanation": "Y stands for a place or an à-phrase already known. It goes before the verb, except in affirmative commands.",
+      "examples": [
+        {
+          "target": "Tu vas à Lyon ? — Oui, j'y vais.",
+          "en": "Are you going to Lyon? Yes, I'm going there.",
+          "note": "place"
+        },
+        {
+          "target": "Pensez-y !",
+          "en": "Think about it!",
+          "note": "command"
+        }
+      ],
+      "commonErrors": [
+        "Saying *je vais y in a statement."
+      ],
+      "exercise": {
+        "question": "Choose: Il habite à Paris, il ___ habite depuis 2020.",
+        "options": [
+          "en",
+          "le",
+          "lui",
+          "y"
+        ],
+        "answer": 3,
+        "explanation": "Y replaces à Paris."
+      }
+    },
+    {
+      "id": "fr-g-a2-12",
+      "title": "Pronoun en (quantity)",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "en replaces de + noun / quantity: j'en veux deux",
+      "explanation": "En replaces de-phrases and partitive quantities. Keep the number after the verb: j'en ai trois.",
+      "examples": [
+        {
+          "target": "Tu veux du thé ? — Oui, j'en veux.",
+          "en": "Do you want tea? Yes, I want some.",
+          "note": "partitive"
+        },
+        {
+          "target": "Des enfants ? Elle en a deux.",
+          "en": "Children? She has two (of them).",
+          "note": "number kept"
+        }
+      ],
+      "commonErrors": [
+        "Dropping the number: *j'en ai for two."
+      ],
+      "exercise": {
+        "question": "Choose: Du pain ? Il ___ reste.",
+        "options": [
+          "en",
+          "y",
+          "le",
+          "lui"
+        ],
+        "answer": 0,
+        "explanation": "En replaces du pain."
+      }
+    },
+    {
+      "id": "fr-g-a2-13",
+      "title": "Comparatives",
+      "level": "A2",
+      "category": "Comparison",
+      "form": "plus / moins / aussi + adjective + que",
+      "explanation": "Comparatives compare two things with que. Aussi expresses equality; autant is used with verbs and nouns.",
+      "examples": [
+        {
+          "target": "Ce sac est plus léger que l'autre.",
+          "en": "This bag is lighter than the other.",
+          "note": "plus...que"
+        },
+        {
+          "target": "Elle court aussi vite que moi.",
+          "en": "She runs as fast as me.",
+          "note": "equality"
+        }
+      ],
+      "commonErrors": [
+        "Using comme instead of que after plus."
+      ],
+      "exercise": {
+        "question": "Choose: Paris est plus grand ___ Lyon.",
+        "options": [
+          "que",
+          "comme",
+          "de",
+          "à"
+        ],
+        "answer": 0,
+        "explanation": "Plus...que."
+      }
+    },
+    {
+      "id": "fr-g-a2-14",
+      "title": "Superlatives",
+      "level": "A2",
+      "category": "Comparison",
+      "form": "le/la/les plus (moins) + adjective (+ de)",
+      "explanation": "The superlative picks out the extreme in a group, followed by de for the group. The adjective still agrees.",
+      "examples": [
+        {
+          "target": "C'est le plus beau village de la région.",
+          "en": "It is the prettiest village in the region.",
+          "note": "masculine"
+        },
+        {
+          "target": "La moins chère des chambres.",
+          "en": "The cheapest of the rooms.",
+          "note": "feminine"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the article le/la."
+      ],
+      "exercise": {
+        "question": "Choose: C'est ___ meilleur restaurant.",
+        "options": [
+          "plus",
+          "le",
+          "un plus",
+          "la"
+        ],
+        "answer": 1,
+        "explanation": "Le meilleur, masculine."
+      }
+    },
+    {
+      "id": "fr-g-a2-15",
+      "title": "Demonstrative pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "celui, celle, ceux, celles (+ -ci/-là, de, relative)",
+      "explanation": "These replace a noun already mentioned: celui-ci this one. They need a complement such as -ci, de or a relative clause.",
+      "examples": [
+        {
+          "target": "Quel manteau ? Celui-ci.",
+          "en": "Which coat? This one.",
+          "note": "-ci"
+        },
+        {
+          "target": "Celle de Marie est bleue.",
+          "en": "Marie's (one) is blue.",
+          "note": "de complement"
+        }
+      ],
+      "commonErrors": [
+        "Using celui alone with nothing after it."
+      ],
+      "exercise": {
+        "question": "Choose: Je préfère ___-là. (f. singular)",
+        "options": [
+          "celui",
+          "ceux",
+          "celles",
+          "celle"
+        ],
+        "answer": 3,
+        "explanation": "Celle-là, feminine singular."
+      }
+    },
+    {
+      "id": "fr-g-a2-16",
+      "title": "Possessive pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "le mien, la mienne, les miens; le tien; le sien; le nôtre; le vôtre; le leur",
+      "explanation": "Possessive pronouns mean mine, yours and so on, with an article. They agree with the object, not the owner.",
+      "examples": [
+        {
+          "target": "Ton vélo est neuf, le mien est vieux.",
+          "en": "Your bike is new, mine is old.",
+          "note": "le mien"
+        },
+        {
+          "target": "Ce n'est pas ta place, c'est la sienne.",
+          "en": "That is not your seat, it is his/hers.",
+          "note": "la sienne"
+        }
+      ],
+      "commonErrors": [
+        "Saying *le mon for mine."
+      ],
+      "exercise": {
+        "question": "Choose: Ma clé est ici, où est ___ ? (yours, f.)",
+        "options": [
+          "le tien",
+          "ta",
+          "la tienne",
+          "tienne la"
+        ],
+        "answer": 2,
+        "explanation": "La tienne for a feminine noun."
+      }
+    },
+    {
+      "id": "fr-g-a2-17",
+      "title": "Relative pronouns qui and que",
+      "level": "A2",
+      "category": "Relative clauses",
+      "form": "qui = subject; que = object",
+      "explanation": "Qui replaces the subject of the relative clause, que replaces the object. L'homme qui parle, le livre que je lis.",
+      "examples": [
+        {
+          "target": "La femme qui chante est ma sœur.",
+          "en": "The woman who is singing is my sister.",
+          "note": "subject"
+        },
+        {
+          "target": "Le film que nous avons vu était long.",
+          "en": "The film we saw was long.",
+          "note": "object"
+        }
+      ],
+      "commonErrors": [
+        "Using que as subject: *l'homme que parle."
+      ],
+      "exercise": {
+        "question": "Choose: Le train ___ arrive est en retard.",
+        "options": [
+          "que",
+          "dont",
+          "qui",
+          "où"
+        ],
+        "answer": 2,
+        "explanation": "Subject of arrive: qui."
+      }
+    },
+    {
+      "id": "fr-g-a2-18",
+      "title": "Negations: plus, jamais, rien, personne",
+      "level": "A2",
+      "category": "Negation",
+      "form": "ne...plus (no longer), ne...jamais, ne...rien, ne...personne",
+      "explanation": "Replace pas with these words to change the meaning. Rien and personne can also start a sentence as subjects.",
+      "examples": [
+        {
+          "target": "Il ne fume plus.",
+          "en": "He no longer smokes.",
+          "note": "plus"
+        },
+        {
+          "target": "Personne ne répond.",
+          "en": "Nobody answers.",
+          "note": "subject"
+        }
+      ],
+      "commonErrors": [
+        "Combining pas with jamais: *ne pas jamais."
+      ],
+      "exercise": {
+        "question": "Choose: Je ne vois ___. (nobody)",
+        "options": [
+          "rien",
+          "personne",
+          "jamais",
+          "plus"
+        ],
+        "answer": 1,
+        "explanation": "Personne for people."
+      }
+    },
+    {
+      "id": "fr-g-a2-19",
+      "title": "De after negation and quantity",
+      "level": "A2",
+      "category": "Articles",
+      "form": "pas de, beaucoup de, un kilo de, assez de",
+      "explanation": "After negation and expressions of quantity, partitive and indefinite articles become de. Un verre de vin, pas de sucre.",
+      "examples": [
+        {
+          "target": "Il n'y a pas de lait.",
+          "en": "There is no milk.",
+          "note": "negation"
+        },
+        {
+          "target": "Beaucoup de gens attendent.",
+          "en": "Many people are waiting.",
+          "note": "quantity"
+        }
+      ],
+      "commonErrors": [
+        "Keeping des after beaucoup: *beaucoup des gens."
+      ],
+      "exercise": {
+        "question": "Choose: Je bois un verre ___ eau.",
+        "options": [
+          "d'",
+          "de la",
+          "du",
+          "des"
+        ],
+        "answer": 0,
+        "explanation": "Quantity + de, elided to d'."
+      }
+    },
+    {
+      "id": "fr-g-a2-20",
+      "title": "Depuis, pendant, il y a (time)",
+      "level": "A2",
+      "category": "Prepositions",
+      "form": "depuis + duration (still true); pendant + duration; il y a + ago",
+      "explanation": "Depuis with the present means an action still continues. Il y a places a finished event in the past.",
+      "examples": [
+        {
+          "target": "J'habite ici depuis trois ans.",
+          "en": "I have lived here for three years.",
+          "note": "still true"
+        },
+        {
+          "target": "Il est parti il y a une heure.",
+          "en": "He left an hour ago.",
+          "note": "ago"
+        }
+      ],
+      "commonErrors": [
+        "Using passé composé with depuis for ongoing actions."
+      ],
+      "exercise": {
+        "question": "Choose: Elle travaille ici ___ 2021.",
+        "options": [
+          "depuis",
+          "pendant",
+          "il y a",
+          "dans"
+        ],
+        "answer": 0,
+        "explanation": "Depuis + starting point."
+      }
+    },
+    {
+      "id": "fr-g-a2-21",
+      "title": "Verbs + à / de + infinitive",
+      "level": "A2",
+      "category": "Structures",
+      "form": "commencer à, apprendre à, décider de, essayer de, arrêter de",
+      "explanation": "Many verbs require à or de before an infinitive, and the choice must be learned with the verb. Some take no preposition at all.",
+      "examples": [
+        {
+          "target": "Il apprend à nager.",
+          "en": "He is learning to swim.",
+          "note": "à"
+        },
+        {
+          "target": "Nous avons décidé de partir.",
+          "en": "We decided to leave.",
+          "note": "de"
+        }
+      ],
+      "commonErrors": [
+        "Guessing the preposition from English."
+      ],
+      "exercise": {
+        "question": "Choose: Elle commence ___ travailler.",
+        "options": [
+          "de",
+          "pour",
+          "à",
+          "en"
+        ],
+        "answer": 2,
+        "explanation": "Commencer à + infinitive."
+      }
+    },
+    {
+      "id": "fr-g-a2-22",
+      "title": "Il faut + infinitive",
+      "level": "A2",
+      "category": "Structures",
+      "form": "il faut + infinitive = it is necessary to",
+      "explanation": "Il faut expresses general necessity without naming who must act. For a specific person, use devoir.",
+      "examples": [
+        {
+          "target": "Il faut réserver à l'avance.",
+          "en": "You/one must book in advance.",
+          "note": "general"
+        },
+        {
+          "target": "Il ne faut pas courir ici.",
+          "en": "You must not run here.",
+          "note": "prohibition"
+        }
+      ],
+      "commonErrors": [
+        "Saying *je faut."
+      ],
+      "exercise": {
+        "question": "Choose: ___ partir maintenant. (we must, general)",
+        "options": [
+          "Je faut",
+          "Il doit nous",
+          "Il faut",
+          "Faut il nous"
+        ],
+        "answer": 2,
+        "explanation": "Il faut + infinitive."
+      }
+    },
+    {
+      "id": "fr-g-a2-23",
+      "title": "Reflexive verbs in passé composé",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "s'être + participle, agreement with subject usually",
+      "explanation": "Reflexive verbs always use être in compound tenses. Je me suis levée shows feminine agreement.",
+      "examples": [
+        {
+          "target": "Elle s'est couchée tôt.",
+          "en": "She went to bed early.",
+          "note": "agreement"
+        },
+        {
+          "target": "Nous nous sommes rencontrés hier.",
+          "en": "We met yesterday.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using avoir: *je m'ai levé."
+      ],
+      "exercise": {
+        "question": "Choose: Ils se sont ___. (perdre)",
+        "options": [
+          "perdu",
+          "perdue",
+          "perdus",
+          "perdées"
+        ],
+        "answer": 2,
+        "explanation": "Masculine plural: perdus."
+      }
+    },
+    {
+      "id": "fr-g-a2-24",
+      "title": "Adverbs in -ment",
+      "level": "A2",
+      "category": "Adverbs",
+      "form": "feminine adjective + -ment: lente → lentement",
+      "explanation": "Many adverbs form from the feminine adjective plus -ment. Some are irregular, like bien, mal, vite and mieux.",
+      "examples": [
+        {
+          "target": "Parlez lentement, s'il vous plaît.",
+          "en": "Speak slowly, please.",
+          "note": "regular"
+        },
+        {
+          "target": "Elle répond poliment.",
+          "en": "She answers politely.",
+          "note": "polie → poliment"
+        }
+      ],
+      "commonErrors": [
+        "Building from masculine: *lentment."
+      ],
+      "exercise": {
+        "question": "Adverb from heureuse?",
+        "options": [
+          "heureuxment",
+          "heureusement",
+          "heureusment",
+          "heureuse"
+        ],
+        "answer": 1,
+        "explanation": "Heureusement."
+      }
+    },
+    {
+      "id": "fr-g-a2-25",
+      "title": "Tout, toute, tous, toutes",
+      "level": "A2",
+      "category": "Determiners",
+      "form": "tout le, toute la, tous les, toutes les; tout = everything",
+      "explanation": "Tout agrees with its noun when it means all or every. Tous les jours means every day.",
+      "examples": [
+        {
+          "target": "Tous les matins, il court.",
+          "en": "Every morning, he runs.",
+          "note": "masc. plural"
+        },
+        {
+          "target": "Toute la famille vient.",
+          "en": "The whole family is coming.",
+          "note": "feminine"
+        }
+      ],
+      "commonErrors": [
+        "Using tout before a plural noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ les élèves sont là. (f.)",
+        "options": [
+          "Tous",
+          "Toute",
+          "Toutes",
+          "Tout"
+        ],
+        "answer": 2,
+        "explanation": "Toutes les élèves."
+      }
+    },
+    {
+      "id": "fr-g-a2-26",
+      "title": "Quelque chose, quelqu'un, quelque part",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "quelque chose = something; quelqu'un = someone; quelque part = somewhere",
+      "explanation": "These indefinite pronouns are singular. An adjective after quelque chose needs de: quelque chose de nouveau.",
+      "examples": [
+        {
+          "target": "Quelqu'un a téléphoné.",
+          "en": "Someone phoned.",
+          "note": "person"
+        },
+        {
+          "target": "J'ai vu quelque chose d'étrange.",
+          "en": "I saw something strange.",
+          "note": "de + adjective"
+        }
+      ],
+      "commonErrors": [
+        "Omitting de before the adjective."
+      ],
+      "exercise": {
+        "question": "Choose: Tu cherches ___ ? (someone)",
+        "options": [
+          "quelque chose",
+          "quelque part",
+          "quelqu'un",
+          "quelque"
+        ],
+        "answer": 2,
+        "explanation": "Quelqu'un for a person."
+      }
+    },
+    {
+      "id": "fr-g-a2-27",
+      "title": "Interrogative quel",
+      "level": "A2",
+      "category": "Questions",
+      "form": "quel/quelle/quels/quelles + noun",
+      "explanation": "Quel means which or what and agrees with the following noun. It also appears in exclamations: quelle belle journée !",
+      "examples": [
+        {
+          "target": "Quelle heure est-il ?",
+          "en": "What time is it?",
+          "note": "feminine"
+        },
+        {
+          "target": "Quels livres lis-tu ?",
+          "en": "Which books are you reading?",
+          "note": "masc. plural"
+        }
+      ],
+      "commonErrors": [
+        "Using quel before a feminine noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ est ton adresse ?",
+        "options": [
+          "Quel",
+          "Quelle",
+          "Quels",
+          "Quelles"
+        ],
+        "answer": 1,
+        "explanation": "Adresse is feminine."
+      }
+    },
+    {
+      "id": "fr-g-a2-28",
+      "title": "Prepositions of place",
+      "level": "A2",
+      "category": "Prepositions",
+      "form": "dans, sur, sous, devant, derrière, entre, chez, près de",
+      "explanation": "Chez means at the home or place of a person or business. Près de and loin de take de before the place.",
+      "examples": [
+        {
+          "target": "Le chat est sous la table.",
+          "en": "The cat is under the table.",
+          "note": "position"
+        },
+        {
+          "target": "On dîne chez Paul.",
+          "en": "We are having dinner at Paul's.",
+          "note": "chez + person"
+        }
+      ],
+      "commonErrors": [
+        "Using à la maison de Paul instead of chez Paul."
+      ],
+      "exercise": {
+        "question": "Choose: La pharmacie est ___ la gare. (near)",
+        "options": [
+          "près",
+          "chez de",
+          "près de",
+          "dans de"
+        ],
+        "answer": 2,
+        "explanation": "Près de + place."
+      }
+    },
+    {
+      "id": "fr-g-a2-29",
+      "title": "Être en train de",
+      "level": "A2",
+      "category": "Structures",
+      "form": "être en train de + infinitive = to be in the middle of doing",
+      "explanation": "French present already covers ongoing actions, but en train de stresses that it is happening right now. It is common in speech.",
+      "examples": [
+        {
+          "target": "Je suis en train de cuisiner.",
+          "en": "I am (right now) cooking.",
+          "note": "ongoing"
+        },
+        {
+          "target": "Ils étaient en train de partir.",
+          "en": "They were in the middle of leaving.",
+          "note": "past"
+        }
+      ],
+      "commonErrors": [
+        "Adding en train de to every present verb."
+      ],
+      "exercise": {
+        "question": "Choose: Elle est en train de ___ .",
+        "options": [
+          "dort",
+          "dormie",
+          "dormant",
+          "dormir"
+        ],
+        "answer": 3,
+        "explanation": "Infinitive after de."
+      }
+    },
+    {
+      "id": "fr-g-a2-30",
+      "title": "Venir de + infinitive",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "venir de + infinitive = to have just done",
+      "explanation": "This structure reports a very recent event. In the imparfait it means had just done.",
+      "examples": [
+        {
+          "target": "Le train vient de partir.",
+          "en": "The train has just left.",
+          "note": "recent"
+        },
+        {
+          "target": "Je venais de manger.",
+          "en": "I had just eaten.",
+          "note": "imparfait"
+        }
+      ],
+      "commonErrors": [
+        "Confusing with venir de + place (origin)."
+      ],
+      "exercise": {
+        "question": "Choose: Nous venons de ___ le film.",
+        "options": [
+          "voyons",
+          "vu",
+          "voir",
+          "voyant"
+        ],
+        "answer": 2,
+        "explanation": "Infinitive after venir de."
+      }
+    },
+    {
+      "id": "fr-g-b1-01",
+      "title": "Imparfait vs passé composé",
+      "level": "B1",
+      "category": "Past tenses",
+      "form": "background/habit = imparfait; completed event = passé composé",
+      "explanation": "Narratives mix both: the imparfait sets the scene and the passé composé moves the story forward. A sudden event interrupting an ongoing one takes the passé composé.",
+      "examples": [
+        {
+          "target": "Je dormais quand le téléphone a sonné.",
+          "en": "I was sleeping when the phone rang.",
+          "note": "interruption"
+        },
+        {
+          "target": "Il pleuvait, alors nous sommes restés.",
+          "en": "It was raining, so we stayed.",
+          "note": "cause + result"
+        }
+      ],
+      "commonErrors": [
+        "Using imparfait for a single completed event."
+      ],
+      "exercise": {
+        "question": "Choose: Pendant que je cuisinais, il ___ .",
+        "options": [
+          "entrait toujours",
+          "entre hier",
+          "est entré",
+          "entrera hier"
+        ],
+        "answer": 2,
+        "explanation": "Sudden completed event: passé composé."
+      }
+    },
+    {
+      "id": "fr-g-b1-02",
+      "title": "Plus-que-parfait",
+      "level": "B1",
+      "category": "Past tenses",
+      "form": "avoir/être (imparfait) + past participle",
+      "explanation": "The plus-que-parfait places one past event before another past event. It corresponds to English had done.",
+      "examples": [
+        {
+          "target": "Quand je suis arrivé, elle était déjà partie.",
+          "en": "When I arrived, she had already left.",
+          "note": "earlier past"
+        },
+        {
+          "target": "Il avait oublié ses clés.",
+          "en": "He had forgotten his keys.",
+          "note": "before another moment"
+        }
+      ],
+      "commonErrors": [
+        "Using passé composé for both events when order matters."
+      ],
+      "exercise": {
+        "question": "Choose: Nous ___ déjà mangé quand il est venu.",
+        "options": [
+          "avons",
+          "avions",
+          "aurons",
+          "ayons"
+        ],
+        "answer": 1,
+        "explanation": "Avoir in imparfait: avions."
+      }
+    },
+    {
+      "id": "fr-g-b1-03",
+      "title": "Futur simple: irregular stems",
+      "level": "B1",
+      "category": "Future",
+      "form": "être→ser-, avoir→aur-, aller→ir-, faire→fer-, venir→viendr-, pouvoir→pourr-",
+      "explanation": "A dozen common verbs have irregular future stems but regular endings. The conditional uses these same stems.",
+      "examples": [
+        {
+          "target": "Je serai là à midi.",
+          "en": "I will be there at noon.",
+          "note": "être"
+        },
+        {
+          "target": "Ils viendront demain.",
+          "en": "They will come tomorrow.",
+          "note": "venir"
+        }
+      ],
+      "commonErrors": [
+        "Building *je êtrai from the infinitive."
+      ],
+      "exercise": {
+        "question": "Future of faire: je ___",
+        "options": [
+          "ferai",
+          "faisai",
+          "fairai",
+          "ferais"
+        ],
+        "answer": 0,
+        "explanation": "Stem fer- + -ai."
+      }
+    },
+    {
+      "id": "fr-g-b1-04",
+      "title": "Conditionnel présent",
+      "level": "B1",
+      "category": "Conditionnel",
+      "form": "future stem + imparfait endings: je parlerais",
+      "explanation": "The conditional expresses hypothesis, politeness and unconfirmed news. With si + imparfait it gives the result of an unreal condition.",
+      "examples": [
+        {
+          "target": "Si j'avais le temps, je voyagerais.",
+          "en": "If I had time, I would travel.",
+          "note": "hypothesis"
+        },
+        {
+          "target": "Ce serait une bonne idée.",
+          "en": "That would be a good idea.",
+          "note": "soft opinion"
+        }
+      ],
+      "commonErrors": [
+        "Putting conditional after si in standard French."
+      ],
+      "exercise": {
+        "question": "Choose: Si tu venais, nous ___ contents.",
+        "options": [
+          "sommes",
+          "serons hier",
+          "serions",
+          "soyons"
+        ],
+        "answer": 2,
+        "explanation": "Conditional in result clause."
+      }
+    },
+    {
+      "id": "fr-g-b1-05",
+      "title": "Subjonctif présent: formation",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "ils stem + -e, -es, -e, -ions, -iez, -ent",
+      "explanation": "Take the ils present stem for most verbs; nous/vous forms often match the imparfait. Être, avoir, aller, faire, pouvoir, savoir and vouloir are irregular.",
+      "examples": [
+        {
+          "target": "Il faut que tu viennes.",
+          "en": "You must come.",
+          "note": "venir"
+        },
+        {
+          "target": "Je veux qu'elle soit heureuse.",
+          "en": "I want her to be happy.",
+          "note": "être: soit"
+        }
+      ],
+      "commonErrors": [
+        "Using indicative after il faut que."
+      ],
+      "exercise": {
+        "question": "Subjunctive: il faut que nous ___ . (partir)",
+        "options": [
+          "partions",
+          "partons",
+          "partirons",
+          "partîmes"
+        ],
+        "answer": 0,
+        "explanation": "Nous partions."
+      }
+    },
+    {
+      "id": "fr-g-b1-06",
+      "title": "Subjonctif after will and necessity",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "vouloir que, il faut que, souhaiter que + subjonctif",
+      "explanation": "When the subject changes after an expression of will or necessity, the second verb goes into the subjunctive. With the same subject, use the infinitive instead.",
+      "examples": [
+        {
+          "target": "Je veux que tu restes.",
+          "en": "I want you to stay.",
+          "note": "different subjects"
+        },
+        {
+          "target": "Je veux rester.",
+          "en": "I want to stay.",
+          "note": "same subject, infinitive"
+        }
+      ],
+      "commonErrors": [
+        "Saying *je veux que je reste for same subject."
+      ],
+      "exercise": {
+        "question": "Choose: Il faut que vous ___ à l'heure.",
+        "options": [
+          "êtes",
+          "serez",
+          "soyez",
+          "étiez"
+        ],
+        "answer": 2,
+        "explanation": "Être subjunctive: soyez."
+      }
+    },
+    {
+      "id": "fr-g-b1-07",
+      "title": "Relative pronoun dont",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "dont replaces de + noun: le livre dont je parle",
+      "explanation": "Dont covers possession and verbs built with de, such as parler de and avoir besoin de. It cannot follow a preposition.",
+      "examples": [
+        {
+          "target": "C'est l'ami dont je t'ai parlé.",
+          "en": "He is the friend I told you about.",
+          "note": "parler de"
+        },
+        {
+          "target": "La maison dont le toit est rouge.",
+          "en": "The house whose roof is red.",
+          "note": "possession"
+        }
+      ],
+      "commonErrors": [
+        "Saying *le livre de que je parle."
+      ],
+      "exercise": {
+        "question": "Choose: Voici le projet ___ je suis fier.",
+        "options": [
+          "que",
+          "qui",
+          "où",
+          "dont"
+        ],
+        "answer": 3,
+        "explanation": "Être fier de → dont."
+      }
+    },
+    {
+      "id": "fr-g-b1-08",
+      "title": "Relative où and lequel",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "où for place/time; lequel/laquelle after prepositions",
+      "explanation": "Où refers to a place or a moment. After prepositions like avec, sur, pour, use lequel forms agreeing with the noun.",
+      "examples": [
+        {
+          "target": "Le jour où nous nous sommes rencontrés.",
+          "en": "The day we met.",
+          "note": "time"
+        },
+        {
+          "target": "La chaise sur laquelle il est assis.",
+          "en": "The chair he is sitting on.",
+          "note": "prep + laquelle"
+        }
+      ],
+      "commonErrors": [
+        "Using où after a preposition."
+      ],
+      "exercise": {
+        "question": "Choose: L'outil avec ___ il travaille.",
+        "options": [
+          "qui",
+          "lequel",
+          "dont",
+          "où"
+        ],
+        "answer": 1,
+        "explanation": "Avec lequel, masculine."
+      }
+    },
+    {
+      "id": "fr-g-b1-09",
+      "title": "Ce qui, ce que, ce dont",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "ce qui (subject), ce que (object), ce dont (de)",
+      "explanation": "These mean what or which in a general sense. Ce qui me plaît, ce que je veux, ce dont j'ai besoin.",
+      "examples": [
+        {
+          "target": "Ce qui compte, c'est la santé.",
+          "en": "What matters is health.",
+          "note": "subject"
+        },
+        {
+          "target": "Dis-moi ce que tu penses.",
+          "en": "Tell me what you think.",
+          "note": "object"
+        }
+      ],
+      "commonErrors": [
+        "Using ce que as subject."
+      ],
+      "exercise": {
+        "question": "Choose: ___ m'étonne, c'est son calme.",
+        "options": [
+          "Ce que",
+          "Ce dont",
+          "Ce à quoi",
+          "Ce qui"
+        ],
+        "answer": 3,
+        "explanation": "Subject: ce qui."
+      }
+    },
+    {
+      "id": "fr-g-b1-10",
+      "title": "Passive voice (intro)",
+      "level": "B1",
+      "category": "Voice",
+      "form": "être + past participle (+ par + agent)",
+      "explanation": "The passive shifts focus to the receiver of the action. The participle agrees with the subject and the tense sits on être.",
+      "examples": [
+        {
+          "target": "La lettre a été envoyée hier.",
+          "en": "The letter was sent yesterday.",
+          "note": "past passive"
+        },
+        {
+          "target": "Ce pont est construit en pierre.",
+          "en": "This bridge is built of stone.",
+          "note": "present"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting participle agreement."
+      ],
+      "exercise": {
+        "question": "Choose: Les portes sont ___ à 20h.",
+        "options": [
+          "fermé",
+          "fermés",
+          "fermer",
+          "fermées"
+        ],
+        "answer": 3,
+        "explanation": "Feminine plural: fermées."
+      }
+    },
+    {
+      "id": "fr-g-b1-11",
+      "title": "Causative faire + infinitive",
+      "level": "B1",
+      "category": "Structures",
+      "form": "faire + infinitive = to have something done",
+      "explanation": "Faire followed by an infinitive means arranging for someone else to act. Je fais réparer ma voiture means I have my car repaired.",
+      "examples": [
+        {
+          "target": "Elle fait couper ses cheveux.",
+          "en": "She has her hair cut.",
+          "note": "service"
+        },
+        {
+          "target": "Il nous a fait rire.",
+          "en": "He made us laugh.",
+          "note": "cause"
+        }
+      ],
+      "commonErrors": [
+        "Adding par unnecessarily in simple cases."
+      ],
+      "exercise": {
+        "question": "Choose: Nous faisons ___ la maison.",
+        "options": [
+          "peinte",
+          "peignons",
+          "peint",
+          "peindre"
+        ],
+        "answer": 3,
+        "explanation": "Infinitive after faire."
+      }
+    },
+    {
+      "id": "fr-g-b1-12",
+      "title": "Double object pronouns",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "me/te/nous/vous + le/la/les; le/la/les + lui/leur",
+      "explanation": "When two pronouns precede the verb, their order is fixed. Je le lui donne means I give it to him.",
+      "examples": [
+        {
+          "target": "Tu me le montres ?",
+          "en": "Will you show it to me?",
+          "note": "me + le"
+        },
+        {
+          "target": "Elle les leur envoie.",
+          "en": "She sends them to them.",
+          "note": "les + leur"
+        }
+      ],
+      "commonErrors": [
+        "Reversing order: *je lui le donne."
+      ],
+      "exercise": {
+        "question": "Choose: Je ___ donne. (it to her)",
+        "options": [
+          "lui le",
+          "la lui le",
+          "le lui",
+          "lui la le"
+        ],
+        "answer": 2,
+        "explanation": "Le lui."
+      }
+    },
+    {
+      "id": "fr-g-b1-13",
+      "title": "Pronouns y and en: position",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "y/en after other pronouns, before verb: je lui en parle",
+      "explanation": "Y and en come last among pronouns before the verb. En follows lui/leur, and y follows le/la/les in set patterns.",
+      "examples": [
+        {
+          "target": "Je lui en ai parlé.",
+          "en": "I spoke to him about it.",
+          "note": "lui + en"
+        },
+        {
+          "target": "Nous y allons demain.",
+          "en": "We are going there tomorrow.",
+          "note": "y alone"
+        }
+      ],
+      "commonErrors": [
+        "Placing en before lui."
+      ],
+      "exercise": {
+        "question": "Choose: Elle ___ a acheté trois. (of them)",
+        "options": [
+          "y",
+          "les en",
+          "en les",
+          "en"
+        ],
+        "answer": 3,
+        "explanation": "En + number."
+      }
+    },
+    {
+      "id": "fr-g-b1-14",
+      "title": "Reported speech (present)",
+      "level": "B1",
+      "category": "Reported speech",
+      "form": "dire que + statement; tense unchanged if reporting verb present",
+      "explanation": "After a present reporting verb, tenses stay as in the original words. Pronouns and time words may still shift.",
+      "examples": [
+        {
+          "target": "Il dit qu'il est fatigué.",
+          "en": "He says he is tired.",
+          "note": "present kept"
+        },
+        {
+          "target": "Elle annonce qu'elle partira.",
+          "en": "She announces she will leave.",
+          "note": "future kept"
+        }
+      ],
+      "commonErrors": [
+        "Backshifting when reporting verb is present."
+      ],
+      "exercise": {
+        "question": "Choose: Paul dit ___ il vient.",
+        "options": [
+          "que est-ce",
+          "si que",
+          "qu'",
+          "de ce"
+        ],
+        "answer": 2,
+        "explanation": "Dire que."
+      }
+    },
+    {
+      "id": "fr-g-b1-15",
+      "title": "Indirect questions",
+      "level": "B1",
+      "category": "Questions",
+      "form": "je demande si / où / ce que + statement order",
+      "explanation": "Indirect questions lose inversion and question marks. Est-ce que becomes si for yes/no questions.",
+      "examples": [
+        {
+          "target": "Je me demande s'il viendra.",
+          "en": "I wonder whether he will come.",
+          "note": "si"
+        },
+        {
+          "target": "Dis-moi où tu habites.",
+          "en": "Tell me where you live.",
+          "note": "statement order"
+        }
+      ],
+      "commonErrors": [
+        "Keeping inversion: *dis-moi où habites-tu."
+      ],
+      "exercise": {
+        "question": "Choose: Savez-vous ___ il est parti ?",
+        "options": [
+          "pourquoi est-ce que",
+          "que pourquoi",
+          "pourquoi",
+          "si pourquoi"
+        ],
+        "answer": 2,
+        "explanation": "Pourquoi + statement order."
+      }
+    },
+    {
+      "id": "fr-g-b1-16",
+      "title": "Gérondif (intro)",
+      "level": "B1",
+      "category": "Verb forms",
+      "form": "en + participe présent: en marchant",
+      "explanation": "The gérondif expresses simultaneity or manner, like English while/by doing. Its subject must match the main verb's subject.",
+      "examples": [
+        {
+          "target": "Il écoute de la musique en travaillant.",
+          "en": "He listens to music while working.",
+          "note": "simultaneous"
+        },
+        {
+          "target": "En prenant ce raccourci, tu gagneras du temps.",
+          "en": "By taking this shortcut, you will save time.",
+          "note": "means"
+        }
+      ],
+      "commonErrors": [
+        "Using different subjects for both verbs."
+      ],
+      "exercise": {
+        "question": "Choose: Elle chante en ___ .",
+        "options": [
+          "cuisinant",
+          "cuisiner",
+          "cuisine",
+          "cuisinée"
+        ],
+        "answer": 0,
+        "explanation": "En + participe présent."
+      }
+    },
+    {
+      "id": "fr-g-b1-17",
+      "title": "Participe présent",
+      "level": "B1",
+      "category": "Verb forms",
+      "form": "nous stem + -ant (être: étant, avoir: ayant, savoir: sachant)",
+      "explanation": "The present participle is invariable when verbal. As an adjective it agrees: une histoire intéressante.",
+      "examples": [
+        {
+          "target": "Les enfants jouant dehors rient.",
+          "en": "The children playing outside are laughing.",
+          "note": "verbal"
+        },
+        {
+          "target": "C'est une idée intéressante.",
+          "en": "It is an interesting idea.",
+          "note": "adjective"
+        }
+      ],
+      "commonErrors": [
+        "Agreeing the verbal participle."
+      ],
+      "exercise": {
+        "question": "Participe présent of finir?",
+        "options": [
+          "finant",
+          "finissée",
+          "finissant",
+          "fini"
+        ],
+        "answer": 2,
+        "explanation": "Finissant."
+      }
+    },
+    {
+      "id": "fr-g-b1-18",
+      "title": "Adverb position in compound tenses",
+      "level": "B1",
+      "category": "Adverbs",
+      "form": "short adverbs between auxiliary and participle",
+      "explanation": "Adverbs like déjà, souvent, bien and mal sit between avoir/être and the participle. Longer adverbs usually follow.",
+      "examples": [
+        {
+          "target": "J'ai déjà vu ce film.",
+          "en": "I have already seen this film.",
+          "note": "déjà"
+        },
+        {
+          "target": "Elle a bien dormi.",
+          "en": "She slept well.",
+          "note": "bien"
+        }
+      ],
+      "commonErrors": [
+        "Placing déjà after the participle in neutral style."
+      ],
+      "exercise": {
+        "question": "Choose: Nous avons ___ compris. (well)",
+        "options": [
+          "bon",
+          "bonne",
+          "bien",
+          "mieux que"
+        ],
+        "answer": 2,
+        "explanation": "Bien between auxiliary and participle."
+      }
+    },
+    {
+      "id": "fr-g-b1-19",
+      "title": "Ne...que (restriction)",
+      "level": "B1",
+      "category": "Negation",
+      "form": "ne + verb + que = only",
+      "explanation": "Ne...que limits the statement rather than negating it fully. It can restrict subject, object or time depending on placement.",
+      "examples": [
+        {
+          "target": "Je ne bois que de l'eau.",
+          "en": "I drink only water.",
+          "note": "object"
+        },
+        {
+          "target": "Il ne vient que le lundi.",
+          "en": "He comes only on Mondays.",
+          "note": "time"
+        }
+      ],
+      "commonErrors": [
+        "Adding pas: *je ne bois pas que."
+      ],
+      "exercise": {
+        "question": "Choose: Elle n'a ___ dix euros.",
+        "options": [
+          "que",
+          "pas que",
+          "rien que",
+          "plus que"
+        ],
+        "answer": 0,
+        "explanation": "Ne...que = only."
+      }
+    },
+    {
+      "id": "fr-g-b1-20",
+      "title": "Meilleur vs mieux",
+      "level": "B1",
+      "category": "Comparison",
+      "form": "meilleur (adjective, better); mieux (adverb, better)",
+      "explanation": "Meilleur qualifies a noun, mieux qualifies a verb. Le meilleur is the best; le mieux is best in manner.",
+      "examples": [
+        {
+          "target": "Ce vin est meilleur.",
+          "en": "This wine is better.",
+          "note": "adjective"
+        },
+        {
+          "target": "Elle chante mieux que moi.",
+          "en": "She sings better than me.",
+          "note": "adverb"
+        }
+      ],
+      "commonErrors": [
+        "Saying *il parle meilleur."
+      ],
+      "exercise": {
+        "question": "Choose: Tu travailles ___ aujourd'hui.",
+        "options": [
+          "meilleur",
+          "mieux",
+          "meilleure",
+          "le meilleur"
+        ],
+        "answer": 1,
+        "explanation": "Verb → mieux."
+      }
+    },
+    {
+      "id": "fr-g-b1-21",
+      "title": "Indefinites: aucun, chacun, plusieurs",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "aucun(e) + ne; chacun(e); plusieurs (invariable)",
+      "explanation": "Aucun pairs with ne and is singular. Chacun means each one, plusieurs means several and never changes.",
+      "examples": [
+        {
+          "target": "Aucun élève n'est absent.",
+          "en": "No student is absent.",
+          "note": "aucun + ne"
+        },
+        {
+          "target": "Chacun a son opinion.",
+          "en": "Everyone has their own opinion.",
+          "note": "chacun"
+        }
+      ],
+      "commonErrors": [
+        "Using plusieurs with a singular noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ a reçu un prix. (each one, m.)",
+        "options": [
+          "Chacun",
+          "Aucun les",
+          "Plusieurs",
+          "Chaque un"
+        ],
+        "answer": 0,
+        "explanation": "Chacun."
+      }
+    },
+    {
+      "id": "fr-g-b1-22",
+      "title": "Verb-dependent prepositions",
+      "level": "B1",
+      "category": "Prepositions",
+      "form": "penser à, rêver de, s'occuper de, participer à, dépendre de",
+      "explanation": "The preposition belongs to the verb and must be memorised with it. It also decides whether y, en or dont is used later.",
+      "examples": [
+        {
+          "target": "Je pense à toi.",
+          "en": "I am thinking of you.",
+          "note": "penser à"
+        },
+        {
+          "target": "Ça dépend du temps.",
+          "en": "It depends on the weather.",
+          "note": "dépendre de"
+        }
+      ],
+      "commonErrors": [
+        "Translating the English preposition word for word."
+      ],
+      "exercise": {
+        "question": "Choose: Elle s'occupe ___ enfants.",
+        "options": [
+          "aux",
+          "les",
+          "des",
+          "par"
+        ],
+        "answer": 2,
+        "explanation": "S'occuper de + les = des."
+      }
+    },
+    {
+      "id": "fr-g-b1-23",
+      "title": "Si + present → future",
+      "level": "B1",
+      "category": "Conditionals",
+      "form": "si + présent, futur simple",
+      "explanation": "For a real possible condition, si takes the present and the result takes the future. Never put the future directly after si here.",
+      "examples": [
+        {
+          "target": "S'il pleut, nous resterons.",
+          "en": "If it rains, we will stay.",
+          "note": "real condition"
+        },
+        {
+          "target": "Si tu étudies, tu réussiras.",
+          "en": "If you study, you will succeed.",
+          "note": "result future"
+        }
+      ],
+      "commonErrors": [
+        "Saying *si tu étudieras."
+      ],
+      "exercise": {
+        "question": "Choose: Si elle vient, je ___ content.",
+        "options": [
+          "serais hier",
+          "sois",
+          "étais demain",
+          "serai"
+        ],
+        "answer": 3,
+        "explanation": "Future result."
+      }
+    },
+    {
+      "id": "fr-g-b1-24",
+      "title": "Si + imparfait → conditionnel",
+      "level": "B1",
+      "category": "Conditionals",
+      "form": "si + imparfait, conditionnel présent",
+      "explanation": "This pattern imagines a present situation that is not real. Si j'étais riche, je voyagerais.",
+      "examples": [
+        {
+          "target": "Si nous avions une voiture, nous partirions.",
+          "en": "If we had a car, we would leave.",
+          "note": "unreal present"
+        },
+        {
+          "target": "À ta place, je refuserais.",
+          "en": "In your place, I would refuse.",
+          "note": "à ta place"
+        }
+      ],
+      "commonErrors": [
+        "Conditional after si: *si j'aurais."
+      ],
+      "exercise": {
+        "question": "Choose: Si je ___ toi, je partirais.",
+        "options": [
+          "étais",
+          "serais",
+          "suis demain",
+          "sois"
+        ],
+        "answer": 0,
+        "explanation": "Imparfait after si."
+      }
+    },
+    {
+      "id": "fr-g-b1-25",
+      "title": "Conjunctions with subjunctive",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "bien que, pour que, avant que, jusqu'à ce que + subjonctif",
+      "explanation": "Several conjunctions always trigger the subjunctive, notably bien que (although) and pour que (so that). Après que, by contrast, takes the indicative.",
+      "examples": [
+        {
+          "target": "Bien qu'il soit fatigué, il continue.",
+          "en": "Although he is tired, he continues.",
+          "note": "bien que"
+        },
+        {
+          "target": "Parle fort pour que tout le monde entende.",
+          "en": "Speak loudly so everyone can hear.",
+          "note": "pour que"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after bien que."
+      ],
+      "exercise": {
+        "question": "Choose: Bien qu'elle ___ malade, elle travaille.",
+        "options": [
+          "soit",
+          "est",
+          "sera",
+          "était"
+        ],
+        "answer": 0,
+        "explanation": "Subjunctive after bien que."
+      }
+    },
+    {
+      "id": "fr-g-b1-26",
+      "title": "Avant de / après avoir",
+      "level": "B1",
+      "category": "Structures",
+      "form": "avant de + infinitive; après avoir/être + participle",
+      "explanation": "With the same subject, avant de plus infinitive replaces avant que plus subjunctive. Après requires the perfect infinitive.",
+      "examples": [
+        {
+          "target": "Lave-toi les mains avant de manger.",
+          "en": "Wash your hands before eating.",
+          "note": "avant de"
+        },
+        {
+          "target": "Après avoir fini, il est sorti.",
+          "en": "After finishing, he went out.",
+          "note": "après avoir"
+        }
+      ],
+      "commonErrors": [
+        "Saying *après finir."
+      ],
+      "exercise": {
+        "question": "Choose: Après ___ , nous partirons. (eat)",
+        "options": [
+          "manger hier",
+          "avoir mangé",
+          "mangé avoir",
+          "mangeant"
+        ],
+        "answer": 1,
+        "explanation": "Après avoir + participle."
+      }
+    },
+    {
+      "id": "fr-g-b1-27",
+      "title": "Adjective + de + infinitive",
+      "level": "B1",
+      "category": "Structures",
+      "form": "content de, prêt à, facile à, difficile de",
+      "explanation": "Adjectives take à or de before an infinitive depending on the expression. Il est facile de comprendre, but ce texte est facile à comprendre.",
+      "examples": [
+        {
+          "target": "Je suis content de te voir.",
+          "en": "I am happy to see you.",
+          "note": "content de"
+        },
+        {
+          "target": "Elle est prête à partir.",
+          "en": "She is ready to leave.",
+          "note": "prêt à"
+        }
+      ],
+      "commonErrors": [
+        "Mixing facile à and facile de constructions."
+      ],
+      "exercise": {
+        "question": "Choose: Ce livre est facile ___ lire.",
+        "options": [
+          "de",
+          "pour de",
+          "en",
+          "à"
+        ],
+        "answer": 3,
+        "explanation": "Thing + facile à."
+      }
+    },
+    {
+      "id": "fr-g-b1-28",
+      "title": "Articles with countries and languages",
+      "level": "B1",
+      "category": "Articles",
+      "form": "en France (f), au Japon (m), aux États-Unis; parler français",
+      "explanation": "Feminine countries take en, masculine au, plural aux. Languages after parler usually take no article.",
+      "examples": [
+        {
+          "target": "Ils vivent au Canada.",
+          "en": "They live in Canada.",
+          "note": "masculine"
+        },
+        {
+          "target": "Elle parle japonais et anglais.",
+          "en": "She speaks Japanese and English.",
+          "note": "no article"
+        }
+      ],
+      "commonErrors": [
+        "Saying *en Japon."
+      ],
+      "exercise": {
+        "question": "Choose: Nous allons ___ Mexique.",
+        "options": [
+          "en",
+          "au",
+          "à la",
+          "aux"
+        ],
+        "answer": 1,
+        "explanation": "Le Mexique → au."
+      }
+    },
+    {
+      "id": "fr-g-b1-29",
+      "title": "Feminine professions",
+      "level": "B1",
+      "category": "Nouns",
+      "form": "un acteur/une actrice; un professeur/une professeure; une médecin",
+      "explanation": "Many profession nouns now have accepted feminine forms. Usage varies, so follow the person's own preferred title.",
+      "examples": [
+        {
+          "target": "Elle est ingénieure.",
+          "en": "She is an engineer.",
+          "note": "feminine form"
+        },
+        {
+          "target": "La maire a parlé.",
+          "en": "The mayor (f.) spoke.",
+          "note": "la maire"
+        }
+      ],
+      "commonErrors": [
+        "Assuming professions stay masculine for women."
+      ],
+      "exercise": {
+        "question": "Choose: Marie est ___ . (actress)",
+        "options": [
+          "acteur",
+          "actrice",
+          "acteuse",
+          "actriceuse"
+        ],
+        "answer": 1,
+        "explanation": "Une actrice."
+      }
+    },
+    {
+      "id": "fr-g-b1-30",
+      "title": "Discourse connectors (B1)",
+      "level": "B1",
+      "category": "Discourse",
+      "form": "d'abord, ensuite, puis, enfin; pourtant, cependant, donc",
+      "explanation": "Connectors organise a story or argument in sequence. Pourtant and cependant introduce a contrast with what precedes.",
+      "examples": [
+        {
+          "target": "D'abord, nous avons visité le musée, ensuite le parc.",
+          "en": "First we visited the museum, then the park.",
+          "note": "sequence"
+        },
+        {
+          "target": "Il est riche, pourtant il vit simplement.",
+          "en": "He is rich, yet he lives simply.",
+          "note": "contrast"
+        }
+      ],
+      "commonErrors": [
+        "Starting every sentence with et."
+      ],
+      "exercise": {
+        "question": "Contrast connector: Il pleut, ___ nous sortons.",
+        "options": [
+          "d'abord",
+          "ensuite",
+          "pourtant",
+          "enfin"
+        ],
+        "answer": 2,
+        "explanation": "Pourtant = yet."
+      }
+    },
+    {
+      "id": "fr-g-b2-01",
+      "title": "Subjonctif passé",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "avoir/être (subjonctif) + past participle",
+      "explanation": "The past subjunctive shows the subordinate action happened before the main verb. Je suis content que tu sois venu.",
+      "examples": [
+        {
+          "target": "Je regrette qu'elle soit partie.",
+          "en": "I am sorry she has left.",
+          "note": "être subjunctive"
+        },
+        {
+          "target": "Bien qu'il ait plu, la fête continue.",
+          "en": "Although it rained, the party goes on.",
+          "note": "avoir subjunctive"
+        }
+      ],
+      "commonErrors": [
+        "Using present subjunctive for a completed prior action."
+      ],
+      "exercise": {
+        "question": "Choose: Il faut que tu ___ fini avant midi.",
+        "options": [
+          "as",
+          "auras",
+          "avais",
+          "aies"
+        ],
+        "answer": 3,
+        "explanation": "Avoir subjunctive: aies."
+      }
+    },
+    {
+      "id": "fr-g-b2-02",
+      "title": "Subjonctif vs indicatif: certainty",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "il est certain que + indicatif; il est possible que + subjonctif",
+      "explanation": "Certainty and fact take the indicative, doubt and possibility take the subjunctive. The meaning of the main clause decides.",
+      "examples": [
+        {
+          "target": "Il est évident qu'elle a raison.",
+          "en": "It is obvious she is right.",
+          "note": "certainty"
+        },
+        {
+          "target": "Il est possible qu'il vienne.",
+          "en": "It is possible he will come.",
+          "note": "possibility"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive after il est certain que."
+      ],
+      "exercise": {
+        "question": "Choose: Je suis sûr qu'il ___ là.",
+        "options": [
+          "soit",
+          "serait que",
+          "fût",
+          "est"
+        ],
+        "answer": 3,
+        "explanation": "Certainty → indicative."
+      }
+    },
+    {
+      "id": "fr-g-b2-03",
+      "title": "Subjonctif after emotion and doubt",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "être heureux que, regretter que, douter que + subjonctif",
+      "explanation": "Emotions about someone else's action and expressions of doubt trigger the subjunctive. Je doute qu'il dise la vérité.",
+      "examples": [
+        {
+          "target": "Nous sommes ravis que vous soyez là.",
+          "en": "We are delighted you are here.",
+          "note": "emotion"
+        },
+        {
+          "target": "Je doute qu'elle accepte.",
+          "en": "I doubt she will accept.",
+          "note": "doubt"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after je doute que."
+      ],
+      "exercise": {
+        "question": "Choose: Elle craint que nous ___ en retard.",
+        "options": [
+          "sommes",
+          "serons",
+          "étions",
+          "soyons"
+        ],
+        "answer": 3,
+        "explanation": "Fear → subjunctive."
+      }
+    },
+    {
+      "id": "fr-g-b2-04",
+      "title": "Passive: agent par vs de",
+      "level": "B2",
+      "category": "Voice",
+      "form": "être + participle + par (action) / de (state, feeling)",
+      "explanation": "Par introduces the agent of an action, de often accompanies states and feelings. Aimé de tous, construit par un architecte.",
+      "examples": [
+        {
+          "target": "Le roman a été écrit par une jeune auteure.",
+          "en": "The novel was written by a young author.",
+          "note": "par"
+        },
+        {
+          "target": "Il est respecté de ses collègues.",
+          "en": "He is respected by his colleagues.",
+          "note": "de"
+        }
+      ],
+      "commonErrors": [
+        "Using par with aimé in set phrases."
+      ],
+      "exercise": {
+        "question": "Choose: La maison a été vendue ___ l'agence.",
+        "options": [
+          "de la part",
+          "avec de",
+          "par",
+          "en"
+        ],
+        "answer": 2,
+        "explanation": "Agent of action: par."
+      }
+    },
+    {
+      "id": "fr-g-b2-05",
+      "title": "Gérondif: condition and manner",
+      "level": "B2",
+      "category": "Verb forms",
+      "form": "en + participe présent = by/if/when doing",
+      "explanation": "Beyond simultaneity, the gérondif can express means or condition. En travaillant dur, tu réussiras.",
+      "examples": [
+        {
+          "target": "En appuyant sur ce bouton, tu ouvriras la porte.",
+          "en": "By pressing this button, you will open the door.",
+          "note": "means"
+        },
+        {
+          "target": "Tout en souriant, elle a refusé.",
+          "en": "While smiling, she refused.",
+          "note": "tout en"
+        }
+      ],
+      "commonErrors": [
+        "Confusing en + participle with en + noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ ce train, vous arriverez plus tôt. (by taking)",
+        "options": [
+          "Prendre en",
+          "En prenant",
+          "Pris en",
+          "En pris"
+        ],
+        "answer": 1,
+        "explanation": "En prenant."
+      }
+    },
+    {
+      "id": "fr-g-b2-06",
+      "title": "Concordance des temps (reported past)",
+      "level": "B2",
+      "category": "Reported speech",
+      "form": "present→imparfait, passé composé→plus-que-parfait, futur→conditionnel",
+      "explanation": "When the reporting verb is past, tenses shift back one step. Il a dit qu'il viendrait renders he said he would come.",
+      "examples": [
+        {
+          "target": "Elle a dit qu'elle était fatiguée.",
+          "en": "She said she was tired.",
+          "note": "present→imparfait"
+        },
+        {
+          "target": "Il a promis qu'il appellerait.",
+          "en": "He promised he would call.",
+          "note": "future→conditional"
+        }
+      ],
+      "commonErrors": [
+        "Keeping present after a dit."
+      ],
+      "exercise": {
+        "question": "Il a dit : « Je pars. » → Il a dit qu'il ___.",
+        "options": [
+          "partait",
+          "part",
+          "partira",
+          "parte"
+        ],
+        "answer": 0,
+        "explanation": "Backshift to imparfait."
+      }
+    },
+    {
+      "id": "fr-g-b2-07",
+      "title": "Conditionnel passé",
+      "level": "B2",
+      "category": "Conditionnel",
+      "form": "aurais/serais + past participle",
+      "explanation": "The past conditional expresses regret, reproach or an unreal past result. Tu aurais dû me prévenir.",
+      "examples": [
+        {
+          "target": "J'aurais aimé te voir.",
+          "en": "I would have liked to see you.",
+          "note": "regret"
+        },
+        {
+          "target": "Vous auriez pu téléphoner !",
+          "en": "You could have phoned!",
+          "note": "reproach"
+        }
+      ],
+      "commonErrors": [
+        "Using conditionnel présent for past regret."
+      ],
+      "exercise": {
+        "question": "Choose: Sans toi, nous ___ perdus.",
+        "options": [
+          "serions hier",
+          "aurions été",
+          "avons été demain",
+          "soyons"
+        ],
+        "answer": 1,
+        "explanation": "Aurions été."
+      }
+    },
+    {
+      "id": "fr-g-b2-08",
+      "title": "Si + plus-que-parfait (unreal past)",
+      "level": "B2",
+      "category": "Conditionals",
+      "form": "si + plus-que-parfait, conditionnel passé",
+      "explanation": "This pattern imagines a different past and its result. Si tu avais étudié, tu aurais réussi.",
+      "examples": [
+        {
+          "target": "Si nous étions partis plus tôt, nous aurions eu le train.",
+          "en": "If we had left earlier, we would have caught the train.",
+          "note": "unreal past"
+        },
+        {
+          "target": "S'il avait plu, la fête aurait été annulée.",
+          "en": "If it had rained, the party would have been cancelled.",
+          "note": "result"
+        }
+      ],
+      "commonErrors": [
+        "Conditional in the si clause."
+      ],
+      "exercise": {
+        "question": "Choose: Si elle avait su, elle ___ venue.",
+        "options": [
+          "était",
+          "soit",
+          "serait",
+          "est"
+        ],
+        "answer": 2,
+        "explanation": "Conditionnel passé: serait venue."
+      }
+    },
+    {
+      "id": "fr-g-b2-09",
+      "title": "Relative pronouns: auquel, duquel",
+      "level": "B2",
+      "category": "Relative clauses",
+      "form": "à+lequel=auquel; de+lequel=duquel; feminine/plural agree",
+      "explanation": "Compound relatives follow prepositions and contract with à and de. Le projet auquel je participe, la raison pour laquelle il part.",
+      "examples": [
+        {
+          "target": "Voici le bureau dans lequel je travaille.",
+          "en": "Here is the office in which I work.",
+          "note": "dans lequel"
+        },
+        {
+          "target": "Les amis avec lesquels elle voyage.",
+          "en": "The friends with whom she travels.",
+          "note": "avec lesquels"
+        }
+      ],
+      "commonErrors": [
+        "Using qui after a preposition for things."
+      ],
+      "exercise": {
+        "question": "Choose: La ville ___ je pense est Lyon. (à)",
+        "options": [
+          "à qui",
+          "dont la",
+          "où laquelle",
+          "à laquelle"
+        ],
+        "answer": 3,
+        "explanation": "Penser à + laquelle."
+      }
+    },
+    {
+      "id": "fr-g-b2-10",
+      "title": "Dont: advanced uses",
+      "level": "B2",
+      "category": "Relative clauses",
+      "form": "dont + noun phrase: un auteur dont les livres...",
+      "explanation": "Dont can introduce a whole noun phrase expressing possession. C'est un écrivain dont les romans sont traduits partout.",
+      "examples": [
+        {
+          "target": "Une maison dont les fenêtres donnent sur la mer.",
+          "en": "A house whose windows overlook the sea.",
+          "note": "possession phrase"
+        },
+        {
+          "target": "Ce dont il a besoin, c'est de repos.",
+          "en": "What he needs is rest.",
+          "note": "ce dont"
+        }
+      ],
+      "commonErrors": [
+        "Repeating de after dont."
+      ],
+      "exercise": {
+        "question": "Choose: Un film ___ la fin surprend tout le monde.",
+        "options": [
+          "que",
+          "dont",
+          "qui",
+          "lequel"
+        ],
+        "answer": 1,
+        "explanation": "Dont + la fin."
+      }
+    },
+    {
+      "id": "fr-g-b2-11",
+      "title": "En and y with figurative verbs",
+      "level": "B2",
+      "category": "Pronouns",
+      "form": "s'en aller, en vouloir à, y arriver, s'y habituer",
+      "explanation": "En and y appear in many idiomatic verbs where translation is not literal. Je m'en vais means I am leaving.",
+      "examples": [
+        {
+          "target": "Il faut s'y habituer.",
+          "en": "One must get used to it.",
+          "note": "s'y habituer"
+        },
+        {
+          "target": "Ne m'en veux pas.",
+          "en": "Do not hold it against me.",
+          "note": "en vouloir à"
+        }
+      ],
+      "commonErrors": [
+        "Translating en word by word in idioms."
+      ],
+      "exercise": {
+        "question": "Choose: Nous nous en ___ maintenant. (leave)",
+        "options": [
+          "sommes allé",
+          "allons",
+          "va",
+          "allant"
+        ],
+        "answer": 1,
+        "explanation": "Nous nous en allons."
+      }
+    },
+    {
+      "id": "fr-g-b2-12",
+      "title": "Mise en relief: c'est...qui/que",
+      "level": "B2",
+      "category": "Emphasis",
+      "form": "c'est + highlighted element + qui/que",
+      "explanation": "Cleft sentences highlight one element of the sentence. C'est Marie qui a téléphoné stresses Marie, not someone else.",
+      "examples": [
+        {
+          "target": "C'est demain que nous partons.",
+          "en": "It is tomorrow that we leave.",
+          "note": "time highlighted"
+        },
+        {
+          "target": "Ce sont eux qui ont gagné.",
+          "en": "They are the ones who won.",
+          "note": "plural ce sont"
+        }
+      ],
+      "commonErrors": [
+        "Using qui after a highlighted object."
+      ],
+      "exercise": {
+        "question": "Choose: C'est ce livre ___ je cherche.",
+        "options": [
+          "qui",
+          "dont",
+          "où",
+          "que"
+        ],
+        "answer": 3,
+        "explanation": "Object highlighted: que."
+      }
+    },
+    {
+      "id": "fr-g-b2-13",
+      "title": "Inversion in formal questions",
+      "level": "B2",
+      "category": "Questions",
+      "form": "verb-subject inversion; -t- between vowels: parle-t-il ?",
+      "explanation": "Inversion is formal and common in writing. A euphonic t appears between two vowel sounds.",
+      "examples": [
+        {
+          "target": "Avez-vous réservé ?",
+          "en": "Have you booked?",
+          "note": "formal"
+        },
+        {
+          "target": "Comment s'appelle-t-elle ?",
+          "en": "What is her name?",
+          "note": "-t- insertion"
+        }
+      ],
+      "commonErrors": [
+        "Omitting the -t-: *parle-il."
+      ],
+      "exercise": {
+        "question": "Choose: Où ___ ? (formal, he goes)",
+        "options": [
+          "va-t-il",
+          "va il",
+          "il va-t",
+          "t-va-il"
+        ],
+        "answer": 0,
+        "explanation": "Va-t-il."
+      }
+    },
+    {
+      "id": "fr-g-b2-14",
+      "title": "Ne explétif (intro)",
+      "level": "B2",
+      "category": "Negation",
+      "form": "je crains qu'il ne vienne (ne without negative meaning)",
+      "explanation": "After verbs of fear and some conjunctions, a purely formal ne appears in the subjunctive clause. It does not negate the verb.",
+      "examples": [
+        {
+          "target": "Je crains qu'il ne soit trop tard.",
+          "en": "I fear it may be too late.",
+          "note": "formal ne"
+        },
+        {
+          "target": "Avant qu'il ne pleuve, rentrons.",
+          "en": "Before it rains, let's go in.",
+          "note": "avant que"
+        }
+      ],
+      "commonErrors": [
+        "Reading this ne as a real negation."
+      ],
+      "exercise": {
+        "question": "In « je crains qu'il ne vienne », ne is…",
+        "options": [
+          "formal, not negative",
+          "a full negation",
+          "a question marker",
+          "past tense"
+        ],
+        "answer": 0,
+        "explanation": "Ne explétif has no negative force."
+      }
+    },
+    {
+      "id": "fr-g-b2-15",
+      "title": "Concession: bien que, malgré, quoique",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "bien que/quoique + subjonctif; malgré + noun",
+      "explanation": "Concession admits a fact that might argue against the main clause. Malgré takes a noun, bien que takes a clause.",
+      "examples": [
+        {
+          "target": "Malgré la pluie, nous sommes sortis.",
+          "en": "Despite the rain, we went out.",
+          "note": "malgré + noun"
+        },
+        {
+          "target": "Quoiqu'il soit jeune, il est expérimenté.",
+          "en": "Although he is young, he is experienced.",
+          "note": "quoique + subj."
+        }
+      ],
+      "commonErrors": [
+        "Saying *malgré que in careful standard French."
+      ],
+      "exercise": {
+        "question": "Choose: ___ son âge, elle court vite.",
+        "options": [
+          "Bien que",
+          "Quoique",
+          "Pour que",
+          "Malgré"
+        ],
+        "answer": 3,
+        "explanation": "Malgré + noun."
+      }
+    },
+    {
+      "id": "fr-g-b2-16",
+      "title": "Cause: car, puisque, comme, étant donné que",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "car (justification); puisque (known fact); comme (cause first)",
+      "explanation": "Car justifies what was just said, puisque presents a known reason, and comme usually opens the sentence. Étant donné que is formal.",
+      "examples": [
+        {
+          "target": "Comme il pleuvait, nous sommes restés.",
+          "en": "As it was raining, we stayed.",
+          "note": "comme first"
+        },
+        {
+          "target": "Puisque tu insistes, j'accepte.",
+          "en": "Since you insist, I accept.",
+          "note": "known fact"
+        }
+      ],
+      "commonErrors": [
+        "Starting a sentence with car in formal writing."
+      ],
+      "exercise": {
+        "question": "Choose: ___ tu es là, aide-moi. (since)",
+        "options": [
+          "Puisque",
+          "Car que",
+          "Donc",
+          "Pourtant"
+        ],
+        "answer": 0,
+        "explanation": "Puisque."
+      }
+    },
+    {
+      "id": "fr-g-b2-17",
+      "title": "Consequence: donc, alors, si bien que",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "donc/alors + clause; si + adjective + que; tellement...que",
+      "explanation": "Consequence connectors show a result. Si bien que introduces the outcome of the preceding fact.",
+      "examples": [
+        {
+          "target": "Il a neigé, si bien que les routes sont fermées.",
+          "en": "It snowed, so the roads are closed.",
+          "note": "result"
+        },
+        {
+          "target": "Elle était si fatiguée qu'elle s'est endormie.",
+          "en": "She was so tired that she fell asleep.",
+          "note": "si...que"
+        }
+      ],
+      "commonErrors": [
+        "Using pour que for a real result instead of purpose."
+      ],
+      "exercise": {
+        "question": "Choose: Il est tard, ___ dépêchons-nous.",
+        "options": [
+          "donc",
+          "bien que",
+          "afin que",
+          "malgré"
+        ],
+        "answer": 0,
+        "explanation": "Donc for consequence."
+      }
+    },
+    {
+      "id": "fr-g-b2-18",
+      "title": "Purpose: afin que / afin de",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "afin que/pour que + subjonctif; afin de/pour + infinitive (same subject)",
+      "explanation": "Purpose clauses take the subjunctive when subjects differ. With one subject, the infinitive is used.",
+      "examples": [
+        {
+          "target": "Je parle lentement afin que tu comprennes.",
+          "en": "I speak slowly so that you understand.",
+          "note": "different subjects"
+        },
+        {
+          "target": "Il économise afin de voyager.",
+          "en": "He saves in order to travel.",
+          "note": "same subject"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive with same subject after afin que."
+      ],
+      "exercise": {
+        "question": "Choose: Elle chuchote pour ne pas ___ le bébé.",
+        "options": [
+          "réveiller",
+          "réveille",
+          "réveillée",
+          "réveillant"
+        ],
+        "answer": 0,
+        "explanation": "Pour + infinitive."
+      }
+    },
+    {
+      "id": "fr-g-b2-19",
+      "title": "Opposition: alors que, tandis que, en revanche",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "alors que/tandis que + clause; en revanche + sentence",
+      "explanation": "These contrast two facts, while en revanche balances an advantage against a drawback. Tandis que can also be purely temporal in older use.",
+      "examples": [
+        {
+          "target": "Il aime le thé, alors qu'elle préfère le café.",
+          "en": "He likes tea, whereas she prefers coffee.",
+          "note": "contrast"
+        },
+        {
+          "target": "C'est cher ; en revanche, c'est durable.",
+          "en": "It is expensive; on the other hand, it lasts.",
+          "note": "balance"
+        }
+      ],
+      "commonErrors": [
+        "Using en revanche inside a subordinate clause."
+      ],
+      "exercise": {
+        "question": "Choose: Paul est calme, ___ son frère est nerveux.",
+        "options": [
+          "afin que",
+          "tandis que",
+          "si bien que",
+          "pour que"
+        ],
+        "answer": 1,
+        "explanation": "Tandis que contrasts."
+      }
+    },
+    {
+      "id": "fr-g-b2-20",
+      "title": "Au cas où + conditionnel",
+      "level": "B2",
+      "category": "Conditionals",
+      "form": "au cas où + conditionnel (never subjunctive)",
+      "explanation": "Au cas où means in case and is followed by the conditional in standard French. Prends un parapluie au cas où il pleuvrait.",
+      "examples": [
+        {
+          "target": "Note mon numéro au cas où tu aurais un problème.",
+          "en": "Note my number in case you have a problem.",
+          "note": "precaution"
+        },
+        {
+          "target": "Au cas où il viendrait, préviens-moi.",
+          "en": "In case he comes, let me know.",
+          "note": "conditional"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive after au cas où."
+      ],
+      "exercise": {
+        "question": "Choose: Au cas où elle ___ , appelle-moi.",
+        "options": [
+          "appellerait",
+          "appelle que",
+          "ait appelé que",
+          "appeler"
+        ],
+        "answer": 0,
+        "explanation": "Conditional after au cas où."
+      }
+    },
+    {
+      "id": "fr-g-b2-21",
+      "title": "Irregular subjunctive stems",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "aller: aille/allions; vouloir: veuille/voulions; pouvoir: puisse; savoir: sache",
+      "explanation": "Several verbs have two subjunctive stems, one for singular/ils and one for nous/vous. Learn both for aller, vouloir and valoir.",
+      "examples": [
+        {
+          "target": "Il faut que j'aille à la banque.",
+          "en": "I must go to the bank.",
+          "note": "aille"
+        },
+        {
+          "target": "Bien que nous voulions aider, nous ne pouvons pas.",
+          "en": "Although we want to help, we cannot.",
+          "note": "voulions"
+        }
+      ],
+      "commonErrors": [
+        "Using *que je vais after il faut que."
+      ],
+      "exercise": {
+        "question": "Subjunctive of pouvoir: que je ___",
+        "options": [
+          "puisse",
+          "peux",
+          "pourrai",
+          "pouvais"
+        ],
+        "answer": 0,
+        "explanation": "Puisse."
+      }
+    },
+    {
+      "id": "fr-g-b2-22",
+      "title": "Participle agreement with avoir",
+      "level": "B2",
+      "category": "Past tenses",
+      "form": "agreement with a preceding direct object: les lettres que j'ai écrites",
+      "explanation": "With avoir, the participle agrees only with a direct object placed before it. That object often appears via que or a pronoun.",
+      "examples": [
+        {
+          "target": "La chanson que j'ai entendue.",
+          "en": "The song I heard.",
+          "note": "preceding object"
+        },
+        {
+          "target": "Je les ai vues hier.",
+          "en": "I saw them (f.) yesterday.",
+          "note": "pronoun les"
+        }
+      ],
+      "commonErrors": [
+        "Agreeing with an object after the verb."
+      ],
+      "exercise": {
+        "question": "Choose: Les pommes que j'ai ___ étaient mûres.",
+        "options": [
+          "mangées",
+          "mangé",
+          "mangés",
+          "manger"
+        ],
+        "answer": 0,
+        "explanation": "Feminine plural agreement."
+      }
+    },
+    {
+      "id": "fr-g-b2-23",
+      "title": "Perfect infinitive",
+      "level": "B2",
+      "category": "Verb forms",
+      "form": "avoir/être + past participle: après être parti, pour avoir réussi",
+      "explanation": "The perfect infinitive shows completion before the main action. Merci d'être venu thanks someone for having come.",
+      "examples": [
+        {
+          "target": "Après être rentrée, elle a téléphoné.",
+          "en": "After coming home, she phoned.",
+          "note": "être"
+        },
+        {
+          "target": "Il est puni pour avoir triché.",
+          "en": "He is punished for having cheated.",
+          "note": "pour avoir"
+        }
+      ],
+      "commonErrors": [
+        "Using simple infinitive after après."
+      ],
+      "exercise": {
+        "question": "Choose: Merci d'___ venu.",
+        "options": [
+          "avoir été que",
+          "es",
+          "étant que",
+          "être"
+        ],
+        "answer": 3,
+        "explanation": "D'être venu."
+      }
+    },
+    {
+      "id": "fr-g-b2-24",
+      "title": "Adjective position and meaning",
+      "level": "B2",
+      "category": "Adjectives",
+      "form": "ancien ami (former) / maison ancienne (old); propre, cher, seul",
+      "explanation": "Some adjectives change meaning with position. Un cher ami is a dear friend, un livre cher is an expensive book.",
+      "examples": [
+        {
+          "target": "Mon ancien professeur habite ici.",
+          "en": "My former teacher lives here.",
+          "note": "before = former"
+        },
+        {
+          "target": "Une église ancienne domine la place.",
+          "en": "An old church overlooks the square.",
+          "note": "after = old"
+        }
+      ],
+      "commonErrors": [
+        "Ignoring meaning change with position."
+      ],
+      "exercise": {
+        "question": "« Ma propre chambre » means…",
+        "options": [
+          "my clean room",
+          "my rented room",
+          "my own room",
+          "my big room"
+        ],
+        "answer": 2,
+        "explanation": "Propre before noun = own."
+      }
+    },
+    {
+      "id": "fr-g-b2-25",
+      "title": "Complex prepositions",
+      "level": "B2",
+      "category": "Prepositions",
+      "form": "à cause de, grâce à, en dépit de, à l'égard de, quant à",
+      "explanation": "À cause de gives a negative cause, grâce à a positive one. Quant à introduces a new topic: quant à moi, je refuse.",
+      "examples": [
+        {
+          "target": "Grâce à ton aide, j'ai réussi.",
+          "en": "Thanks to your help, I succeeded.",
+          "note": "positive cause"
+        },
+        {
+          "target": "Le match est annulé à cause de la neige.",
+          "en": "The match is cancelled because of snow.",
+          "note": "negative cause"
+        }
+      ],
+      "commonErrors": [
+        "Using grâce à for a misfortune."
+      ],
+      "exercise": {
+        "question": "Choose: ___ la grève, les trains sont annulés. (because of)",
+        "options": [
+          "Grâce à",
+          "À cause de",
+          "Quant à",
+          "Malgré de"
+        ],
+        "answer": 1,
+        "explanation": "Negative cause: à cause de."
+      }
+    },
+    {
+      "id": "fr-g-b2-26",
+      "title": "Article omission",
+      "level": "B2",
+      "category": "Articles",
+      "form": "professions, titles, lists, after sans, en + material",
+      "explanation": "Articles drop in set contexts: il est médecin, sans sucre, une table en bois. En here means made of.",
+      "examples": [
+        {
+          "target": "Elle travaille sans pause.",
+          "en": "She works without a break.",
+          "note": "sans"
+        },
+        {
+          "target": "Un collier en argent.",
+          "en": "A silver necklace.",
+          "note": "material"
+        }
+      ],
+      "commonErrors": [
+        "Saying *il est un médecin in a simple statement."
+      ],
+      "exercise": {
+        "question": "Choose: Il boit son café sans ___.",
+        "options": [
+          "le sucre que",
+          "sucre",
+          "du sucre",
+          "un sucres"
+        ],
+        "answer": 1,
+        "explanation": "Sans + bare noun."
+      }
+    },
+    {
+      "id": "fr-g-b2-27",
+      "title": "Nominalisation",
+      "level": "B2",
+      "category": "Style",
+      "form": "verb → noun: décider → la décision; arriver → l'arrivée",
+      "explanation": "Nominalisation makes style denser and more formal, common in news and administration. It often pairs with light verbs like prendre une décision.",
+      "examples": [
+        {
+          "target": "La décision a été annoncée hier.",
+          "en": "The decision was announced yesterday.",
+          "note": "noun style"
+        },
+        {
+          "target": "Son arrivée a surpris tout le monde.",
+          "en": "His arrival surprised everyone.",
+          "note": "arrivée"
+        }
+      ],
+      "commonErrors": [
+        "Overusing nominalisation in casual speech."
+      ],
+      "exercise": {
+        "question": "Nominalisation of développer?",
+        "options": [
+          "le développe",
+          "la développée",
+          "le développant",
+          "le développement"
+        ],
+        "answer": 3,
+        "explanation": "Le développement."
+      }
+    },
+    {
+      "id": "fr-g-b2-28",
+      "title": "Tout en + gérondif, tout + adjective",
+      "level": "B2",
+      "category": "Structures",
+      "form": "tout en travaillant; tout content (quite); toute honteuse (agreement before f. consonant)",
+      "explanation": "Tout intensifies the gérondif or an adjective. Before a feminine adjective starting with a consonant, it agrees: toute petite.",
+      "examples": [
+        {
+          "target": "Elle écoutait tout en prenant des notes.",
+          "en": "She listened while taking notes.",
+          "note": "tout en"
+        },
+        {
+          "target": "Il était tout étonné.",
+          "en": "He was quite astonished.",
+          "note": "intensifier"
+        }
+      ],
+      "commonErrors": [
+        "Agreeing tout before masculine adjectives."
+      ],
+      "exercise": {
+        "question": "Choose: Elle est ___ surprise. (quite, f.)",
+        "options": [
+          "tout",
+          "toute",
+          "tous",
+          "toutes les"
+        ],
+        "answer": 1,
+        "explanation": "Toute before feminine consonant-start adjective."
+      }
+    },
+    {
+      "id": "fr-g-b2-29",
+      "title": "Quel que soit, quelque...que",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "quel que soit + subjunctive; quelque + adjective + que + subjunctive",
+      "explanation": "These concessive structures mean whatever or however. Quel que soit le prix, je le prendrai.",
+      "examples": [
+        {
+          "target": "Quel que soit ton choix, je te soutiens.",
+          "en": "Whatever your choice, I support you.",
+          "note": "quel que soit"
+        },
+        {
+          "target": "Quelque fatigué qu'il soit, il continue.",
+          "en": "However tired he may be, he continues.",
+          "note": "quelque...que"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after quel que soit."
+      ],
+      "exercise": {
+        "question": "Choose: Quelles que ___ vos raisons, écrivez-les.",
+        "options": [
+          "sont",
+          "soient",
+          "seront",
+          "étaient"
+        ],
+        "answer": 1,
+        "explanation": "Subjunctive soient."
+      }
+    },
+    {
+      "id": "fr-g-b2-30",
+      "title": "Reported questions in the past",
+      "level": "B2",
+      "category": "Reported speech",
+      "form": "demander si/où/ce que + backshifted tense",
+      "explanation": "Past reporting backshifts indirect questions too. Il m'a demandé où j'habitais.",
+      "examples": [
+        {
+          "target": "Elle m'a demandé si je venais.",
+          "en": "She asked me whether I was coming.",
+          "note": "si + imparfait"
+        },
+        {
+          "target": "Je lui ai demandé ce qu'il voulait.",
+          "en": "I asked him what he wanted.",
+          "note": "ce que"
+        }
+      ],
+      "commonErrors": [
+        "Keeping inversion in reported questions."
+      ],
+      "exercise": {
+        "question": "Choose: Il a demandé ___ j'avais fini. (whether)",
+        "options": [
+          "si",
+          "est-ce que",
+          "que si",
+          "quoi si"
+        ],
+        "answer": 0,
+        "explanation": "Si for yes/no."
+      }
+    },
+    {
+      "id": "fr-g-c1-01",
+      "title": "Passé simple: regular recognition",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "parler: je parlai, il parla, ils parlèrent; finir: il finit; vendre: il vendit",
+      "explanation": "The passé simple is the narrative past of literature and formal history. At C1 you mainly need to recognise it while reading.",
+      "examples": [
+        {
+          "target": "Il entra, regarda autour de lui et sourit.",
+          "en": "He entered, looked around and smiled.",
+          "note": "narrative chain"
+        },
+        {
+          "target": "Nous arrivâmes à la tombée de la nuit.",
+          "en": "We arrived at nightfall.",
+          "note": "nous form"
+        }
+      ],
+      "commonErrors": [
+        "Using passé simple in casual conversation."
+      ],
+      "exercise": {
+        "question": "« Elle chanta » is which tense?",
+        "options": [
+          "imparfait",
+          "passé simple",
+          "futur",
+          "subjonctif"
+        ],
+        "answer": 1,
+        "explanation": "Chanta is passé simple."
+      }
+    },
+    {
+      "id": "fr-g-c1-02",
+      "title": "Passé simple: irregular verbs",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "être: il fut; avoir: il eut; faire: il fit; venir: il vint; voir: il vit",
+      "explanation": "Common irregular verbs have short passé simple forms that must be recognised. Fut, eut, fit and vint appear constantly in novels.",
+      "examples": [
+        {
+          "target": "Ce fut une longue nuit.",
+          "en": "It was a long night.",
+          "note": "être"
+        },
+        {
+          "target": "Ils vinrent de loin.",
+          "en": "They came from far away.",
+          "note": "venir"
+        }
+      ],
+      "commonErrors": [
+        "Reading fut as future."
+      ],
+      "exercise": {
+        "question": "« Il eut peur » means…",
+        "options": [
+          "He will be afraid",
+          "He would fear",
+          "He fears now",
+          "He became afraid / had fear"
+        ],
+        "answer": 3,
+        "explanation": "Eut is passé simple of avoir."
+      }
+    },
+    {
+      "id": "fr-g-c1-03",
+      "title": "Passé antérieur",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "passé simple of avoir/être + participle: quand il eut fini",
+      "explanation": "The passé antérieur marks an action completed just before a passé simple event, often after quand or dès que. It belongs to literary narration.",
+      "examples": [
+        {
+          "target": "Dès qu'elle eut fermé la porte, le silence revint.",
+          "en": "As soon as she had closed the door, silence returned.",
+          "note": "sequence"
+        },
+        {
+          "target": "Quand ils furent partis, la maison sembla vide.",
+          "en": "When they had left, the house seemed empty.",
+          "note": "être"
+        }
+      ],
+      "commonErrors": [
+        "Using it in everyday speech."
+      ],
+      "exercise": {
+        "question": "Passé antérieur of finir (il): il ___ fini",
+        "options": [
+          "avait que",
+          "eut",
+          "aura",
+          "ait"
+        ],
+        "answer": 1,
+        "explanation": "Eut fini."
+      }
+    },
+    {
+      "id": "fr-g-c1-04",
+      "title": "Subjonctif imparfait (recognition)",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "qu'il parlât, qu'elle finît, qu'ils fussent, qu'il eût",
+      "explanation": "In literary texts, past main verbs trigger the imperfect subjunctive. The circumflex in parlât and fût is its visual signature.",
+      "examples": [
+        {
+          "target": "Il fallait qu'elle partît avant l'aube.",
+          "en": "She had to leave before dawn.",
+          "note": "literary"
+        },
+        {
+          "target": "Bien qu'il fût fatigué, il poursuivit.",
+          "en": "Although he was tired, he went on.",
+          "note": "être: fût"
+        }
+      ],
+      "commonErrors": [
+        "Expecting it in modern spoken French."
+      ],
+      "exercise": {
+        "question": "« Qu'il vînt » is…",
+        "options": [
+          "future of venir",
+          "imperative",
+          "present indicative",
+          "imperfect subjunctive of venir"
+        ],
+        "answer": 3,
+        "explanation": "Vînt is literary subjunctive."
+      }
+    },
+    {
+      "id": "fr-g-c1-05",
+      "title": "Subjonctif plus-que-parfait",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "qu'il eût parlé, qu'elle fût partie",
+      "explanation": "This is the literary counterpart of the past subjunctive after a past main clause. It also serves as a conditional perfect in older style.",
+      "examples": [
+        {
+          "target": "Je doutais qu'il eût compris.",
+          "en": "I doubted he had understood.",
+          "note": "literary"
+        },
+        {
+          "target": "Sans son aide, elle fût tombée.",
+          "en": "Without his help, she would have fallen.",
+          "note": "conditional value"
+        }
+      ],
+      "commonErrors": [
+        "Confusing eût with eut (indicative)."
+      ],
+      "exercise": {
+        "question": "« Qu'elle fût partie » shows…",
+        "options": [
+          "future perfect",
+          "imperative",
+          "present passive",
+          "subjunctive pluperfect"
+        ],
+        "answer": 3,
+        "explanation": "Fût partie is subjunctive pluperfect."
+      }
+    },
+    {
+      "id": "fr-g-c1-06",
+      "title": "Literary negation",
+      "level": "C1",
+      "category": "Negation",
+      "form": "ne...point, ne...guère, ne seul, ne...nullement",
+      "explanation": "Formal and literary French has richer negations than pas. Ne...guère means hardly, ne...point is an emphatic not.",
+      "examples": [
+        {
+          "target": "Il ne répondit point.",
+          "en": "He did not answer at all.",
+          "note": "point"
+        },
+        {
+          "target": "Elle ne sort guère le soir.",
+          "en": "She hardly goes out in the evening.",
+          "note": "guère"
+        }
+      ],
+      "commonErrors": [
+        "Using point in casual speech sounds archaic."
+      ],
+      "exercise": {
+        "question": "« Il ne vient guère » means…",
+        "options": [
+          "He always comes",
+          "He hardly ever comes",
+          "He must come",
+          "He came yesterday"
+        ],
+        "answer": 1,
+        "explanation": "Guère = hardly."
+      }
+    },
+    {
+      "id": "fr-g-c1-07",
+      "title": "Ne explétif: advanced contexts",
+      "level": "C1",
+      "category": "Negation",
+      "form": "après à moins que, de peur que, comparatives: plus...que je ne pensais",
+      "explanation": "The expletive ne appears after fear, prevention and in comparisons. Il est plus grand que je ne l'imaginais.",
+      "examples": [
+        {
+          "target": "Pars avant qu'il ne soit trop tard.",
+          "en": "Leave before it is too late.",
+          "note": "avant que"
+        },
+        {
+          "target": "Elle travaille plus qu'elle ne le dit.",
+          "en": "She works more than she says.",
+          "note": "comparison"
+        }
+      ],
+      "commonErrors": [
+        "Adding pas and reversing the meaning."
+      ],
+      "exercise": {
+        "question": "In « de peur qu'il ne tombe », ne is…",
+        "options": [
+          "real negation",
+          "interrogative",
+          "expletive",
+          "conditional"
+        ],
+        "answer": 2,
+        "explanation": "Expletive ne after de peur que."
+      }
+    },
+    {
+      "id": "fr-g-c1-08",
+      "title": "Nuanced connectors: or, néanmoins, en effet",
+      "level": "C1",
+      "category": "Discourse",
+      "form": "or (now/yet, argument shift); néanmoins/toutefois (nevertheless); en effet (indeed)",
+      "explanation": "Or introduces a new fact that changes the argument, a staple of essays. En effet confirms or explains the previous claim.",
+      "examples": [
+        {
+          "target": "Il promettait de venir ; or, il n'est jamais arrivé.",
+          "en": "He promised to come; yet he never arrived.",
+          "note": "or"
+        },
+        {
+          "target": "La tâche est rude ; néanmoins, elle est faisable.",
+          "en": "The task is hard; nevertheless, it is doable.",
+          "note": "néanmoins"
+        }
+      ],
+      "commonErrors": [
+        "Translating or as gold or as English or."
+      ],
+      "exercise": {
+        "question": "Connector shifting an argument: « ___ , les chiffres montrent le contraire. »",
+        "options": [
+          "Or",
+          "Donc que",
+          "Afin que",
+          "Malgré"
+        ],
+        "answer": 0,
+        "explanation": "Or introduces the counter-fact."
+      }
+    },
+    {
+      "id": "fr-g-c1-09",
+      "title": "Avoir beau + infinitive",
+      "level": "C1",
+      "category": "Concession",
+      "form": "avoir beau + infinitive = however much / in vain",
+      "explanation": "Avoir beau expresses a futile or insufficient effort. Il a beau crier, personne n'entend.",
+      "examples": [
+        {
+          "target": "Elle a beau étudier, elle oublie tout.",
+          "en": "However much she studies, she forgets everything.",
+          "note": "futility"
+        },
+        {
+          "target": "Nous avons eu beau insister, il a refusé.",
+          "en": "We insisted in vain; he refused.",
+          "note": "past"
+        }
+      ],
+      "commonErrors": [
+        "Translating beau as beautiful here."
+      ],
+      "exercise": {
+        "question": "Choose: Tu as beau ___ , je ne changerai pas d'avis.",
+        "options": [
+          "répété que",
+          "répéter",
+          "répètes",
+          "répétant"
+        ],
+        "answer": 1,
+        "explanation": "Infinitive after avoir beau."
+      }
+    },
+    {
+      "id": "fr-g-c1-10",
+      "title": "Stacked relative clauses",
+      "level": "C1",
+      "category": "Relative clauses",
+      "form": "dont / lequel chains; avoid repeating qui/que ambiguously",
+      "explanation": "Advanced prose chains relatives but must keep reference clear. Repeating the preposition with lequel often clarifies long sentences.",
+      "examples": [
+        {
+          "target": "Le rapport dont nous parlons et auquel le ministre a fait allusion...",
+          "en": "The report we are discussing and to which the minister alluded...",
+          "note": "dont + auquel"
+        },
+        {
+          "target": "Une œuvre dans laquelle se mêlent ironie et tendresse.",
+          "en": "A work in which irony and tenderness mingle.",
+          "note": "inversion in relative"
+        }
+      ],
+      "commonErrors": [
+        "Ambiguous qui with two possible antecedents."
+      ],
+      "exercise": {
+        "question": "Clearest: « le dossier ___ je me réfère » (à)",
+        "options": [
+          "dont à",
+          "que à",
+          "auquel",
+          "qui"
+        ],
+        "answer": 2,
+        "explanation": "Se référer à → auquel."
+      }
+    },
+    {
+      "id": "fr-g-c1-11",
+      "title": "Stylistic inversion",
+      "level": "C1",
+      "category": "Style",
+      "form": "À peine était-il entré que...; Peut-être viendra-t-elle; Ainsi s'acheva...",
+      "explanation": "Certain opening adverbs trigger subject-verb inversion in formal style. À peine, peut-être, ainsi and aussi (therefore) are classic triggers.",
+      "examples": [
+        {
+          "target": "À peine avait-elle parlé que la salle applaudit.",
+          "en": "Hardly had she spoken when the hall applauded.",
+          "note": "à peine"
+        },
+        {
+          "target": "Peut-être a-t-il raison.",
+          "en": "Perhaps he is right.",
+          "note": "peut-être"
+        }
+      ],
+      "commonErrors": [
+        "Inverting after peut-être with a noun subject incorrectly."
+      ],
+      "exercise": {
+        "question": "Choose: Ainsi ___ le récit.",
+        "options": [
+          "il s'acheva que",
+          "s'achever",
+          "achevé",
+          "s'acheva"
+        ],
+        "answer": 3,
+        "explanation": "Inversion after ainsi."
+      }
+    },
+    {
+      "id": "fr-g-c1-12",
+      "title": "Absolute participial clauses",
+      "level": "C1",
+      "category": "Verb forms",
+      "form": "Le soleil couché, nous rentrâmes; Sa lettre écrite, elle sortit",
+      "explanation": "A participle with its own subject forms an absolute clause, common in literary narration. It compresses time or cause.",
+      "examples": [
+        {
+          "target": "La nuit tombée, le village se tut.",
+          "en": "Night having fallen, the village fell silent.",
+          "note": "absolute"
+        },
+        {
+          "target": "Les valises bouclées, ils partirent.",
+          "en": "Their suitcases packed, they left.",
+          "note": "absolute"
+        }
+      ],
+      "commonErrors": [
+        "Dangling participles with unclear subject."
+      ],
+      "exercise": {
+        "question": "« Le repas terminé, ... » is…",
+        "options": [
+          "an absolute participial clause",
+          "a question",
+          "a passive future",
+          "an imperative"
+        ],
+        "answer": 0,
+        "explanation": "Absolute clause."
+      }
+    },
+    {
+      "id": "fr-g-c1-13",
+      "title": "Gérondif nuances",
+      "level": "C1",
+      "category": "Verb forms",
+      "form": "tout en, rien qu'en, en + participle for condition/cause",
+      "explanation": "Modifiers shade the gérondif: tout en stresses contrast, rien qu'en means merely by. En le voyant, elle comprit shows cause.",
+      "examples": [
+        {
+          "target": "Rien qu'en l'écoutant, on devine sa fatigue.",
+          "en": "Merely by listening to him, one senses his tiredness.",
+          "note": "rien qu'en"
+        },
+        {
+          "target": "En refusant, tu perds une chance.",
+          "en": "By refusing, you lose an opportunity.",
+          "note": "cause"
+        }
+      ],
+      "commonErrors": [
+        "Different subjects with gérondif in careful style."
+      ],
+      "exercise": {
+        "question": "« Tout en admettant ses torts, il... » signals…",
+        "options": [
+          "concession",
+          "future plan",
+          "command",
+          "question"
+        ],
+        "answer": 0,
+        "explanation": "Tout en can concede."
+      }
+    },
+    {
+      "id": "fr-g-c1-14",
+      "title": "Conditionnel journalistique",
+      "level": "C1",
+      "category": "Conditionnel",
+      "form": "conditionnel for unconfirmed reported facts",
+      "explanation": "News French uses the conditional to mark unverified information. Le suspect aurait fui à l'étranger signals according to reports.",
+      "examples": [
+        {
+          "target": "L'accord serait signé demain, selon la presse.",
+          "en": "The agreement will reportedly be signed tomorrow.",
+          "note": "unconfirmed"
+        },
+        {
+          "target": "Il y aurait eu trois blessés.",
+          "en": "There were reportedly three injured.",
+          "note": "past conditional"
+        }
+      ],
+      "commonErrors": [
+        "Reading it as a true hypothesis."
+      ],
+      "exercise": {
+        "question": "« Le ministre démissionnerait » in news means…",
+        "options": [
+          "certainly resigns now",
+          "resigned yesterday for sure",
+          "must resign",
+          "reportedly may resign"
+        ],
+        "answer": 3,
+        "explanation": "Journalistic conditional = unconfirmed."
+      }
+    },
+    {
+      "id": "fr-g-c1-15",
+      "title": "Futur antérieur: supposition",
+      "level": "C1",
+      "category": "Future",
+      "form": "aurai/serai + participle; also supposition about the past",
+      "explanation": "Beyond future completion, the futur antérieur guesses about a past event. Il aura oublié notre rendez-vous means he must have forgotten.",
+      "examples": [
+        {
+          "target": "Quand tu arriveras, j'aurai fini.",
+          "en": "When you arrive, I will have finished.",
+          "note": "completion"
+        },
+        {
+          "target": "Elle aura manqué son train.",
+          "en": "She must have missed her train.",
+          "note": "supposition"
+        }
+      ],
+      "commonErrors": [
+        "Using it for a simple future event."
+      ],
+      "exercise": {
+        "question": "Choose: À midi, nous ___ le rapport.",
+        "options": [
+          "terminerons hier",
+          "ayons terminé",
+          "terminions demain",
+          "aurons terminé"
+        ],
+        "answer": 3,
+        "explanation": "Futur antérieur."
+      }
+    },
+    {
+      "id": "fr-g-c1-16",
+      "title": "Passé composé vs passé simple in narrative",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "passé simple = detached narration; passé composé = linked to present",
+      "explanation": "Modern novels often mix both: passé simple for the story world, passé composé for commentary tied to now. Journalism favours the passé composé.",
+      "examples": [
+        {
+          "target": "Il naquit en 1900 et mourut en 1980.",
+          "en": "He was born in 1900 and died in 1980.",
+          "note": "historical"
+        },
+        {
+          "target": "Ce matin, il est parti sans un mot.",
+          "en": "This morning, he left without a word.",
+          "note": "present link"
+        }
+      ],
+      "commonErrors": [
+        "Mixing both randomly in one narrative chain."
+      ],
+      "exercise": {
+        "question": "Biography in a novel most likely uses…",
+        "options": [
+          "passé simple",
+          "futur proche",
+          "impératif",
+          "présent du subjonctif"
+        ],
+        "answer": 0,
+        "explanation": "Literary narration: passé simple."
+      }
+    },
+    {
+      "id": "fr-g-c1-17",
+      "title": "Partitive with abstract nouns",
+      "level": "C1",
+      "category": "Articles",
+      "form": "du courage, de la patience, faire preuve de",
+      "explanation": "Abstract qualities take partitive articles when presented as an amount. Il faut du courage; elle a fait preuve de patience.",
+      "examples": [
+        {
+          "target": "Il faut de la patience pour enseigner.",
+          "en": "Teaching takes patience.",
+          "note": "abstract amount"
+        },
+        {
+          "target": "Avec du recul, tout s'explique.",
+          "en": "With hindsight, everything is explained.",
+          "note": "idiom"
+        }
+      ],
+      "commonErrors": [
+        "Using le courage for an unspecified amount needed."
+      ],
+      "exercise": {
+        "question": "Choose: Ce métier demande ___ rigueur.",
+        "options": [
+          "de la",
+          "la que",
+          "une rigueurs",
+          "des"
+        ],
+        "answer": 0,
+        "explanation": "De la rigueur."
+      }
+    },
+    {
+      "id": "fr-g-c1-18",
+      "title": "Neutral le and pronoun reprise",
+      "level": "C1",
+      "category": "Pronouns",
+      "form": "le neutre: je le sais, il l'est; en/y reprise in formal prose",
+      "explanation": "Neutral le stands for a whole clause or adjective. Est-il prêt ? — Il l'est. Formal prose uses such reprise for cohesion.",
+      "examples": [
+        {
+          "target": "Tu as raison, je le sais.",
+          "en": "You are right, I know it.",
+          "note": "clause"
+        },
+        {
+          "target": "Fatiguée, elle l'était vraiment.",
+          "en": "Tired, she truly was.",
+          "note": "adjective reprise"
+        }
+      ],
+      "commonErrors": [
+        "Omitting le where formal style expects it."
+      ],
+      "exercise": {
+        "question": "Choose: Il est content, et elle ___ aussi.",
+        "options": [
+          "le est",
+          "en est que",
+          "y est",
+          "l'est"
+        ],
+        "answer": 3,
+        "explanation": "Elle l'est aussi."
+      }
+    },
+    {
+      "id": "fr-g-c1-19",
+      "title": "Anaphora and cohesion",
+      "level": "C1",
+      "category": "Discourse",
+      "form": "pronouns, demonstratives, synonyms to avoid repetition",
+      "explanation": "Advanced writing chains references with celui-ci, ce dernier, the latter, and varied synonyms. Ce dernier refers to the last mentioned of two.",
+      "examples": [
+        {
+          "target": "Paris et Lyon se disputent le titre ; cette dernière a progressé.",
+          "en": "Paris and Lyon compete for the title; the latter has progressed.",
+          "note": "cette dernière"
+        },
+        {
+          "target": "Un tel choix suppose du courage.",
+          "en": "Such a choice requires courage.",
+          "note": "un tel"
+        }
+      ],
+      "commonErrors": [
+        "Repeating the same noun in every sentence."
+      ],
+      "exercise": {
+        "question": "« Ce dernier » refers to…",
+        "options": [
+          "the first mentioned",
+          "the speaker",
+          "the last mentioned",
+          "the future"
+        ],
+        "answer": 2,
+        "explanation": "Ce dernier = the latter."
+      }
+    },
+    {
+      "id": "fr-g-c1-20",
+      "title": "Nominal style in formal writing",
+      "level": "C1",
+      "category": "Style",
+      "form": "dense noun phrases: la mise en œuvre de, en raison de",
+      "explanation": "Administrative and academic French packs verbs into noun phrases. La mise en œuvre du plan a commencé replaces on a commencé à appliquer le plan.",
+      "examples": [
+        {
+          "target": "En raison des travaux, la rue est fermée.",
+          "en": "Due to the works, the street is closed.",
+          "note": "formal cause"
+        },
+        {
+          "target": "La prise de décision a été reportée.",
+          "en": "The decision-making was postponed.",
+          "note": "nominal"
+        }
+      ],
+      "commonErrors": [
+        "Nominal style in a friendly message sounds stiff."
+      ],
+      "exercise": {
+        "question": "Formal equivalent of « parce qu'il pleut » in a notice?",
+        "options": [
+          "parce pluie",
+          "en raison de la pluie",
+          "à cause pleuvoir",
+          "grâce pleuvoir"
+        ],
+        "answer": 1,
+        "explanation": "En raison de + noun."
+      }
+    },
+    {
+      "id": "fr-g-c1-21",
+      "title": "Word formation: prefixes and suffixes",
+      "level": "C1",
+      "category": "Vocabulary grammar",
+      "form": "re-, dé-, in-/im-, -tion, -ité, -able, -eux",
+      "explanation": "Recognising affixes unlocks vocabulary: refaire, défaire, impossible, lisible. Suffixes also signal gender, as -tion is feminine.",
+      "examples": [
+        {
+          "target": "Ce texte est illisible.",
+          "en": "This text is unreadable.",
+          "note": "in- + lisible"
+        },
+        {
+          "target": "La rapidité de sa réponse m'a surpris.",
+          "en": "The speed of his reply surprised me.",
+          "note": "-ité noun"
+        }
+      ],
+      "commonErrors": [
+        "Guessing gender of -tion nouns as masculine."
+      ],
+      "exercise": {
+        "question": "La ___ (from décider) a été prise.",
+        "options": [
+          "décidé",
+          "décision",
+          "décidant",
+          "décide"
+        ],
+        "answer": 1,
+        "explanation": "La décision."
+      }
+    },
+    {
+      "id": "fr-g-c1-22",
+      "title": "Impersonal verbs: nuances",
+      "level": "C1",
+      "category": "Verbs",
+      "form": "il pleut, il neige, il s'agit de, il convient de, il importe de",
+      "explanation": "Impersonal constructions dominate formal argument. Il s'agit de means it is a question of; il convient de means it is advisable to.",
+      "examples": [
+        {
+          "target": "Il s'agit d'un problème de confiance.",
+          "en": "It is a matter of trust.",
+          "note": "il s'agit de"
+        },
+        {
+          "target": "Il convient de vérifier les sources.",
+          "en": "Sources should be checked.",
+          "note": "formal advice"
+        }
+      ],
+      "commonErrors": [
+        "Saying *je s'agit."
+      ],
+      "exercise": {
+        "question": "Choose: ___ de patience, avant tout. (it is a matter)",
+        "options": [
+          "Je s'agit",
+          "Il s'agit",
+          "Il agit moi",
+          "S'agit je"
+        ],
+        "answer": 1,
+        "explanation": "Il s'agit de."
+      }
+    },
+    {
+      "id": "fr-g-c1-23",
+      "title": "Sequence of subjunctive tenses",
+      "level": "C1",
+      "category": "Subjunctive",
+      "form": "present main → present/past subjunctive; past main (literary) → imperfect/pluperfect",
+      "explanation": "Modern French simplifies: after a past main verb, present subjunctive is normal in speech. Literary sequence is stricter.",
+      "examples": [
+        {
+          "target": "Je voulais qu'il vienne.",
+          "en": "I wanted him to come.",
+          "note": "modern usage"
+        },
+        {
+          "target": "Je voulais qu'il vînt. (literary)",
+          "en": "I wanted him to come.",
+          "note": "literary sequence"
+        }
+      ],
+      "commonErrors": [
+        "Using vînt in casual speech."
+      ],
+      "exercise": {
+        "question": "Modern spoken: Je voulais que tu ___.",
+        "options": [
+          "vîntes",
+          "viendras",
+          "venir",
+          "viennes"
+        ],
+        "answer": 3,
+        "explanation": "Viennes in modern usage."
+      }
+    },
+    {
+      "id": "fr-g-c1-24",
+      "title": "Quand bien même + conditionnel",
+      "level": "C1",
+      "category": "Conditionals",
+      "form": "quand bien même + conditionnel = even if",
+      "explanation": "This formal concessive hypothesis takes the conditional, not the subjunctive. Quand bien même il insisterait, je refuserais.",
+      "examples": [
+        {
+          "target": "Quand bien même ce serait vrai, cela ne changerait rien.",
+          "en": "Even if it were true, it would change nothing.",
+          "note": "formal"
+        },
+        {
+          "target": "Quand bien même vous auriez raison, la méthode compte.",
+          "en": "Even if you were right, method matters.",
+          "note": "past conditional"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive after quand bien même."
+      ],
+      "exercise": {
+        "question": "Choose: Quand bien même il ___ , je resterai.",
+        "options": [
+          "vienne que",
+          "venir",
+          "viendrait",
+          "vînt que"
+        ],
+        "answer": 2,
+        "explanation": "Conditional after quand bien même."
+      }
+    },
+    {
+      "id": "fr-g-c1-25",
+      "title": "Detached epithet and apposition",
+      "level": "C1",
+      "category": "Style",
+      "form": "Fatiguée, elle s'assit; Marie, la directrice, a parlé",
+      "explanation": "An adjective or noun phrase set off by commas adds a descriptive layer. Agreement still applies to the noun described.",
+      "examples": [
+        {
+          "target": "Épuisés, les voyageurs se turent.",
+          "en": "Exhausted, the travellers fell silent.",
+          "note": "detached adjective"
+        },
+        {
+          "target": "Lyon, deuxième ville du pays, accueille le sommet.",
+          "en": "Lyon, the country's second city, hosts the summit.",
+          "note": "apposition"
+        }
+      ],
+      "commonErrors": [
+        "Agreement errors in detached adjectives."
+      ],
+      "exercise": {
+        "question": "Choose: ___ , elle a continué. (determined, f.)",
+        "options": [
+          "Déterminé",
+          "Déterminée",
+          "Déterminés",
+          "Déterminer"
+        ],
+        "answer": 1,
+        "explanation": "Feminine singular agreement."
+      }
+    },
+    {
+      "id": "fr-g-c1-26",
+      "title": "Register: soutenu vs courant",
+      "level": "C1",
+      "category": "Register",
+      "form": "soutenu: demeurer, jadis, toutefois; courant: rester, avant, mais",
+      "explanation": "Register choices signal formality across vocabulary and syntax. Soutenu style favours inversion, passé simple and richer connectors.",
+      "examples": [
+        {
+          "target": "Il demeura silencieux. (soutenu)",
+          "en": "He remained silent.",
+          "note": "literary verb"
+        },
+        {
+          "target": "Il est resté sans rien dire. (courant)",
+          "en": "He stayed without saying anything.",
+          "note": "everyday"
+        }
+      ],
+      "commonErrors": [
+        "Mixing argot into a formal letter."
+      ],
+      "exercise": {
+        "question": "Most formal: « Je vous prie d'agréer... » is…",
+        "options": [
+          "slang",
+          "soutenu epistolary formula",
+          "childish",
+          "spoken filler"
+        ],
+        "answer": 1,
+        "explanation": "Formal letter closing."
+      }
+    },
+    {
+      "id": "fr-g-c1-27",
+      "title": "Litotes and understatement",
+      "level": "C1",
+      "category": "Style",
+      "form": "ne...pas sans, ce n'est pas faux, pas mécontent",
+      "explanation": "Litotes affirms by negating the opposite, a hallmark of French understatement. Ce n'est pas sans risque means it is quite risky.",
+      "examples": [
+        {
+          "target": "Son aide n'a pas été inutile.",
+          "en": "His help was far from useless.",
+          "note": "litotes"
+        },
+        {
+          "target": "Je ne suis pas mécontent du résultat.",
+          "en": "I am rather pleased with the result.",
+          "note": "understatement"
+        }
+      ],
+      "commonErrors": [
+        "Reading litotes literally as weak negation."
+      ],
+      "exercise": {
+        "question": "« Ce n'est pas sans importance » means…",
+        "options": [
+          "It has no importance",
+          "It is forbidden",
+          "It is future",
+          "It is quite important"
+        ],
+        "answer": 3,
+        "explanation": "Litotes affirms importance."
+      }
+    },
+    {
+      "id": "fr-g-c1-28",
+      "title": "Rhetorical questions",
+      "level": "C1",
+      "category": "Style",
+      "form": "Que faire ? Qui le croirait ? inversion + conditional",
+      "explanation": "Rhetorical questions argue rather than ask, often with inversion or the conditional. À quoi bon insister ? needs no answer.",
+      "examples": [
+        {
+          "target": "À quoi bon se plaindre ?",
+          "en": "What is the point of complaining?",
+          "note": "rhetorical"
+        },
+        {
+          "target": "Qui aurait pu prévoir une telle fin ?",
+          "en": "Who could have foreseen such an end?",
+          "note": "conditional"
+        }
+      ],
+      "commonErrors": [
+        "Answering a rhetorical question literally."
+      ],
+      "exercise": {
+        "question": "« À quoi bon ? » expresses…",
+        "options": [
+          "a timetable question",
+          "a price",
+          "futility",
+          "permission"
+        ],
+        "answer": 2,
+        "explanation": "Futility."
+      }
+    },
+    {
+      "id": "fr-g-c1-29",
+      "title": "Incises and punctuation in dialogue",
+      "level": "C1",
+      "category": "Style",
+      "form": "« Viens, dit-elle, nous partons. » inversion in incise",
+      "explanation": "Reporting incises invert subject and verb and sit between commas. Punctuation carries tone in French prose.",
+      "examples": [
+        {
+          "target": "« Je pars, annonça-t-il, dès demain. »",
+          "en": "'I leave,' he announced, 'tomorrow.'",
+          "note": "incise"
+        },
+        {
+          "target": "Elle hésita... puis répondit.",
+          "en": "She hesitated... then answered.",
+          "note": "suspension points"
+        }
+      ],
+      "commonErrors": [
+        "No inversion in a literary incise."
+      ],
+      "exercise": {
+        "question": "Choose: « Non, ___ , jamais. » (dit-elle)",
+        "options": [
+          "elle dit que",
+          "disant elle",
+          "dit elle que",
+          "dit-elle"
+        ],
+        "answer": 3,
+        "explanation": "Dit-elle with inversion."
+      }
+    },
+    {
+      "id": "fr-g-c1-30",
+      "title": "Pronominal participle agreement (advanced)",
+      "level": "C1",
+      "category": "Past tenses",
+      "form": "elle s'est lavé les mains (no agreement: object after); elle s'est lavée",
+      "explanation": "With pronominal verbs, agreement depends on whether the reflexive pronoun is the direct object. A following direct object blocks agreement.",
+      "examples": [
+        {
+          "target": "Elle s'est lavé les mains.",
+          "en": "She washed her hands.",
+          "note": "object after, no agreement"
+        },
+        {
+          "target": "Elles se sont regardées.",
+          "en": "They looked at each other.",
+          "note": "agreement"
+        }
+      ],
+      "commonErrors": [
+        "Always agreeing the participle."
+      ],
+      "exercise": {
+        "question": "Choose: Elle s'est ___ les cheveux. (couper)",
+        "options": [
+          "coupée",
+          "coupées",
+          "coupé",
+          "couper"
+        ],
+        "answer": 2,
+        "explanation": "No agreement: les cheveux follows."
+      }
+    },
+    {
+      "id": "fr-g-c2-01",
+      "title": "Subjonctif imparfait: active literary use",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "qu'il parlât, qu'elle fût, qu'ils vinssent after past triggers",
+      "explanation": "At C2 you can deploy the imperfect subjunctive in deliberate literary pastiche. Consistency of sequence matters more than frequency.",
+      "examples": [
+        {
+          "target": "Il ordonna qu'on fermât les portes.",
+          "en": "He ordered the doors to be closed.",
+          "note": "command, literary"
+        },
+        {
+          "target": "Quoiqu'elle sût la vérité, elle se tut.",
+          "en": "Although she knew the truth, she kept silent.",
+          "note": "savoir: sût"
+        }
+      ],
+      "commonErrors": [
+        "Using it once then reverting to modern forms."
+      ],
+      "exercise": {
+        "question": "Literary: Il fallait qu'il ___ . (venir)",
+        "options": [
+          "vînt",
+          "vienne hier",
+          "viendra",
+          "venant"
+        ],
+        "answer": 0,
+        "explanation": "Vînt."
+      }
+    },
+    {
+      "id": "fr-g-c2-02",
+      "title": "Conditionnel passé, second form",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "il eût fait = il aurait fait; elle fût partie = elle serait partie",
+      "explanation": "Older literary French uses the pluperfect subjunctive as a past conditional. Recognising eût/fût in this value prevents misreading.",
+      "examples": [
+        {
+          "target": "Sans vous, je n'eusse jamais réussi. (older style)",
+          "en": "Without you, I would never have succeeded.",
+          "note": "eusse"
+        },
+        {
+          "target": "Il eût mieux valu se taire.",
+          "en": "It would have been better to stay silent.",
+          "note": "il eût mieux valu"
+        }
+      ],
+      "commonErrors": [
+        "Reading eût as a simple past."
+      ],
+      "exercise": {
+        "question": "« Il eût fallu partir » means…",
+        "options": [
+          "He must leave now",
+          "He leaves tomorrow",
+          "It would have been necessary to leave",
+          "Leave!"
+        ],
+        "answer": 2,
+        "explanation": "Past conditional value."
+      }
+    },
+    {
+      "id": "fr-g-c2-03",
+      "title": "Passé antérieur in subordinate clauses",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "quand/dès que/aussitôt que + passé antérieur, passé simple main",
+      "explanation": "The passé antérieur tightly sequences completed literary events. Aussitôt qu'il eut parlé, l'assemblée se dispersa.",
+      "examples": [
+        {
+          "target": "Quand elle eut achevé sa lettre, elle la relut.",
+          "en": "When she had finished her letter, she reread it.",
+          "note": "sequence"
+        },
+        {
+          "target": "Dès qu'ils furent entrés, les lumières s'éteignirent.",
+          "en": "As soon as they had entered, the lights went out.",
+          "note": "être"
+        }
+      ],
+      "commonErrors": [
+        "Replacing with plus-que-parfait in strict literary sequence."
+      ],
+      "exercise": {
+        "question": "Choose: Dès qu'il ___ fini, il sortit.",
+        "options": [
+          "ait",
+          "aura que",
+          "eut",
+          "eût que"
+        ],
+        "answer": 2,
+        "explanation": "Eut fini."
+      }
+    },
+    {
+      "id": "fr-g-c2-04",
+      "title": "Passé surcomposé",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "j'ai eu fini, quand il a eu mangé (regional/spoken)",
+      "explanation": "The surcomposé adds a second auxiliary layer, heard regionally and in speech for rapid completion. Standard writing prefers other forms.",
+      "examples": [
+        {
+          "target": "Quand j'ai eu fini, je suis parti. (spoken/regional)",
+          "en": "When I had finished, I left.",
+          "note": "surcomposé"
+        },
+        {
+          "target": "Il a eu vite compris. (regional)",
+          "en": "He understood quickly.",
+          "note": "rapid completion"
+        }
+      ],
+      "commonErrors": [
+        "Using surcomposé in formal examinations."
+      ],
+      "exercise": {
+        "question": "« J'ai eu terminé » is…",
+        "options": [
+          "passé surcomposé",
+          "futur antérieur",
+          "subjonctif",
+          "impératif"
+        ],
+        "answer": 0,
+        "explanation": "Surcomposé."
+      }
+    },
+    {
+      "id": "fr-g-c2-05",
+      "title": "Archaic negation: point, mie, goutte",
+      "level": "C2",
+      "category": "Negation",
+      "form": "ne...point, ne...mie, ne...goutte (old French traces)",
+      "explanation": "Old French negations survive in fixed or literary phrases. N'y voir goutte means to see nothing at all.",
+      "examples": [
+        {
+          "target": "Je n'y vois goutte.",
+          "en": "I cannot see a thing.",
+          "note": "fixed phrase"
+        },
+        {
+          "target": "Il ne bougea point.",
+          "en": "He did not move at all.",
+          "note": "literary point"
+        }
+      ],
+      "commonErrors": [
+        "Using mie/goutte productively in modern prose."
+      ],
+      "exercise": {
+        "question": "« N'y voir goutte » means…",
+        "options": [
+          "to drink water",
+          "to look closely",
+          "to cry",
+          "to see nothing"
+        ],
+        "answer": 3,
+        "explanation": "Fixed archaic negation."
+      }
+    },
+    {
+      "id": "fr-g-c2-06",
+      "title": "Nominal subject inversion (literary)",
+      "level": "C2",
+      "category": "Style",
+      "form": "Vint le soir; Restait une question; verb before full noun subject",
+      "explanation": "Literary French fronts the verb before a heavy noun subject for rhythm. Ainsi commença le long voyage.",
+      "examples": [
+        {
+          "target": "Soudain parut une silhouette.",
+          "en": "Suddenly a figure appeared.",
+          "note": "inversion"
+        },
+        {
+          "target": "Restait à convaincre les derniers sceptiques.",
+          "en": "There remained the task of convincing the last sceptics.",
+          "note": "restait"
+        }
+      ],
+      "commonErrors": [
+        "Inverting with a light pronoun subject in this pattern."
+      ],
+      "exercise": {
+        "question": "Choose: Alors ___ la nuit. (tomba, literary)",
+        "options": [
+          "elle tomba que",
+          "tomba",
+          "tomber",
+          "tombée"
+        ],
+        "answer": 1,
+        "explanation": "Verb-first literary order."
+      }
+    },
+    {
+      "id": "fr-g-c2-07",
+      "title": "Lequel in archaic and legal style",
+      "level": "C2",
+      "category": "Relative clauses",
+      "form": "lequel as subject in legal texts: lequel a déclaré...",
+      "explanation": "Legal French uses lequel as a relative subject to avoid ambiguity. Everyday French prefers qui.",
+      "examples": [
+        {
+          "target": "Le témoin, lequel a prêté serment, a déclaré...",
+          "en": "The witness, who took the oath, stated...",
+          "note": "legal"
+        },
+        {
+          "target": "Les pièces, lesquelles sont jointes au dossier...",
+          "en": "The documents, which are attached to the file...",
+          "note": "legal plural"
+        }
+      ],
+      "commonErrors": [
+        "Using lequel as subject in casual speech."
+      ],
+      "exercise": {
+        "question": "Legal relative subject: « l'accusé, ___ nie les faits »",
+        "options": [
+          "dont que",
+          "lequel",
+          "où",
+          "quoi"
+        ],
+        "answer": 1,
+        "explanation": "Lequel in legal style."
+      }
+    },
+    {
+      "id": "fr-g-c2-08",
+      "title": "Tonic pronouns and dislocation",
+      "level": "C2",
+      "category": "Pronouns",
+      "form": "Moi, je...; lui, il...; c'est à elle que...",
+      "explanation": "Dislocation fronts a tonic pronoun for topic or contrast, very common in speech and crafted prose. Toi, tu sais; moi, je doute.",
+      "examples": [
+        {
+          "target": "Moi, je n'y crois pas.",
+          "en": "Me, I do not believe it.",
+          "note": "contrast"
+        },
+        {
+          "target": "Eux, ils sont déjà partis.",
+          "en": "They have already left.",
+          "note": "topic"
+        }
+      ],
+      "commonErrors": [
+        "Using je as tonic: *je, je pars for emphasis."
+      ],
+      "exercise": {
+        "question": "Choose: ___ , je préfère attendre. (me, emphatic)",
+        "options": [
+          "Je moi",
+          "Me",
+          "Mon",
+          "Moi"
+        ],
+        "answer": 3,
+        "explanation": "Moi, je..."
+      }
+    },
+    {
+      "id": "fr-g-c2-09",
+      "title": "Zero article in proverbs and fixed phrases",
+      "level": "C2",
+      "category": "Articles",
+      "form": "Pierre qui roule n'amasse pas mousse; à bon entendeur, salut",
+      "explanation": "Proverbs and set phrases preserve article-less nouns. Recognising them prevents hypercorrection.",
+      "examples": [
+        {
+          "target": "Chose promise, chose due.",
+          "en": "A promise is a promise.",
+          "note": "proverb"
+        },
+        {
+          "target": "À cœur vaillant rien d'impossible.",
+          "en": "Nothing is impossible to a valiant heart.",
+          "note": "fixed"
+        }
+      ],
+      "commonErrors": [
+        "Adding articles inside proverbs."
+      ],
+      "exercise": {
+        "question": "« Pierre qui roule... » lacks article because…",
+        "options": [
+          "a mistake",
+          "future tense",
+          "plural",
+          "proverbial fixed form"
+        ],
+        "answer": 3,
+        "explanation": "Fixed proverb."
+      }
+    },
+    {
+      "id": "fr-g-c2-10",
+      "title": "Substantivised infinitive",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "le rire, le savoir, le devenir, au sortir de",
+      "explanation": "Infinitives can become masculine nouns naming an activity or concept. Le devenir du pays inquiète les observateurs.",
+      "examples": [
+        {
+          "target": "Le savoir se partage.",
+          "en": "Knowledge is shared.",
+          "note": "noun"
+        },
+        {
+          "target": "Au sortir du théâtre, il pleuvait.",
+          "en": "On leaving the theatre, it was raining.",
+          "note": "au sortir de"
+        }
+      ],
+      "commonErrors": [
+        "Agreeing le rire as feminine."
+      ],
+      "exercise": {
+        "question": "Choose: ___ de l'enfant résonnait. (laughter)",
+        "options": [
+          "La rire",
+          "Le rire",
+          "Rire la",
+          "Les rire"
+        ],
+        "answer": 1,
+        "explanation": "Le rire, masculine."
+      }
+    },
+    {
+      "id": "fr-g-c2-11",
+      "title": "Absolute participle: literary compression",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "Ce dit, il sortit; La porte close, le silence régna",
+      "explanation": "Terse absolute participles compress narration in literary style. Ce dit, il se leva is a classic transition.",
+      "examples": [
+        {
+          "target": "Cela dit, passons à l'essentiel.",
+          "en": "That said, let us move to the essentials.",
+          "note": "transition"
+        },
+        {
+          "target": "Les dés jetés, il attendit.",
+          "en": "The die cast, he waited.",
+          "note": "absolute"
+        }
+      ],
+      "commonErrors": [
+        "Ambiguous absolute clauses."
+      ],
+      "exercise": {
+        "question": "« Cela dit » functions as…",
+        "options": [
+          "a command",
+          "a question",
+          "a future",
+          "a concessive transition"
+        ],
+        "answer": 3,
+        "explanation": "Transition."
+      }
+    },
+    {
+      "id": "fr-g-c2-12",
+      "title": "Gérondif with archaic en + noun traces",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "en cheminant; chemin faisant (fixed gerund-like phrases)",
+      "explanation": "Fixed phrases like chemin faisant preserve older participial syntax. They function as adverbial chunks.",
+      "examples": [
+        {
+          "target": "Chemin faisant, il raconta son histoire.",
+          "en": "Along the way, he told his story.",
+          "note": "fixed"
+        },
+        {
+          "target": "Ce faisant, vous prenez un risque.",
+          "en": "In doing so, you take a risk.",
+          "note": "ce faisant"
+        }
+      ],
+      "commonErrors": [
+        "Analysing chemin faisant as a normal clause."
+      ],
+      "exercise": {
+        "question": "« Ce faisant » means…",
+        "options": [
+          "this doing noun",
+          "do this!",
+          "having been done",
+          "in doing so"
+        ],
+        "answer": 3,
+        "explanation": "In doing so."
+      }
+    },
+    {
+      "id": "fr-g-c2-13",
+      "title": "Hypothesis without si: inversion",
+      "level": "C2",
+      "category": "Conditionals",
+      "form": "Eût-il parlé, ...; Fût-elle venue, ... = if he had spoken...",
+      "explanation": "Literary French can drop si and invert the auxiliary. Eût-il su la vérité, il aurait agi autrement.",
+      "examples": [
+        {
+          "target": "Fût-elle arrivée plus tôt, tout eût changé.",
+          "en": "Had she arrived earlier, everything would have changed.",
+          "note": "inverted hypothesis"
+        },
+        {
+          "target": "Eussent-ils insisté, nous aurions cédé.",
+          "en": "Had they insisted, we would have yielded.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using this in everyday conversation."
+      ],
+      "exercise": {
+        "question": "« Eût-il parlé » equals…",
+        "options": [
+          "s'il avait parlé",
+          "il parlera",
+          "parle !",
+          "il parle"
+        ],
+        "answer": 0,
+        "explanation": "Inverted conditional clause."
+      }
+    },
+    {
+      "id": "fr-g-c2-14",
+      "title": "Futur antérieur as literary supposition",
+      "level": "C2",
+      "category": "Future",
+      "form": "il aura voulu...; also passé composé of conjecture in narration",
+      "explanation": "Narrators use the futur antérieur to conjecture a character's past motive. Elle aura craint de déranger.",
+      "examples": [
+        {
+          "target": "Il aura préféré se taire.",
+          "en": "He probably preferred to stay silent.",
+          "note": "conjecture"
+        },
+        {
+          "target": "On aura mal compris ses propos.",
+          "en": "His words were probably misunderstood.",
+          "note": "supposition"
+        }
+      ],
+      "commonErrors": [
+        "Reading conjecture as certainty."
+      ],
+      "exercise": {
+        "question": "« Elle aura oublié » (narrator) suggests…",
+        "options": [
+          "order",
+          "probable explanation",
+          "certain future",
+          "question"
+        ],
+        "answer": 1,
+        "explanation": "Conjecture about past."
+      }
+    },
+    {
+      "id": "fr-g-c2-15",
+      "title": "Archaic sequence of tenses",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "passé simple main → subjonctif imparfait/pluperfect subordinate",
+      "explanation": "Classical prose observes strict concordance after passé simple triggers. Il voulut qu'elle vînt et qu'elle eût tout préparé.",
+      "examples": [
+        {
+          "target": "Il exigea qu'on lui obéît.",
+          "en": "He demanded to be obeyed.",
+          "note": "sequence"
+        },
+        {
+          "target": "Elle craignit qu'il ne fût déjà parti.",
+          "en": "She feared he had already left.",
+          "note": "pluperfect subj."
+        }
+      ],
+      "commonErrors": [
+        "Modern present subjunctive in classical pastiche."
+      ],
+      "exercise": {
+        "question": "Classical: Il voulut qu'elle ___.",
+        "options": [
+          "vienne demain",
+          "viendra",
+          "venir",
+          "vînt"
+        ],
+        "answer": 3,
+        "explanation": "Vînt."
+      }
+    },
+    {
+      "id": "fr-g-c2-16",
+      "title": "Register shifting as a stylistic tool",
+      "level": "C2",
+      "category": "Register",
+      "form": "deliberate mix: soutenu narration + familier dialogue",
+      "explanation": "Skilled writers shift register to characterise speakers against narration. The contrast itself carries meaning.",
+      "examples": [
+        {
+          "target": "Il demeura interdit. « Ben quoi ? » lança-t-elle.",
+          "en": "He stood speechless. 'Well, what?' she tossed out.",
+          "note": "contrast"
+        },
+        {
+          "target": "Le rapport conclut sobrement : « Ça ne tient pas. »",
+          "en": "The report concludes soberly: 'It does not hold.'",
+          "note": "mix"
+        }
+      ],
+      "commonErrors": [
+        "Unintentional register clash in formal writing."
+      ],
+      "exercise": {
+        "question": "Deliberate register contrast mainly serves…",
+        "options": [
+          "spelling",
+          "plural formation",
+          "characterisation and tone",
+          "negation"
+        ],
+        "answer": 2,
+        "explanation": "Tone and character."
+      }
+    },
+    {
+      "id": "fr-g-c2-17",
+      "title": "Verlan and youth slang syntax",
+      "level": "C2",
+      "category": "Register",
+      "form": "verlan: meuf, relou; borrowed syntax in informal speech",
+      "explanation": "Recognising verlan and slang helps comprehension of informal media. Production should stay context-aware and restrained.",
+      "examples": [
+        {
+          "target": "C'est relou, ce retard. (familier)",
+          "en": "This delay is a pain.",
+          "note": "verlan of lourd"
+        },
+        {
+          "target": "Elle est trop forte, cette meuf. (familier)",
+          "en": "She is really good, that girl/woman.",
+          "note": "meuf"
+        }
+      ],
+      "commonErrors": [
+        "Using slang in professional correspondence."
+      ],
+      "exercise": {
+        "question": "« Relou » is verlan for…",
+        "options": [
+          "lourd",
+          "relire",
+          "lourdeau nom",
+          "rouler"
+        ],
+        "answer": 0,
+        "explanation": "Lourd reversed."
+      }
+    },
+    {
+      "id": "fr-g-c2-18",
+      "title": "Idiomatic pronominal verbs",
+      "level": "C2",
+      "category": "Verbs",
+      "form": "s'en prendre à, se rendre compte de, s'attendre à, se passer de",
+      "explanation": "Many pronominal verbs have idiomatic meanings unrelated to reflexivity. Se passer de means to do without.",
+      "examples": [
+        {
+          "target": "Je me rends compte de mon erreur.",
+          "en": "I realise my mistake.",
+          "note": "se rendre compte"
+        },
+        {
+          "target": "Nous nous passerons de voiture.",
+          "en": "We will do without a car.",
+          "note": "se passer de"
+        }
+      ],
+      "commonErrors": [
+        "Translating each pronoun literally."
+      ],
+      "exercise": {
+        "question": "Choose: Il s'attend ___ une réponse rapide.",
+        "options": [
+          "à",
+          "de que",
+          "en que",
+          "par"
+        ],
+        "answer": 0,
+        "explanation": "S'attendre à."
+      }
+    },
+    {
+      "id": "fr-g-c2-19",
+      "title": "Syllepsis: agreement by sense",
+      "level": "C2",
+      "category": "Agreement",
+      "form": "la plupart sont venus; une foule de gens attendent",
+      "explanation": "Agreement sometimes follows meaning over form, notably with la plupart and collective nouns. Careful writers choose consistently.",
+      "examples": [
+        {
+          "target": "La plupart des élèves ont réussi.",
+          "en": "Most of the students succeeded.",
+          "note": "plural sense"
+        },
+        {
+          "target": "Une foule de curieux se pressaient.",
+          "en": "A crowd of onlookers pressed forward.",
+          "note": "sense agreement"
+        }
+      ],
+      "commonErrors": [
+        "Singular verb after la plupart des + plural."
+      ],
+      "exercise": {
+        "question": "Choose: La plupart ___ partis.",
+        "options": [
+          "est",
+          "soit que",
+          "sera hier",
+          "sont"
+        ],
+        "answer": 3,
+        "explanation": "Plural agreement."
+      }
+    },
+    {
+      "id": "fr-g-c2-20",
+      "title": "Compound colour adjectives",
+      "level": "C2",
+      "category": "Adjectives",
+      "form": "bleu clair, vert foncé, gris-bleu: invariable",
+      "explanation": "Colour adjectives modified by another word stay invariable. Des robes bleu clair, des yeux vert foncé.",
+      "examples": [
+        {
+          "target": "Elle porte des chaussures rouge vif.",
+          "en": "She wears bright-red shoes.",
+          "note": "invariable"
+        },
+        {
+          "target": "Des murs gris-bleu.",
+          "en": "Grey-blue walls.",
+          "note": "compound"
+        }
+      ],
+      "commonErrors": [
+        "Adding plural s: *rouges vifs for shoes."
+      ],
+      "exercise": {
+        "question": "Choose: des chemises ___ (light blue)",
+        "options": [
+          "bleues claires",
+          "bleu claires",
+          "bleu clair",
+          "bleues clair"
+        ],
+        "answer": 2,
+        "explanation": "Invariable compound colour."
+      }
+    },
+    {
+      "id": "fr-g-c2-21",
+      "title": "Plural of compound nouns",
+      "level": "C2",
+      "category": "Nouns",
+      "form": "un arc-en-ciel/des arcs-en-ciel; un porte-parole/des porte-parole (invariable)",
+      "explanation": "Compound plurals depend on each element's role; verb+noun compounds often stay invariable. The 1990 spelling reform simplified some cases.",
+      "examples": [
+        {
+          "target": "Des arcs-en-ciel après l'orage.",
+          "en": "Rainbows after the storm.",
+          "note": "first noun plural"
+        },
+        {
+          "target": "Les porte-parole ont répondu.",
+          "en": "The spokespersons answered.",
+          "note": "invariable"
+        }
+      ],
+      "commonErrors": [
+        "Pluralising every element."
+      ],
+      "exercise": {
+        "question": "Plural of un chef-d'œuvre?",
+        "options": [
+          "des chef-d'œuvres",
+          "des chefs-d'œuvre",
+          "des chefs-d'œuvres que",
+          "des chef-d'œuvre"
+        ],
+        "answer": 1,
+        "explanation": "Chefs-d'œuvre."
+      }
+    },
+    {
+      "id": "fr-g-c2-22",
+      "title": "Nouns with shifting gender",
+      "level": "C2",
+      "category": "Nouns",
+      "form": "un amour/des amours (f. plural literary); délice, orgue similar",
+      "explanation": "A few nouns change gender in the plural in literary usage: de folles amours. Modern usage often regularises them.",
+      "examples": [
+        {
+          "target": "De folles amours de jeunesse. (literary)",
+          "en": "Mad youthful loves.",
+          "note": "feminine plural"
+        },
+        {
+          "target": "Les grandes orgues de la cathédrale.",
+          "en": "The cathedral's great organ.",
+          "note": "orgues f. plural"
+        }
+      ],
+      "commonErrors": [
+        "Treating these as the general rule."
+      ],
+      "exercise": {
+        "question": "Literary: de ___ amours (mad, f. pl.)",
+        "options": [
+          "folles",
+          "fous",
+          "folle",
+          "fou"
+        ],
+        "answer": 0,
+        "explanation": "Folles amours."
+      }
+    },
+    {
+      "id": "fr-g-c2-23",
+      "title": "Prepositions: ès, de par, vis-à-vis de",
+      "level": "C2",
+      "category": "Prepositions",
+      "form": "ès lettres (in, archaic); de par le monde; vis-à-vis de",
+      "explanation": "Archaic ès survives in degrees: docteur ès lettres. De par means by virtue of or throughout in set phrases.",
+      "examples": [
+        {
+          "target": "Docteur ès sciences.",
+          "en": "Doctor of science (traditional title).",
+          "note": "ès"
+        },
+        {
+          "target": "De par le monde, on célèbre cette fête.",
+          "en": "Throughout the world, this festival is celebrated.",
+          "note": "de par"
+        }
+      ],
+      "commonErrors": [
+        "Using ès productively in modern prose."
+      ],
+      "exercise": {
+        "question": "« Docteur ès lettres » ès means…",
+        "options": [
+          "in/of (archaic)",
+          "and",
+          "without",
+          "towards tomorrow"
+        ],
+        "answer": 0,
+        "explanation": "Archaic ès."
+      }
+    },
+    {
+      "id": "fr-g-c2-24",
+      "title": "Archaic time adverbs",
+      "level": "C2",
+      "category": "Adverbs",
+      "form": "jadis, naguère, autrefois, désormais, dorénavant",
+      "explanation": "Jadis and naguère belong to elevated or literary time reference. Désormais and dorénavant mean from now on in formal style.",
+      "examples": [
+        {
+          "target": "Jadis, ce port vivait de la pêche.",
+          "en": "In bygone days, this port lived from fishing.",
+          "note": "jadis"
+        },
+        {
+          "target": "Désormais, les inscriptions se feront en ligne.",
+          "en": "From now on, registration will be online.",
+          "note": "désormais"
+        }
+      ],
+      "commonErrors": [
+        "Using jadis for yesterday."
+      ],
+      "exercise": {
+        "question": "« Naguère » means…",
+        "options": [
+          "tomorrow",
+          "never",
+          "not long ago (literary)",
+          "always"
+        ],
+        "answer": 2,
+        "explanation": "Recently, literary."
+      }
+    },
+    {
+      "id": "fr-g-c2-25",
+      "title": "Legal conjunctions: attendu que, considérant que",
+      "level": "C2",
+      "category": "Discourse",
+      "form": "attendu que / considérant que + indicatif (legal grounds)",
+      "explanation": "Judgments open with attendu que clauses stating grounds. The main decision follows after semicolons.",
+      "examples": [
+        {
+          "target": "Attendu que le délai est expiré, la demande est rejetée.",
+          "en": "Whereas the deadline has expired, the request is rejected.",
+          "note": "legal"
+        },
+        {
+          "target": "Considérant que les faits sont établis, le tribunal statue.",
+          "en": "Considering the facts established, the court rules.",
+          "note": "legal"
+        }
+      ],
+      "commonErrors": [
+        "Using attendu que in casual speech."
+      ],
+      "exercise": {
+        "question": "Attendu que introduces…",
+        "options": [
+          "a joke",
+          "a future plan",
+          "legal grounds",
+          "a command"
+        ],
+        "answer": 2,
+        "explanation": "Grounds in legal style."
+      }
+    },
+    {
+      "id": "fr-g-c2-26",
+      "title": "Periodic sentence and hypotaxis",
+      "level": "C2",
+      "category": "Style",
+      "form": "long subordination delaying the main clause",
+      "explanation": "Classical periodic sentences stack subordinate clauses before resolving in the main clause. Control of agreement across distance is the challenge.",
+      "examples": [
+        {
+          "target": "Lorsque, après de longues hésitations, il se décida enfin, tout avait changé.",
+          "en": "When, after long hesitation, he finally decided, everything had changed.",
+          "note": "delayed main clause"
+        },
+        {
+          "target": "Bien que fatigué, quoique pressé, il relut chaque page.",
+          "en": "Though tired, though hurried, he reread every page.",
+          "note": "stacked concession"
+        }
+      ],
+      "commonErrors": [
+        "Losing the main verb in a long period."
+      ],
+      "exercise": {
+        "question": "Hypotaxis means…",
+        "options": [
+          "short fragments",
+          "only questions",
+          "rhyme",
+          "subordinate clause layering"
+        ],
+        "answer": 3,
+        "explanation": "Subordination."
+      }
+    },
+    {
+      "id": "fr-g-c2-27",
+      "title": "Ellipsis, zeugma, anacoluthon",
+      "level": "C2",
+      "category": "Style",
+      "form": "ellipsis (omission); zeugma (one verb, two senses); anacoluthon (broken construction)",
+      "explanation": "Advanced stylistics names deliberate breaks in syntax. Anacoluthon mimics speech or emotion when controlled.",
+      "examples": [
+        {
+          "target": "Lui, la mer ; elle, la montagne. (ellipsis)",
+          "en": "He, the sea; she, the mountains.",
+          "note": "omitted verb"
+        },
+        {
+          "target": "Il prit son chapeau et la fuite. (zeugma, playful)",
+          "en": "He took his hat and flight.",
+          "note": "zeugma"
+        }
+      ],
+      "commonErrors": [
+        "Accidental anacoluthon in formal essays."
+      ],
+      "exercise": {
+        "question": "Zeugma joins…",
+        "options": [
+          "one verb to unlike objects",
+          "two questions",
+          "only adjectives",
+          "past and future"
+        ],
+        "answer": 0,
+        "explanation": "One verb, unlike objects."
+      }
+    },
+    {
+      "id": "fr-g-c2-28",
+      "title": "Free indirect style",
+      "level": "C2",
+      "category": "Style",
+      "form": "narration borrowing character's voice: Demain, enfin, elle partirait !",
+      "explanation": "Free indirect style blends narrator and character without quotation marks or reporting verbs. Tense and deictics signal the blend.",
+      "examples": [
+        {
+          "target": "Elle regarda la gare. Demain, enfin, elle partirait.",
+          "en": "She looked at the station. Tomorrow, at last, she would leave.",
+          "note": "free indirect"
+        },
+        {
+          "target": "Il sourit. Quelle idée absurde, vraiment !",
+          "en": "He smiled. What an absurd idea, really!",
+          "note": "character voice"
+        }
+      ],
+      "commonErrors": [
+        "Confusing it with direct quotation."
+      ],
+      "exercise": {
+        "question": "Free indirect style lacks…",
+        "options": [
+          "quotation marks/reporting clause",
+          "verbs",
+          "meaning",
+          "tense"
+        ],
+        "answer": 0,
+        "explanation": "No reporting frame."
+      }
+    },
+    {
+      "id": "fr-g-c2-29",
+      "title": "Hyperbaton and emphatic word order",
+      "level": "C2",
+      "category": "Style",
+      "form": "Grande fut sa surprise; De cette affaire, rien ne transpira",
+      "explanation": "Fronting complements or adjectives creates emphasis and rhythm in elevated prose. The displaced element carries the focus.",
+      "examples": [
+        {
+          "target": "Rares sont ceux qui le savent.",
+          "en": "Rare are those who know it.",
+          "note": "fronted adjective"
+        },
+        {
+          "target": "De ce secret, nul ne parla.",
+          "en": "Of this secret, no one spoke.",
+          "note": "fronted complement"
+        }
+      ],
+      "commonErrors": [
+        "Random word order without focus effect."
+      ],
+      "exercise": {
+        "question": "« Rares sont ceux... » fronts…",
+        "options": [
+          "the question",
+          "the negation only",
+          "the adjective for emphasis",
+          "the article"
+        ],
+        "answer": 2,
+        "explanation": "Emphatic fronting."
+      }
+    },
+    {
+      "id": "fr-g-c2-30",
+      "title": "Modal nuance: devoir, pouvoir, savoir in past",
+      "level": "C2",
+      "category": "Modality",
+      "form": "il a dû partir (must have); il aurait pu; il a su convaincre (managed)",
+      "explanation": "Past modals carry inference and achievement nuances. Il a su convaincre means he managed to convince, not merely knew.",
+      "examples": [
+        {
+          "target": "Elle a dû manquer son train.",
+          "en": "She must have missed her train.",
+          "note": "inference"
+        },
+        {
+          "target": "Il a su garder son calme.",
+          "en": "He managed to stay calm.",
+          "note": "achievement"
+        }
+      ],
+      "commonErrors": [
+        "Translating a dû only as obligation."
+      ],
+      "exercise": {
+        "question": "« Il a su répondre » implies…",
+        "options": [
+          "he will answer",
+          "answer!",
+          "he asks",
+          "he managed to answer well"
+        ],
+        "answer": 3,
+        "explanation": "Achievement."
+      }
+    }
+  ]
+}

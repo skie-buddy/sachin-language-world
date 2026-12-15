@@ -1,0 +1,6130 @@
+{
+  "language": "it",
+  "source": "Sachin Language World grammar pack (original)",
+  "license": "CC BY 4.0 (project content)",
+  "ai_assisted": true,
+  "human_reviewed": false,
+  "count": 180,
+  "grammar": [
+    {
+      "id": "it-g-a1-01",
+      "title": "Essere in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono",
+      "explanation": "Essere means to be and is irregular. Use it for identity, origin, profession and description.",
+      "examples": [
+        {
+          "target": "Io sono studentessa.",
+          "en": "I am a student.",
+          "note": "identity"
+        },
+        {
+          "target": "Loro sono stanchi.",
+          "en": "They are tired.",
+          "note": "description"
+        }
+      ],
+      "commonErrors": [
+        "Saying *io è instead of io sono."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ___ in ritardo.",
+        "options": [
+          "siete",
+          "sono",
+          "siamo",
+          "sei"
+        ],
+        "answer": 2,
+        "explanation": "Noi siamo."
+      }
+    },
+    {
+      "id": "it-g-a1-02",
+      "title": "Avere in the present",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno",
+      "explanation": "Avere means to have and also expresses age and feelings like hunger. Ho vent'anni means I am twenty.",
+      "examples": [
+        {
+          "target": "Lei ha una bicicletta rossa.",
+          "en": "She has a red bike.",
+          "note": "possession"
+        },
+        {
+          "target": "Ho fame.",
+          "en": "I am hungry.",
+          "note": "feeling"
+        }
+      ],
+      "commonErrors": [
+        "Using essere for age."
+      ],
+      "exercise": {
+        "question": "Choose: Tu ___ un fratello?",
+        "options": [
+          "ha",
+          "ho",
+          "hai",
+          "avete"
+        ],
+        "answer": 2,
+        "explanation": "Tu hai."
+      }
+    },
+    {
+      "id": "it-g-a1-03",
+      "title": "Subject pronouns and dropping them",
+      "level": "A1",
+      "category": "Pronouns",
+      "form": "io, tu, lui/lei, noi, voi, loro; often omitted",
+      "explanation": "Italian usually drops subject pronouns because verb endings show the person. Keep them for emphasis or contrast.",
+      "examples": [
+        {
+          "target": "Vado al mercato.",
+          "en": "I am going to the market.",
+          "note": "omitted io"
+        },
+        {
+          "target": "Io resto, tu vai.",
+          "en": "I stay, you go.",
+          "note": "contrast"
+        }
+      ],
+      "commonErrors": [
+        "Adding io before every verb sounds emphatic."
+      ],
+      "exercise": {
+        "question": "Natural: ___ parli italiano? (you, informal)",
+        "options": [
+          "Loro",
+          "Tu",
+          "Noi",
+          "Lei formale"
+        ],
+        "answer": 1,
+        "explanation": "Tu parli."
+      }
+    },
+    {
+      "id": "it-g-a1-04",
+      "title": "Definite articles",
+      "level": "A1",
+      "category": "Articles",
+      "form": "il/lo/l' (m), la/l' (f), i/gli (m pl), le (f pl)",
+      "explanation": "The article depends on gender, number and the following sound. Lo and gli appear before s+consonant, z, gn, ps and similar clusters.",
+      "examples": [
+        {
+          "target": "Lo studente arriva.",
+          "en": "The student arrives.",
+          "note": "lo before st"
+        },
+        {
+          "target": "Gli amici sono qui.",
+          "en": "The friends are here.",
+          "note": "gli plural"
+        }
+      ],
+      "commonErrors": [
+        "Using il before studente: *il studente."
+      ],
+      "exercise": {
+        "question": "Choose: ___ zaino è nuovo.",
+        "options": [
+          "Il",
+          "La",
+          "Lo",
+          "Le"
+        ],
+        "answer": 2,
+        "explanation": "Lo before z."
+      }
+    },
+    {
+      "id": "it-g-a1-05",
+      "title": "Indefinite articles",
+      "level": "A1",
+      "category": "Articles",
+      "form": "un/uno (m), una/un' (f)",
+      "explanation": "Uno is used before the same sounds that take lo. Un' with apostrophe is feminine before a vowel.",
+      "examples": [
+        {
+          "target": "Vedo uno specchio.",
+          "en": "I see a mirror.",
+          "note": "uno"
+        },
+        {
+          "target": "È un'amica di Sara.",
+          "en": "She is a friend of Sara's.",
+          "note": "un' feminine"
+        }
+      ],
+      "commonErrors": [
+        "Writing *un amica for a female friend."
+      ],
+      "exercise": {
+        "question": "Choose: ___ casa grande",
+        "options": [
+          "Una",
+          "Un",
+          "Uno",
+          "Un'"
+        ],
+        "answer": 0,
+        "explanation": "Una casa."
+      }
+    },
+    {
+      "id": "it-g-a1-06",
+      "title": "Noun gender",
+      "level": "A1",
+      "category": "Nouns",
+      "form": "most -o masculine, -a feminine, -e either",
+      "explanation": "Many nouns end in -o or -a, but -e nouns must be learned with their article. Il cane, la notte.",
+      "examples": [
+        {
+          "target": "La porta è aperta.",
+          "en": "The door is open.",
+          "note": "feminine"
+        },
+        {
+          "target": "Il libro è sul tavolo.",
+          "en": "The book is on the table.",
+          "note": "masculine"
+        }
+      ],
+      "commonErrors": [
+        "Assuming every -e noun is masculine."
+      ],
+      "exercise": {
+        "question": "Which is feminine?",
+        "options": [
+          "il mare",
+          "la chiave",
+          "il sole",
+          "il pane"
+        ],
+        "answer": 1,
+        "explanation": "La chiave."
+      }
+    },
+    {
+      "id": "it-g-a1-07",
+      "title": "Plural nouns",
+      "level": "A1",
+      "category": "Nouns",
+      "form": "-o→-i, -a→-e, -e→-i; -co/-go spelling changes",
+      "explanation": "Plurals change the final vowel rather than adding s. Amico becomes amici, albergo becomes alberghi.",
+      "examples": [
+        {
+          "target": "Le ragazze studiano.",
+          "en": "The girls study.",
+          "note": "-a to -e"
+        },
+        {
+          "target": "Gli alberghi sono pieni.",
+          "en": "The hotels are full.",
+          "note": "-go to -ghi"
+        }
+      ],
+      "commonErrors": [
+        "Adding s: *libros."
+      ],
+      "exercise": {
+        "question": "Plural of la casa?",
+        "options": [
+          "le casa",
+          "le casi",
+          "la case",
+          "le case"
+        ],
+        "answer": 3,
+        "explanation": "Le case."
+      }
+    },
+    {
+      "id": "it-g-a1-08",
+      "title": "Adjective agreement",
+      "level": "A1",
+      "category": "Adjectives",
+      "form": "alto/alta/alti/alte; grande/grandi",
+      "explanation": "Adjectives agree in gender and number. -e adjectives have one singular form for both genders.",
+      "examples": [
+        {
+          "target": "Una macchina rossa.",
+          "en": "A red car.",
+          "note": "feminine"
+        },
+        {
+          "target": "Dei fiori gialli.",
+          "en": "Yellow flowers.",
+          "note": "masculine plural"
+        }
+      ],
+      "commonErrors": [
+        "Leaving adjectives masculine singular."
+      ],
+      "exercise": {
+        "question": "Choose: una borsa ___",
+        "options": [
+          "nera",
+          "nero",
+          "neri",
+          "nere"
+        ],
+        "answer": 0,
+        "explanation": "Feminine singular: nera."
+      }
+    },
+    {
+      "id": "it-g-a1-09",
+      "title": "Adjective position",
+      "level": "A1",
+      "category": "Adjectives",
+      "form": "usually after noun; bello, buono, grande, piccolo often before",
+      "explanation": "Most adjectives follow the noun. A few common ones precede it and may shorten: un bel libro, un buon caffè.",
+      "examples": [
+        {
+          "target": "Un film interessante.",
+          "en": "An interesting film.",
+          "note": "after"
+        },
+        {
+          "target": "Una bella giornata.",
+          "en": "A beautiful day.",
+          "note": "before"
+        }
+      ],
+      "commonErrors": [
+        "Putting colour adjectives before the noun."
+      ],
+      "exercise": {
+        "question": "Which is correct?",
+        "options": [
+          "una bianca casa grande",
+          "un interessante libro rosso",
+          "una casa bianca",
+          "una rossa macchina"
+        ],
+        "answer": 2,
+        "explanation": "Colour after noun."
+      }
+    },
+    {
+      "id": "it-g-a1-10",
+      "title": "Possessive adjectives",
+      "level": "A1",
+      "category": "Determiners",
+      "form": "il mio, la tua, i suoi, il nostro, il vostro, il loro (+ article)",
+      "explanation": "Possessives normally take the definite article and agree with the thing owned. Loro never changes form.",
+      "examples": [
+        {
+          "target": "Il mio fratello vive qui. (also: mio fratello)",
+          "en": "My brother lives here.",
+          "note": "possessive"
+        },
+        {
+          "target": "Le loro chiavi sono là.",
+          "en": "Their keys are there.",
+          "note": "loro invariable"
+        }
+      ],
+      "commonErrors": [
+        "Choosing suo/sua by owner's gender."
+      ],
+      "exercise": {
+        "question": "Choose: ___ sorella si chiama Anna. (my, no article with family singular)",
+        "options": [
+          "Il mia",
+          "Mie",
+          "Mio",
+          "Mia"
+        ],
+        "answer": 3,
+        "explanation": "Mia sorella."
+      }
+    },
+    {
+      "id": "it-g-a1-11",
+      "title": "Demonstratives questo/quello",
+      "level": "A1",
+      "category": "Determiners",
+      "form": "questo/a/i/e = this; quello forms like definite articles = that",
+      "explanation": "Quello changes like bello and the definite article depending on the next sound. Quel libro, quello zaino, quegli amici.",
+      "examples": [
+        {
+          "target": "Questo treno va a Roma.",
+          "en": "This train goes to Rome.",
+          "note": "near"
+        },
+        {
+          "target": "Quello studente è bravo.",
+          "en": "That student is good.",
+          "note": "quello before st"
+        }
+      ],
+      "commonErrors": [
+        "Using quello before every noun unchanged."
+      ],
+      "exercise": {
+        "question": "Choose: ___ amici sono italiani. (those)",
+        "options": [
+          "Quegli",
+          "Quelli",
+          "Quel",
+          "Quello"
+        ],
+        "answer": 0,
+        "explanation": "Quegli amici."
+      }
+    },
+    {
+      "id": "it-g-a1-12",
+      "title": "Present tense: -are verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "parlare: parlo, parli, parla, parliamo, parlate, parlano",
+      "explanation": "Regular -are verbs drop -are and add the endings shown. Stress falls on the stem except in noi/voi forms.",
+      "examples": [
+        {
+          "target": "Noi parliamo lentamente.",
+          "en": "We speak slowly.",
+          "note": "noi"
+        },
+        {
+          "target": "Loro cantano bene.",
+          "en": "They sing well.",
+          "note": "loro"
+        }
+      ],
+      "commonErrors": [
+        "Writing *noi parla."
+      ],
+      "exercise": {
+        "question": "Choose: Voi ___ italiano.",
+        "options": [
+          "parla",
+          "parlate",
+          "parliamo",
+          "parlano"
+        ],
+        "answer": 1,
+        "explanation": "Voi parlate."
+      }
+    },
+    {
+      "id": "it-g-a1-13",
+      "title": "Present tense: -ere verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "leggere: leggo, leggi, legge, leggiamo, leggete, leggono",
+      "explanation": "Regular -ere verbs follow this pattern. Some, like leggere, keep a hard or soft sound change in spelling.",
+      "examples": [
+        {
+          "target": "Leggo un romanzo.",
+          "en": "I read a novel.",
+          "note": "io"
+        },
+        {
+          "target": "Voi leggete il giornale.",
+          "en": "You read the newspaper.",
+          "note": "voi"
+        }
+      ],
+      "commonErrors": [
+        "Using -are endings on -ere verbs."
+      ],
+      "exercise": {
+        "question": "Choose: Lui ___ la lettera.",
+        "options": [
+          "legge",
+          "leggo",
+          "leggete",
+          "leggono"
+        ],
+        "answer": 0,
+        "explanation": "Lui legge."
+      }
+    },
+    {
+      "id": "it-g-a1-14",
+      "title": "Present tense: -ire verbs",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "dormire: dormo, dormi, dorme; finire: finisco, finisci, finisce",
+      "explanation": "Some -ire verbs insert -isc- in singular and loro forms. Finire, capire and preferire work this way; dormire does not.",
+      "examples": [
+        {
+          "target": "Capisco la domanda.",
+          "en": "I understand the question.",
+          "note": "-isc-"
+        },
+        {
+          "target": "Loro dormono presto.",
+          "en": "They sleep early.",
+          "note": "no -isc-"
+        }
+      ],
+      "commonErrors": [
+        "Saying *io dormisco."
+      ],
+      "exercise": {
+        "question": "Choose: Io ___ il lavoro. (finire)",
+        "options": [
+          "finisco",
+          "fino",
+          "finisci",
+          "finisce"
+        ],
+        "answer": 0,
+        "explanation": "Finisco."
+      }
+    },
+    {
+      "id": "it-g-a1-15",
+      "title": "Andare and venire",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "vado, vai, va, andiamo, andate, vanno; vengo, vieni, viene, veniamo",
+      "explanation": "Andare means to go, venire to come toward the speaker. Both are irregular and pair with a for destination.",
+      "examples": [
+        {
+          "target": "Vado a scuola.",
+          "en": "I go to school.",
+          "note": "andare a"
+        },
+        {
+          "target": "Vieni con noi?",
+          "en": "Are you coming with us?",
+          "note": "venire"
+        }
+      ],
+      "commonErrors": [
+        "Using *io ando."
+      ],
+      "exercise": {
+        "question": "Choose: Loro ___ a Roma.",
+        "options": [
+          "vanno",
+          "va",
+          "andate",
+          "andiamo"
+        ],
+        "answer": 0,
+        "explanation": "Loro vanno."
+      }
+    },
+    {
+      "id": "it-g-a1-16",
+      "title": "Fare and dire",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "faccio, fai, fa, facciamo, fate, fanno; dico, dici, dice, diciamo",
+      "explanation": "Fare means to do/make and covers weather: fa freddo. Dire means to say or tell.",
+      "examples": [
+        {
+          "target": "Fa bel tempo oggi.",
+          "en": "The weather is nice today.",
+          "note": "weather"
+        },
+        {
+          "target": "Che cosa dici?",
+          "en": "What are you saying?",
+          "note": "dire"
+        }
+      ],
+      "commonErrors": [
+        "Saying *è freddo for weather."
+      ],
+      "exercise": {
+        "question": "Choose: Voi ___ colazione alle otto.",
+        "options": [
+          "facciamo",
+          "fate",
+          "fanno",
+          "fai"
+        ],
+        "answer": 1,
+        "explanation": "Voi fate."
+      }
+    },
+    {
+      "id": "it-g-a1-17",
+      "title": "Volere, potere, dovere",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "voglio/posso/devo + infinitive",
+      "explanation": "Modal verbs are followed directly by an infinitive. Dovere means must or to have to.",
+      "examples": [
+        {
+          "target": "Posso entrare?",
+          "en": "May I come in?",
+          "note": "permission"
+        },
+        {
+          "target": "Devi partire.",
+          "en": "You must leave.",
+          "note": "obligation"
+        }
+      ],
+      "commonErrors": [
+        "Adding a before infinitive after potere."
+      ],
+      "exercise": {
+        "question": "Choose: Io ___ bere acqua. (want)",
+        "options": [
+          "vuole",
+          "vogliamo",
+          "volete",
+          "voglio"
+        ],
+        "answer": 3,
+        "explanation": "Io voglio."
+      }
+    },
+    {
+      "id": "it-g-a1-18",
+      "title": "Negation with non",
+      "level": "A1",
+      "category": "Negation",
+      "form": "non + verb; non...mai, non...più, non...niente",
+      "explanation": "Non goes directly before the verb. Stronger negations add mai, più or niente after the verb.",
+      "examples": [
+        {
+          "target": "Non capisco.",
+          "en": "I do not understand.",
+          "note": "simple"
+        },
+        {
+          "target": "Non fuma più.",
+          "en": "He no longer smokes.",
+          "note": "non...più"
+        }
+      ],
+      "commonErrors": [
+        "Placing non after the verb."
+      ],
+      "exercise": {
+        "question": "Negate: Lui parla. → Lui ___ parla.",
+        "options": [
+          "no",
+          "mai non",
+          "niente",
+          "non"
+        ],
+        "answer": 3,
+        "explanation": "Non before verb."
+      }
+    },
+    {
+      "id": "it-g-a1-19",
+      "title": "Questions and intonation",
+      "level": "A1",
+      "category": "Questions",
+      "form": "statement order + rising intonation; question words first",
+      "explanation": "Italian questions often keep statement order. Question words like dove and quando open the sentence.",
+      "examples": [
+        {
+          "target": "Vieni domani?",
+          "en": "Are you coming tomorrow?",
+          "note": "intonation"
+        },
+        {
+          "target": "Dove abiti?",
+          "en": "Where do you live?",
+          "note": "dove"
+        }
+      ],
+      "commonErrors": [
+        "Adding an auxiliary like English do."
+      ],
+      "exercise": {
+        "question": "___ vai? — A Milano.",
+        "options": [
+          "Quando",
+          "Dove",
+          "Chi",
+          "Quanto"
+        ],
+        "answer": 1,
+        "explanation": "Dove asks place."
+      }
+    },
+    {
+      "id": "it-g-a1-20",
+      "title": "Question words",
+      "level": "A1",
+      "category": "Questions",
+      "form": "chi, che cosa, dove, quando, come, perché, quanto/a/i/e",
+      "explanation": "Perché means both why and because. Quanto agrees when it modifies a noun: quanta acqua?",
+      "examples": [
+        {
+          "target": "Perché sei stanco? — Perché ho lavorato.",
+          "en": "Why are you tired? Because I worked.",
+          "note": "perché"
+        },
+        {
+          "target": "Quanti anni hai?",
+          "en": "How old are you?",
+          "note": "quanti"
+        }
+      ],
+      "commonErrors": [
+        "Using chi for things."
+      ],
+      "exercise": {
+        "question": "Choose: ___ costa? (how much)",
+        "options": [
+          "Chi",
+          "Dove",
+          "Come",
+          "Quanto"
+        ],
+        "answer": 3,
+        "explanation": "Quanto costa?"
+      }
+    },
+    {
+      "id": "it-g-a1-21",
+      "title": "C'è and ci sono",
+      "level": "A1",
+      "category": "Structures",
+      "form": "c'è + singular, ci sono + plural = there is/are",
+      "explanation": "Ci combined with essere expresses existence. The negative is non c'è / non ci sono.",
+      "examples": [
+        {
+          "target": "C'è un parco qui vicino.",
+          "en": "There is a park nearby.",
+          "note": "singular"
+        },
+        {
+          "target": "Ci sono due sedie.",
+          "en": "There are two chairs.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using c'è with plural nouns."
+      ],
+      "exercise": {
+        "question": "Choose: ___ molti studenti.",
+        "options": [
+          "C'è",
+          "È ci",
+          "Sono ci",
+          "Ci sono"
+        ],
+        "answer": 3,
+        "explanation": "Ci sono."
+      }
+    },
+    {
+      "id": "it-g-a1-22",
+      "title": "Prepositions a, di, da, in",
+      "level": "A1",
+      "category": "Prepositions",
+      "form": "a Roma, di Marco, da casa, in Italia/in cucina",
+      "explanation": "A marks destination, di possession or origin of material, da means from or at someone's place, in is used with countries and rooms.",
+      "examples": [
+        {
+          "target": "Vengo da Napoli.",
+          "en": "I come from Naples.",
+          "note": "origin"
+        },
+        {
+          "target": "Vado in Italia.",
+          "en": "I am going to Italy.",
+          "note": "country"
+        }
+      ],
+      "commonErrors": [
+        "Using a with countries: *a Italia."
+      ],
+      "exercise": {
+        "question": "Choose: il libro ___ Marco",
+        "options": [
+          "a",
+          "di",
+          "da",
+          "in"
+        ],
+        "answer": 1,
+        "explanation": "Di for possession."
+      }
+    },
+    {
+      "id": "it-g-a1-23",
+      "title": "Articulated prepositions",
+      "level": "A1",
+      "category": "Prepositions",
+      "form": "a+il=al, di+il=del, da+il=dal, in+il=nel, su+il=sul",
+      "explanation": "Prepositions fuse with definite articles into single words. These forms are obligatory.",
+      "examples": [
+        {
+          "target": "Vado al cinema.",
+          "en": "I am going to the cinema.",
+          "note": "a+il"
+        },
+        {
+          "target": "La porta del giardino.",
+          "en": "The garden door.",
+          "note": "di+il"
+        }
+      ],
+      "commonErrors": [
+        "Writing *a il cinema."
+      ],
+      "exercise": {
+        "question": "Choose: Andiamo ___ negozi. (to the)",
+        "options": [
+          "a i",
+          "ai",
+          "al",
+          "dei"
+        ],
+        "answer": 1,
+        "explanation": "A + i = ai."
+      }
+    },
+    {
+      "id": "it-g-a1-24",
+      "title": "Partitive di + article",
+      "level": "A1",
+      "category": "Articles",
+      "form": "del pane, della pasta, dei libri = some",
+      "explanation": "The partitive expresses an unspecified amount. It looks identical to di plus article and is common with food.",
+      "examples": [
+        {
+          "target": "Mangio del pane.",
+          "en": "I eat some bread.",
+          "note": "mass noun"
+        },
+        {
+          "target": "Compro dei fiori.",
+          "en": "I buy some flowers.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using il for an unspecified amount eaten."
+      ],
+      "exercise": {
+        "question": "Choose: Beve ___ acqua.",
+        "options": [
+          "del",
+          "dei",
+          "dell'",
+          "il"
+        ],
+        "answer": 2,
+        "explanation": "Dell'acqua."
+      }
+    },
+    {
+      "id": "it-g-a1-25",
+      "title": "Essere vs stare",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "essere = be (identity/state); stare = stay, be located, health",
+      "explanation": "Stare appears in come stai? and sto bene. Essere describes what something is.",
+      "examples": [
+        {
+          "target": "Come stai? — Sto bene.",
+          "en": "How are you? I am well.",
+          "note": "health"
+        },
+        {
+          "target": "La stazione è vicina.",
+          "en": "The station is near.",
+          "note": "location with essere"
+        }
+      ],
+      "commonErrors": [
+        "Saying *come sei? for how are you."
+      ],
+      "exercise": {
+        "question": "Choose: Io ___ bene, grazie.",
+        "options": [
+          "sto",
+          "sono bene io",
+          "sei",
+          "sta io"
+        ],
+        "answer": 0,
+        "explanation": "Sto bene."
+      }
+    },
+    {
+      "id": "it-g-a1-26",
+      "title": "Reflexive verbs (present)",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "alzarsi: mi alzo, ti alzi, si alza, ci alziamo, vi alzate, si alzano",
+      "explanation": "Reflexive pronouns precede the verb and match the subject. Daily routine verbs are often reflexive.",
+      "examples": [
+        {
+          "target": "Mi alzo presto.",
+          "en": "I get up early.",
+          "note": "routine"
+        },
+        {
+          "target": "Si preparano in fretta.",
+          "en": "They get ready quickly.",
+          "note": "loro"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the reflexive pronoun."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ___ corichiamo tardi.",
+        "options": [
+          "mi",
+          "si",
+          "ci",
+          "vi"
+        ],
+        "answer": 2,
+        "explanation": "Ci corichiamo."
+      }
+    },
+    {
+      "id": "it-g-a1-27",
+      "title": "Piacere (intro)",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "mi piace + singular/infinitive; mi piacciono + plural",
+      "explanation": "Piacere works backwards: the liked thing is the subject. Mi piace la musica, mi piacciono i film.",
+      "examples": [
+        {
+          "target": "Mi piace leggere.",
+          "en": "I like reading.",
+          "note": "infinitive"
+        },
+        {
+          "target": "Ci piacciono le fragole.",
+          "en": "We like strawberries.",
+          "note": "plural subject"
+        }
+      ],
+      "commonErrors": [
+        "Saying *io piaccio la musica."
+      ],
+      "exercise": {
+        "question": "Choose: Mi ___ i libri.",
+        "options": [
+          "piace",
+          "piacciono",
+          "piaccio",
+          "piaci"
+        ],
+        "answer": 1,
+        "explanation": "Plural: piacciono."
+      }
+    },
+    {
+      "id": "it-g-a1-28",
+      "title": "Verb + infinitive",
+      "level": "A1",
+      "category": "Structures",
+      "form": "amare/preferire/volere + infinitive; andare a + infinitive",
+      "explanation": "After modal and preference verbs the second verb stays infinitive. Andare a plus infinitive means go to do something.",
+      "examples": [
+        {
+          "target": "Amo leggere la sera.",
+          "en": "I love reading in the evening.",
+          "note": "amare"
+        },
+        {
+          "target": "Vado a comprare il pane.",
+          "en": "I am going to buy bread.",
+          "note": "andare a"
+        }
+      ],
+      "commonErrors": [
+        "Conjugating both verbs."
+      ],
+      "exercise": {
+        "question": "Choose: Preferiamo ___ .",
+        "options": [
+          "viaggiamo",
+          "viaggia",
+          "viaggiare",
+          "viaggiate"
+        ],
+        "answer": 2,
+        "explanation": "Infinitive."
+      }
+    },
+    {
+      "id": "it-g-a1-29",
+      "title": "Frequency adverbs",
+      "level": "A1",
+      "category": "Adverbs",
+      "form": "sempre, spesso, a volte, raramente, mai; usually after verb",
+      "explanation": "Frequency adverbs normally follow the conjugated verb. Mai pairs with non before the verb: non fumo mai.",
+      "examples": [
+        {
+          "target": "Arriva spesso in ritardo.",
+          "en": "He often arrives late.",
+          "note": "position"
+        },
+        {
+          "target": "Non bevo mai caffè.",
+          "en": "I never drink coffee.",
+          "note": "non...mai"
+        }
+      ],
+      "commonErrors": [
+        "Using mai without non in a full sentence."
+      ],
+      "exercise": {
+        "question": "Choose: Legge ___ la sera. (always)",
+        "options": [
+          "mai non",
+          "sempre non",
+          "non sempre mai",
+          "sempre"
+        ],
+        "answer": 3,
+        "explanation": "Sempre."
+      }
+    },
+    {
+      "id": "it-g-a1-30",
+      "title": "Imperative tu/voi",
+      "level": "A1",
+      "category": "Verbs",
+      "form": "Parla! Parlate! Andiamo!; negative tu: non parlare!",
+      "explanation": "Commands drop the subject. The negative tu imperative uses non plus infinitive, unlike the affirmative.",
+      "examples": [
+        {
+          "target": "Ascoltate, per favore.",
+          "en": "Listen, please.",
+          "note": "voi"
+        },
+        {
+          "target": "Non aprire la finestra!",
+          "en": "Do not open the window!",
+          "note": "negative tu"
+        }
+      ],
+      "commonErrors": [
+        "Saying *non apri! for negative tu."
+      ],
+      "exercise": {
+        "question": "Command to a friend: ___ la porta! (open)",
+        "options": [
+          "Aprite",
+          "Aprire tu",
+          "Apri",
+          "Apra lei"
+        ],
+        "answer": 2,
+        "explanation": "Apri."
+      }
+    },
+    {
+      "id": "it-g-a2-01",
+      "title": "Passato prossimo with avere",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "avere (present) + past participle: ho parlato, abbiamo finito",
+      "explanation": "The passato prossimo reports completed past events, especially with present relevance. Most verbs use avere.",
+      "examples": [
+        {
+          "target": "Ieri ho lavorato fino a tardi.",
+          "en": "Yesterday I worked late.",
+          "note": "completed"
+        },
+        {
+          "target": "Ha venduto la macchina.",
+          "en": "She sold the car.",
+          "note": "-ere participle"
+        }
+      ],
+      "commonErrors": [
+        "Using essere with every verb."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ___ mangiato.",
+        "options": [
+          "abbiamo",
+          "siamo",
+          "avete",
+          "hanno"
+        ],
+        "answer": 0,
+        "explanation": "Abbiamo mangiato."
+      }
+    },
+    {
+      "id": "it-g-a2-02",
+      "title": "Passato prossimo with essere",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "essere + participle for movement, change, reflexives; agreement",
+      "explanation": "Verbs like andare, venire, partire, nascere and reflexives use essere. The participle agrees with the subject.",
+      "examples": [
+        {
+          "target": "È arrivata presto.",
+          "en": "She arrived early.",
+          "note": "feminine"
+        },
+        {
+          "target": "Sono partiti ieri.",
+          "en": "They left yesterday.",
+          "note": "masculine plural"
+        }
+      ],
+      "commonErrors": [
+        "Saying *ha arrivata."
+      ],
+      "exercise": {
+        "question": "Choose: Maria ___ nata a Torino.",
+        "options": [
+          "ha",
+          "è",
+          "sono",
+          "abbiamo"
+        ],
+        "answer": 1,
+        "explanation": "Nascere uses essere."
+      }
+    },
+    {
+      "id": "it-g-a2-03",
+      "title": "Irregular past participles",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "fatto, detto, visto, preso, aperto, scritto, letto, messo",
+      "explanation": "Many common verbs have irregular participles that must be memorised. They appear in all compound tenses.",
+      "examples": [
+        {
+          "target": "Ho fatto colazione.",
+          "en": "I had breakfast.",
+          "note": "fare"
+        },
+        {
+          "target": "Abbiamo visto un bel film.",
+          "en": "We saw a good film.",
+          "note": "vedere"
+        }
+      ],
+      "commonErrors": [
+        "Inventing *ho facuto."
+      ],
+      "exercise": {
+        "question": "Participle of aprire?",
+        "options": [
+          "aprito",
+          "apruto",
+          "aperto",
+          "aperta sempre"
+        ],
+        "answer": 2,
+        "explanation": "Aperto."
+      }
+    },
+    {
+      "id": "it-g-a2-04",
+      "title": "Imperfetto formation",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "parlavo, parlavi, parlava, parlavamo, parlavate, parlavano",
+      "explanation": "The imperfetto adds endings to the verb stem; essere is irregular with ero, eri, era. It describes past background and habits.",
+      "examples": [
+        {
+          "target": "Guardavo il mare.",
+          "en": "I was looking at the sea.",
+          "note": "ongoing"
+        },
+        {
+          "target": "Eravamo giovani.",
+          "en": "We were young.",
+          "note": "essere"
+        }
+      ],
+      "commonErrors": [
+        "Using present endings for past description."
+      ],
+      "exercise": {
+        "question": "Imperfetto of finire: io ___",
+        "options": [
+          "finivo",
+          "finisco",
+          "finirò",
+          "finito"
+        ],
+        "answer": 0,
+        "explanation": "Finivo."
+      }
+    },
+    {
+      "id": "it-g-a2-05",
+      "title": "Imperfetto: habits and description",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "imperfetto for habits, weather, feelings, age in the past",
+      "explanation": "Use imperfetto for what used to happen and scene-setting. Completed events take passato prossimo.",
+      "examples": [
+        {
+          "target": "Da bambino giocavo fuori.",
+          "en": "As a child I played outside.",
+          "note": "habit"
+        },
+        {
+          "target": "Faceva freddo quella sera.",
+          "en": "It was cold that evening.",
+          "note": "weather"
+        }
+      ],
+      "commonErrors": [
+        "Passato prossimo for childhood habits."
+      ],
+      "exercise": {
+        "question": "Choose: Una volta si ___ a piedi.",
+        "options": [
+          "è viaggiato una volta",
+          "viaggiava",
+          "viaggerà",
+          "viaggia ieri"
+        ],
+        "answer": 1,
+        "explanation": "Habit: imperfetto."
+      }
+    },
+    {
+      "id": "it-g-a2-06",
+      "title": "Future: regular forms",
+      "level": "A2",
+      "category": "Future",
+      "form": "parlerò, parlerai, parlerà, parleremo, parlerete, parleranno",
+      "explanation": "The future stem drops final -e of the infinitive; -are verbs change a to e. It expresses plans, promises and predictions.",
+      "examples": [
+        {
+          "target": "Ti telefonerò stasera.",
+          "en": "I will phone you tonight.",
+          "note": "promise"
+        },
+        {
+          "target": "Venderanno la casa.",
+          "en": "They will sell the house.",
+          "note": "-ere"
+        }
+      ],
+      "commonErrors": [
+        "Keeping a: *parlarò."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ___ in agosto. (viaggiare)",
+        "options": [
+          "viaggiamo ieri",
+          "viaggeremmo",
+          "viaggiati",
+          "viaggeremo"
+        ],
+        "answer": 3,
+        "explanation": "Viaggeremo."
+      }
+    },
+    {
+      "id": "it-g-a2-07",
+      "title": "Future: irregular stems",
+      "level": "A2",
+      "category": "Future",
+      "form": "essere→sarò, avere→avrò, andare→andrò, fare→farò, venire→verrò",
+      "explanation": "Common verbs shorten or change their future stem but keep regular endings. The conditional shares these stems.",
+      "examples": [
+        {
+          "target": "Sarò lì a mezzogiorno.",
+          "en": "I will be there at noon.",
+          "note": "essere"
+        },
+        {
+          "target": "Verranno domani.",
+          "en": "They will come tomorrow.",
+          "note": "venire"
+        }
+      ],
+      "commonErrors": [
+        "Building *esserò."
+      ],
+      "exercise": {
+        "question": "Future of fare: io ___",
+        "options": [
+          "farò",
+          "facerò",
+          "farei",
+          "fatto"
+        ],
+        "answer": 0,
+        "explanation": "Farò."
+      }
+    },
+    {
+      "id": "it-g-a2-08",
+      "title": "Vorrei: polite requests",
+      "level": "A2",
+      "category": "Condizionale",
+      "form": "vorrei / mi piacerebbe + infinitive or noun",
+      "explanation": "The conditional of volere softens requests. Vorrei un caffè is politer than voglio un caffè.",
+      "examples": [
+        {
+          "target": "Vorrei prenotare un tavolo.",
+          "en": "I would like to book a table.",
+          "note": "polite"
+        },
+        {
+          "target": "Potrebbe ripetere?",
+          "en": "Could you repeat?",
+          "note": "formal potere"
+        }
+      ],
+      "commonErrors": [
+        "Using voglio in formal service settings."
+      ],
+      "exercise": {
+        "question": "Polite: ___ il conto, per favore.",
+        "options": [
+          "Voglio che",
+          "Vorrai ieri",
+          "Volendo",
+          "Vorrei"
+        ],
+        "answer": 3,
+        "explanation": "Vorrei."
+      }
+    },
+    {
+      "id": "it-g-a2-09",
+      "title": "Direct object pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "mi, ti, lo/la, ci, vi, li/le — before the verb",
+      "explanation": "Direct object pronouns replace a known noun and precede the conjugated verb. Lo and la elide before vowels.",
+      "examples": [
+        {
+          "target": "Conosci questo film? — Sì, lo conosco.",
+          "en": "Do you know this film? Yes, I know it.",
+          "note": "lo"
+        },
+        {
+          "target": "La invito spesso.",
+          "en": "I invite her often.",
+          "note": "la"
+        }
+      ],
+      "commonErrors": [
+        "Placing pronoun after conjugated verb."
+      ],
+      "exercise": {
+        "question": "Replace: Vedo Maria. → ___ vedo.",
+        "options": [
+          "Lo",
+          "La",
+          "Le",
+          "Li"
+        ],
+        "answer": 1,
+        "explanation": "La vedo."
+      }
+    },
+    {
+      "id": "it-g-a2-10",
+      "title": "Indirect object pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "mi, ti, gli (to him), le (to her), ci, vi, loro (after verb) / gli (spoken)",
+      "explanation": "Indirect pronouns replace a + person. Loro traditionally follows the verb, while spoken Italian often uses gli for them.",
+      "examples": [
+        {
+          "target": "Gli scrivo ogni settimana.",
+          "en": "I write to him every week.",
+          "note": "gli"
+        },
+        {
+          "target": "Le telefono stasera.",
+          "en": "I phone her tonight.",
+          "note": "le = to her"
+        }
+      ],
+      "commonErrors": [
+        "Confusing le (to her) with le (them, f.)."
+      ],
+      "exercise": {
+        "question": "Choose: ___ telefono stasera. (to Paolo)",
+        "options": [
+          "Lo",
+          "La",
+          "Li",
+          "Gli"
+        ],
+        "answer": 3,
+        "explanation": "Telefonare a → gli."
+      }
+    },
+    {
+      "id": "it-g-a2-11",
+      "title": "Pronoun ci",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "ci = there / to it: ci vado, ci penso",
+      "explanation": "Ci replaces a place or a + thing already mentioned. It precedes the verb.",
+      "examples": [
+        {
+          "target": "Vai a Roma? — Sì, ci vado.",
+          "en": "Are you going to Rome? Yes, I am going there.",
+          "note": "place"
+        },
+        {
+          "target": "Ci penso io.",
+          "en": "I will take care of it.",
+          "note": "idiomatic"
+        }
+      ],
+      "commonErrors": [
+        "Saying *vado ci."
+      ],
+      "exercise": {
+        "question": "Choose: Abita a Milano, ___ abita dal 2020.",
+        "options": [
+          "ci",
+          "ne",
+          "lo",
+          "gli"
+        ],
+        "answer": 0,
+        "explanation": "Ci = there."
+      }
+    },
+    {
+      "id": "it-g-a2-12",
+      "title": "Pronoun ne",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "ne = of it/them, some: ne voglio due",
+      "explanation": "Ne replaces di + noun and partitive quantities. Keep the number: ne ho tre.",
+      "examples": [
+        {
+          "target": "Vuoi del tè? — Sì, ne voglio.",
+          "en": "Do you want tea? Yes, I want some.",
+          "note": "partitive"
+        },
+        {
+          "target": "Figli? Ne ha due.",
+          "en": "Children? She has two.",
+          "note": "number kept"
+        }
+      ],
+      "commonErrors": [
+        "Dropping the number."
+      ],
+      "exercise": {
+        "question": "Choose: Del pane? ___ resta poco.",
+        "options": [
+          "Ci",
+          "Lo",
+          "Ne",
+          "Gli"
+        ],
+        "answer": 2,
+        "explanation": "Ne resta."
+      }
+    },
+    {
+      "id": "it-g-a2-13",
+      "title": "Comparatives",
+      "level": "A2",
+      "category": "Comparison",
+      "form": "più/meno + adjective + di/che; così...come",
+      "explanation": "Use di before a noun or pronoun, che before adjectives, adverbs or infinitives. Equality uses così...come or tanto...quanto.",
+      "examples": [
+        {
+          "target": "Questo zaino è più leggero di quello.",
+          "en": "This backpack is lighter than that one.",
+          "note": "di + noun"
+        },
+        {
+          "target": "È più bravo che fortunato.",
+          "en": "He is more capable than lucky.",
+          "note": "che + adjective"
+        }
+      ],
+      "commonErrors": [
+        "Using che before a noun in comparisons."
+      ],
+      "exercise": {
+        "question": "Choose: Roma è più grande ___ Napoli.",
+        "options": [
+          "che",
+          "come di",
+          "di",
+          "a"
+        ],
+        "answer": 2,
+        "explanation": "Di before noun."
+      }
+    },
+    {
+      "id": "it-g-a2-14",
+      "title": "Superlatives",
+      "level": "A2",
+      "category": "Comparison",
+      "form": "il/la più + adjective; -issimo for absolute superlative",
+      "explanation": "The relative superlative picks the extreme in a group. Bellissimo means very beautiful without comparison.",
+      "examples": [
+        {
+          "target": "È il villaggio più bello della regione.",
+          "en": "It is the prettiest village in the region.",
+          "note": "relative"
+        },
+        {
+          "target": "Questo caffè è buonissimo.",
+          "en": "This coffee is really good.",
+          "note": "-issimo"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting the article in relative superlative."
+      ],
+      "exercise": {
+        "question": "Choose: È ___ ristorante migliore.",
+        "options": [
+          "più",
+          "un più",
+          "il",
+          "la"
+        ],
+        "answer": 2,
+        "explanation": "Il migliore."
+      }
+    },
+    {
+      "id": "it-g-a2-15",
+      "title": "Demonstrative pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "questo/quello as pronouns: prendo questo",
+      "explanation": "Questo and quello can stand alone as pronouns meaning this one or that one. Agreement still applies.",
+      "examples": [
+        {
+          "target": "Quale cappotto? Prendo questo.",
+          "en": "Which coat? I will take this one.",
+          "note": "questo"
+        },
+        {
+          "target": "Quella è di Maria.",
+          "en": "That one (f.) is Maria's.",
+          "note": "quella"
+        }
+      ],
+      "commonErrors": [
+        "Using questo for a feminine noun."
+      ],
+      "exercise": {
+        "question": "Choose: Preferisco ___ . (that one, f.)",
+        "options": [
+          "quello",
+          "questi",
+          "quella",
+          "quelle due"
+        ],
+        "answer": 2,
+        "explanation": "Quella."
+      }
+    },
+    {
+      "id": "it-g-a2-16",
+      "title": "Possessive pronouns",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "il mio, la tua, i suoi, il nostro, il loro = mine, yours...",
+      "explanation": "Possessive pronouns keep the article and agree with the object. Il mio è vecchio means mine is old.",
+      "examples": [
+        {
+          "target": "La tua bici è nuova, la mia è vecchia.",
+          "en": "Your bike is new, mine is old.",
+          "note": "la mia"
+        },
+        {
+          "target": "Non è il tuo posto, è il suo.",
+          "en": "It is not your seat, it is his/hers.",
+          "note": "il suo"
+        }
+      ],
+      "commonErrors": [
+        "Dropping the article."
+      ],
+      "exercise": {
+        "question": "Choose: La mia chiave è qui, dov'è ___ ? (yours f.)",
+        "options": [
+          "il tuo",
+          "tua la",
+          "le tue",
+          "la tua"
+        ],
+        "answer": 3,
+        "explanation": "La tua."
+      }
+    },
+    {
+      "id": "it-g-a2-17",
+      "title": "Relative pronoun che",
+      "level": "A2",
+      "category": "Relative clauses",
+      "form": "che = who/which/that (subject or object)",
+      "explanation": "Che is invariable and covers both subject and object relatives. La donna che canta, il libro che leggo.",
+      "examples": [
+        {
+          "target": "La donna che canta è mia sorella.",
+          "en": "The woman who is singing is my sister.",
+          "note": "subject"
+        },
+        {
+          "target": "Il film che abbiamo visto era lungo.",
+          "en": "The film we saw was long.",
+          "note": "object"
+        }
+      ],
+      "commonErrors": [
+        "Adding a pronoun inside: *che lo leggo."
+      ],
+      "exercise": {
+        "question": "Choose: Il treno ___ arriva è in ritardo.",
+        "options": [
+          "che",
+          "cui",
+          "dove che",
+          "chi"
+        ],
+        "answer": 0,
+        "explanation": "Che."
+      }
+    },
+    {
+      "id": "it-g-a2-18",
+      "title": "Negations: mai, più, niente, nessuno",
+      "level": "A2",
+      "category": "Negation",
+      "form": "non...mai, non...più, non...niente, non...nessuno",
+      "explanation": "These words strengthen non and follow the verb. Nessuno and niente can precede the verb without non.",
+      "examples": [
+        {
+          "target": "Non fuma più.",
+          "en": "He no longer smokes.",
+          "note": "più"
+        },
+        {
+          "target": "Nessuno risponde.",
+          "en": "Nobody answers.",
+          "note": "nessuno first"
+        }
+      ],
+      "commonErrors": [
+        "Combining non with nessuno before verb incorrectly."
+      ],
+      "exercise": {
+        "question": "Choose: Non vedo ___. (nobody)",
+        "options": [
+          "nessuno",
+          "niente",
+          "mai",
+          "più"
+        ],
+        "answer": 0,
+        "explanation": "Nessuno."
+      }
+    },
+    {
+      "id": "it-g-a2-19",
+      "title": "Prepositions of time: da, per, fa",
+      "level": "A2",
+      "category": "Prepositions",
+      "form": "da tre anni (still true); per due ore; tre anni fa (ago)",
+      "explanation": "Da with present means an action still continues. Fa after a duration means ago.",
+      "examples": [
+        {
+          "target": "Abito qui da tre anni.",
+          "en": "I have lived here for three years.",
+          "note": "still true"
+        },
+        {
+          "target": "È partito un'ora fa.",
+          "en": "He left an hour ago.",
+          "note": "fa"
+        }
+      ],
+      "commonErrors": [
+        "Passato prossimo with da for ongoing action."
+      ],
+      "exercise": {
+        "question": "Choose: Lavora qui ___ 2021.",
+        "options": [
+          "per il",
+          "fa",
+          "in",
+          "dal"
+        ],
+        "answer": 3,
+        "explanation": "Dal 2021."
+      }
+    },
+    {
+      "id": "it-g-a2-20",
+      "title": "Stare + gerundio",
+      "level": "A2",
+      "category": "Structures",
+      "form": "sto leggendo = I am reading (right now)",
+      "explanation": "Stare plus gerund stresses an action in progress. The gerund ends in -ando or -endo.",
+      "examples": [
+        {
+          "target": "Sto cucinando.",
+          "en": "I am cooking right now.",
+          "note": "progressive"
+        },
+        {
+          "target": "Stavano partendo.",
+          "en": "They were leaving.",
+          "note": "past progressive"
+        }
+      ],
+      "commonErrors": [
+        "Using essere instead of stare."
+      ],
+      "exercise": {
+        "question": "Choose: Lei sta ___ .",
+        "options": [
+          "dorme",
+          "dormita",
+          "dormendo",
+          "dormire"
+        ],
+        "answer": 2,
+        "explanation": "Gerund dormendo."
+      }
+    },
+    {
+      "id": "it-g-a2-21",
+      "title": "Bisogna / occorre + infinitive",
+      "level": "A2",
+      "category": "Structures",
+      "form": "bisogna prenotare = it is necessary to book",
+      "explanation": "Bisogna expresses general necessity without a subject. For a specific person use dovere.",
+      "examples": [
+        {
+          "target": "Bisogna prenotare in anticipo.",
+          "en": "You/one must book in advance.",
+          "note": "general"
+        },
+        {
+          "target": "Non bisogna correre qui.",
+          "en": "You must not run here.",
+          "note": "prohibition"
+        }
+      ],
+      "commonErrors": [
+        "Saying *io bisogna."
+      ],
+      "exercise": {
+        "question": "Choose: ___ partire adesso. (general necessity)",
+        "options": [
+          "Io bisogna",
+          "Bisogno io",
+          "Bisogna che io partire",
+          "Bisogna"
+        ],
+        "answer": 3,
+        "explanation": "Bisogna + infinitive."
+      }
+    },
+    {
+      "id": "it-g-a2-22",
+      "title": "Reflexive verbs in passato prossimo",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "mi sono alzato/a; ci siamo incontrati",
+      "explanation": "Reflexives always use essere in compound tenses, with agreement. Mi sono alzata shows a female speaker.",
+      "examples": [
+        {
+          "target": "Si è coricata presto.",
+          "en": "She went to bed early.",
+          "note": "agreement"
+        },
+        {
+          "target": "Ci siamo incontrati ieri.",
+          "en": "We met yesterday.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using avere: *mi ho alzato."
+      ],
+      "exercise": {
+        "question": "Choose: Si sono ___ . (perdersi, m. pl.)",
+        "options": [
+          "perso",
+          "persa",
+          "perse",
+          "persi"
+        ],
+        "answer": 3,
+        "explanation": "Persi."
+      }
+    },
+    {
+      "id": "it-g-a2-23",
+      "title": "Adverbs in -mente",
+      "level": "A2",
+      "category": "Adverbs",
+      "form": "feminine adjective + -mente: lenta → lentamente",
+      "explanation": "Many adverbs form from the feminine adjective plus -mente. Irregular ones include bene, male, presto, tardi.",
+      "examples": [
+        {
+          "target": "Parlate lentamente, per favore.",
+          "en": "Speak slowly, please.",
+          "note": "regular"
+        },
+        {
+          "target": "Risponde educatamente.",
+          "en": "She answers politely.",
+          "note": "educata → educatamente"
+        }
+      ],
+      "commonErrors": [
+        "Building from masculine: *lentomente."
+      ],
+      "exercise": {
+        "question": "Adverb from felice?",
+        "options": [
+          "felicimente",
+          "felice mente che",
+          "felicemente",
+          "felicissimo"
+        ],
+        "answer": 2,
+        "explanation": "Felicemente."
+      }
+    },
+    {
+      "id": "it-g-a2-24",
+      "title": "Tutto, tutta, tutti, tutte",
+      "level": "A2",
+      "category": "Determiners",
+      "form": "tutto il, tutta la, tutti i, tutte le; tutto = everything",
+      "explanation": "Tutto agrees and precedes the article when meaning all or whole. Tutti i giorni means every day.",
+      "examples": [
+        {
+          "target": "Tutti i mattini corre.",
+          "en": "Every morning he runs.",
+          "note": "masc. plural"
+        },
+        {
+          "target": "Tutta la famiglia viene.",
+          "en": "The whole family is coming.",
+          "note": "feminine"
+        }
+      ],
+      "commonErrors": [
+        "Placing tutto after article."
+      ],
+      "exercise": {
+        "question": "Choose: ___ le studentesse sono qui.",
+        "options": [
+          "Tutti",
+          "Tutte",
+          "Tutta",
+          "Tutto"
+        ],
+        "answer": 1,
+        "explanation": "Tutte le."
+      }
+    },
+    {
+      "id": "it-g-a2-25",
+      "title": "Qualcosa, qualcuno, qualche",
+      "level": "A2",
+      "category": "Pronouns",
+      "form": "qualcosa = something; qualcuno = someone; qualche + singular noun",
+      "explanation": "Qualche means some or a few but takes a singular noun: qualche libro. Qualcosa di nuovo needs di before adjective.",
+      "examples": [
+        {
+          "target": "Qualcuno ha telefonato.",
+          "en": "Someone phoned.",
+          "note": "person"
+        },
+        {
+          "target": "Ho visto qualcosa di strano.",
+          "en": "I saw something strange.",
+          "note": "di + adjective"
+        }
+      ],
+      "commonErrors": [
+        "Using qualche with plural noun."
+      ],
+      "exercise": {
+        "question": "Choose: Cerchi ___ ? (someone)",
+        "options": [
+          "qualcosa",
+          "qualche",
+          "qualcuno",
+          "quali"
+        ],
+        "answer": 2,
+        "explanation": "Qualcuno."
+      }
+    },
+    {
+      "id": "it-g-a2-26",
+      "title": "Interrogative quale/che",
+      "level": "A2",
+      "category": "Questions",
+      "form": "quale/i + noun or verb; che + noun = what kind of",
+      "explanation": "Quale asks which one from a set, che asks what kind. Qual è is written without apostrophe.",
+      "examples": [
+        {
+          "target": "Qual è il tuo indirizzo?",
+          "en": "What is your address?",
+          "note": "qual è"
+        },
+        {
+          "target": "Che libri leggi?",
+          "en": "What books do you read?",
+          "note": "che"
+        }
+      ],
+      "commonErrors": [
+        "Writing *qual'è."
+      ],
+      "exercise": {
+        "question": "Choose: ___ è la tua città?",
+        "options": [
+          "Quale che",
+          "Qual",
+          "Che è quale",
+          "Quali è"
+        ],
+        "answer": 1,
+        "explanation": "Qual è."
+      }
+    },
+    {
+      "id": "it-g-a2-27",
+      "title": "Prepositions of place",
+      "level": "A2",
+      "category": "Prepositions",
+      "form": "in, su, sotto, davanti a, dietro a, tra/fra, vicino a, lontano da",
+      "explanation": "Several place prepositions are compound and need a or da. Vicino a casa, lontano dalla stazione.",
+      "examples": [
+        {
+          "target": "Il gatto è sotto il tavolo.",
+          "en": "The cat is under the table.",
+          "note": "position"
+        },
+        {
+          "target": "La farmacia è vicino alla stazione.",
+          "en": "The pharmacy is near the station.",
+          "note": "vicino a"
+        }
+      ],
+      "commonErrors": [
+        "Omitting a after vicino."
+      ],
+      "exercise": {
+        "question": "Choose: Abita ___ scuola. (near)",
+        "options": [
+          "vicino la",
+          "vicino di",
+          "vicino alla",
+          "vicino in"
+        ],
+        "answer": 2,
+        "explanation": "Vicino alla."
+      }
+    },
+    {
+      "id": "it-g-a2-28",
+      "title": "Appena + passato prossimo",
+      "level": "A2",
+      "category": "Past tenses",
+      "form": "ho appena finito = I have just finished",
+      "explanation": "Appena between auxiliary and participle means just. In narration it can also mean as soon as.",
+      "examples": [
+        {
+          "target": "Il treno è appena partito.",
+          "en": "The train has just left.",
+          "note": "recent"
+        },
+        {
+          "target": "Ho appena mangiato.",
+          "en": "I have just eaten.",
+          "note": "appena"
+        }
+      ],
+      "commonErrors": [
+        "Placing appena after participle in neutral style."
+      ],
+      "exercise": {
+        "question": "Choose: Abbiamo appena ___ il film.",
+        "options": [
+          "vediamo",
+          "visto",
+          "vista che",
+          "vedendo"
+        ],
+        "answer": 1,
+        "explanation": "Appena visto."
+      }
+    },
+    {
+      "id": "it-g-a2-29",
+      "title": "Verbs + a/di + infinitive",
+      "level": "A2",
+      "category": "Structures",
+      "form": "cominciare a, imparare a, decidere di, cercare di, smettere di",
+      "explanation": "Many verbs require a or di before an infinitive; learn the preposition with the verb. Others take none.",
+      "examples": [
+        {
+          "target": "Impara a nuotare.",
+          "en": "He is learning to swim.",
+          "note": "a"
+        },
+        {
+          "target": "Abbiamo deciso di partire.",
+          "en": "We decided to leave.",
+          "note": "di"
+        }
+      ],
+      "commonErrors": [
+        "Guessing preposition from English."
+      ],
+      "exercise": {
+        "question": "Choose: Comincia ___ lavorare.",
+        "options": [
+          "di",
+          "a",
+          "per di",
+          "in"
+        ],
+        "answer": 1,
+        "explanation": "Cominciare a."
+      }
+    },
+    {
+      "id": "it-g-a2-30",
+      "title": "Ci vuole / ci vogliono",
+      "level": "A2",
+      "category": "Structures",
+      "form": "ci vuole tempo (singular); ci vogliono due ore (plural)",
+      "explanation": "Ci volere expresses how much time or what is needed. The verb agrees with the thing needed.",
+      "examples": [
+        {
+          "target": "Ci vuole pazienza.",
+          "en": "Patience is needed.",
+          "note": "singular"
+        },
+        {
+          "target": "Ci vogliono tre giorni.",
+          "en": "Three days are needed.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using ci vuole with plural noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ due biglietti.",
+        "options": [
+          "Ci vogliono",
+          "Ci vuole",
+          "Vuole ci",
+          "Ci volere"
+        ],
+        "answer": 0,
+        "explanation": "Ci vogliono."
+      }
+    },
+    {
+      "id": "it-g-b1-01",
+      "title": "Imperfetto vs passato prossimo",
+      "level": "B1",
+      "category": "Past tenses",
+      "form": "background/habit = imperfetto; completed event = passato prossimo",
+      "explanation": "Narratives mix both tenses: imperfetto sets the scene, passato prossimo advances the story. Interruptions take passato prossimo.",
+      "examples": [
+        {
+          "target": "Dormivo quando ha suonato il telefono.",
+          "en": "I was sleeping when the phone rang.",
+          "note": "interruption"
+        },
+        {
+          "target": "Pioveva, così siamo rimasti a casa.",
+          "en": "It was raining, so we stayed home.",
+          "note": "cause + result"
+        }
+      ],
+      "commonErrors": [
+        "Imperfetto for a single completed event."
+      ],
+      "exercise": {
+        "question": "Choose: Mentre cucinavo, lui ___ .",
+        "options": [
+          "entrava sempre",
+          "entra ieri",
+          "entrerà ieri",
+          "è entrato"
+        ],
+        "answer": 3,
+        "explanation": "Completed event."
+      }
+    },
+    {
+      "id": "it-g-b1-02",
+      "title": "Trapassato prossimo",
+      "level": "B1",
+      "category": "Past tenses",
+      "form": "avevo/ero + past participle = had done",
+      "explanation": "The trapassato places one past event before another. Quando sono arrivato, lei era già partita.",
+      "examples": [
+        {
+          "target": "Quando sono arrivato, era già partita.",
+          "en": "When I arrived, she had already left.",
+          "note": "earlier past"
+        },
+        {
+          "target": "Aveva dimenticato le chiavi.",
+          "en": "He had forgotten the keys.",
+          "note": "before another moment"
+        }
+      ],
+      "commonErrors": [
+        "Passato prossimo for both events when order matters."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ___ già mangiato quando è venuto.",
+        "options": [
+          "abbiamo",
+          "avevamo",
+          "avremo",
+          "abbiamo che"
+        ],
+        "answer": 1,
+        "explanation": "Avevamo mangiato."
+      }
+    },
+    {
+      "id": "it-g-b1-03",
+      "title": "Condizionale presente",
+      "level": "B1",
+      "category": "Condizionale",
+      "form": "future stem + -ei, -esti, -ebbe, -emmo, -este, -ebbero",
+      "explanation": "The conditional expresses hypothesis, politeness and reported future. Con più tempo, viaggerei.",
+      "examples": [
+        {
+          "target": "Se avessi tempo, viaggerei.",
+          "en": "If I had time, I would travel.",
+          "note": "hypothesis"
+        },
+        {
+          "target": "Sarebbe una buona idea.",
+          "en": "That would be a good idea.",
+          "note": "soft opinion"
+        }
+      ],
+      "commonErrors": [
+        "Conditional in the se clause."
+      ],
+      "exercise": {
+        "question": "Choose: Se venissi, noi ___ contenti.",
+        "options": [
+          "saremmo",
+          "siamo",
+          "saremo ieri",
+          "siamo che"
+        ],
+        "answer": 0,
+        "explanation": "Saremmo."
+      }
+    },
+    {
+      "id": "it-g-b1-04",
+      "title": "Congiuntivo presente: formation",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "parli, parli, parli, parliamo, parliate, parlino; essere: sia",
+      "explanation": "The present subjunctive swaps -are and -ere/-ire vowel patterns. Essere, avere, andare, fare, potere, sapere, volere are irregular.",
+      "examples": [
+        {
+          "target": "Bisogna che tu venga.",
+          "en": "You must come.",
+          "note": "venire"
+        },
+        {
+          "target": "Voglio che lei sia felice.",
+          "en": "I want her to be happy.",
+          "note": "essere: sia"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after bisogna che."
+      ],
+      "exercise": {
+        "question": "Congiuntivo: bisogna che noi ___ . (partire)",
+        "options": [
+          "partiamo che ieri",
+          "partiamo",
+          "partiremo",
+          "partimmo"
+        ],
+        "answer": 1,
+        "explanation": "Partiamo (same as indicative for noi)."
+      }
+    },
+    {
+      "id": "it-g-b1-05",
+      "title": "Congiuntivo after will and necessity",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "volere che, bisogna che, sperare che + congiuntivo",
+      "explanation": "When subjects differ after will, hope or necessity, use the subjunctive. Same subject takes the infinitive: voglio restare.",
+      "examples": [
+        {
+          "target": "Voglio che tu resti.",
+          "en": "I want you to stay.",
+          "note": "different subjects"
+        },
+        {
+          "target": "Spero che arrivi presto.",
+          "en": "I hope he arrives soon.",
+          "note": "sperare che"
+        }
+      ],
+      "commonErrors": [
+        "Saying *voglio che io resti for same subject."
+      ],
+      "exercise": {
+        "question": "Choose: Bisogna che voi ___ puntuali.",
+        "options": [
+          "siete",
+          "siate",
+          "sarete",
+          "eravate"
+        ],
+        "answer": 1,
+        "explanation": "Siate."
+      }
+    },
+    {
+      "id": "it-g-b1-06",
+      "title": "Relative pronoun cui",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "cui after prepositions: il libro di cui parlo; la casa in cui vivo",
+      "explanation": "Cui follows prepositions and never changes. It also expresses possession: un autore i cui libri...",
+      "examples": [
+        {
+          "target": "È l'amico di cui ti ho parlato.",
+          "en": "He is the friend I told you about.",
+          "note": "di cui"
+        },
+        {
+          "target": "La casa in cui abito è vecchia.",
+          "en": "The house I live in is old.",
+          "note": "in cui"
+        }
+      ],
+      "commonErrors": [
+        "Using che after a preposition."
+      ],
+      "exercise": {
+        "question": "Choose: Ecco il progetto ___ sono orgoglioso. (di)",
+        "options": [
+          "che di",
+          "cui che",
+          "di cui",
+          "dove di"
+        ],
+        "answer": 2,
+        "explanation": "Di cui."
+      }
+    },
+    {
+      "id": "it-g-b1-07",
+      "title": "Relative dove and il quale",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "dove for place; il quale/la quale in formal style",
+      "explanation": "Dove refers to place in relative clauses. Il quale forms are formal and agree with the noun.",
+      "examples": [
+        {
+          "target": "La città dove sono nato.",
+          "en": "The city where I was born.",
+          "note": "place"
+        },
+        {
+          "target": "La sedia sulla quale è seduto.",
+          "en": "The chair on which he is sitting.",
+          "note": "formal"
+        }
+      ],
+      "commonErrors": [
+        "Using dove for time in careful style."
+      ],
+      "exercise": {
+        "question": "Choose: Lo strumento con ___ lavora. (formal m.)",
+        "options": [
+          "che con",
+          "il quale",
+          "cui che",
+          "dove"
+        ],
+        "answer": 1,
+        "explanation": "Con il quale."
+      }
+    },
+    {
+      "id": "it-g-b1-08",
+      "title": "Ciò che / quello che",
+      "level": "B1",
+      "category": "Relative clauses",
+      "form": "ciò che / quel che / quello che = what (that which)",
+      "explanation": "These introduce a general what-clause. Ciò che conta è la salute; dimmi quello che pensi.",
+      "examples": [
+        {
+          "target": "Ciò che conta è la salute.",
+          "en": "What matters is health.",
+          "note": "subject"
+        },
+        {
+          "target": "Dimmi quello che pensi.",
+          "en": "Tell me what you think.",
+          "note": "object"
+        }
+      ],
+      "commonErrors": [
+        "Using che alone for what."
+      ],
+      "exercise": {
+        "question": "Choose: ___ mi sorprende è la sua calma.",
+        "options": [
+          "Che ciò",
+          "Ciò che",
+          "Cui che",
+          "Dove che"
+        ],
+        "answer": 1,
+        "explanation": "Ciò che."
+      }
+    },
+    {
+      "id": "it-g-b1-09",
+      "title": "Passive voice (intro)",
+      "level": "B1",
+      "category": "Voice",
+      "form": "essere + past participle (+ da + agent)",
+      "explanation": "The passive focuses on the receiver; the participle agrees and tense sits on essere. La lettera è stata inviata ieri.",
+      "examples": [
+        {
+          "target": "La lettera è stata inviata ieri.",
+          "en": "The letter was sent yesterday.",
+          "note": "past passive"
+        },
+        {
+          "target": "Questo ponte è costruito in pietra.",
+          "en": "This bridge is built of stone.",
+          "note": "present"
+        }
+      ],
+      "commonErrors": [
+        "Forgetting participle agreement."
+      ],
+      "exercise": {
+        "question": "Choose: Le porte sono ___ alle 20.",
+        "options": [
+          "chiuso",
+          "chiusi",
+          "chiudere",
+          "chiuse"
+        ],
+        "answer": 3,
+        "explanation": "Feminine plural chiuse."
+      }
+    },
+    {
+      "id": "it-g-b1-10",
+      "title": "Causative fare + infinitive",
+      "level": "B1",
+      "category": "Structures",
+      "form": "fare + infinitive = to have something done",
+      "explanation": "Fare plus infinitive means arranging for someone else to act. Faccio riparare la macchina.",
+      "examples": [
+        {
+          "target": "Si fa tagliare i capelli.",
+          "en": "She has her hair cut.",
+          "note": "service"
+        },
+        {
+          "target": "Ci ha fatto ridere.",
+          "en": "He made us laugh.",
+          "note": "cause"
+        }
+      ],
+      "commonErrors": [
+        "Adding da unnecessarily in simple cases."
+      ],
+      "exercise": {
+        "question": "Choose: Facciamo ___ la casa.",
+        "options": [
+          "dipingere",
+          "dipinta",
+          "dipingiamo",
+          "dipinto"
+        ],
+        "answer": 0,
+        "explanation": "Infinitive after fare."
+      }
+    },
+    {
+      "id": "it-g-b1-11",
+      "title": "Combined pronouns (intro)",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "me lo, te la, glielo, ce li, ve le, glieli",
+      "explanation": "Indirect plus direct pronouns fuse into one word; gli/le + lo becomes glielo. Te lo mostro means I show it to you.",
+      "examples": [
+        {
+          "target": "Me lo mostri?",
+          "en": "Will you show it to me?",
+          "note": "me lo"
+        },
+        {
+          "target": "Glielo do domani.",
+          "en": "I will give it to him/her tomorrow.",
+          "note": "glielo"
+        }
+      ],
+      "commonErrors": [
+        "Writing *gli lo do."
+      ],
+      "exercise": {
+        "question": "Choose: ___ do. (it to her)",
+        "options": [
+          "Le lo",
+          "Glielo",
+          "Lo le",
+          "Gli la lo"
+        ],
+        "answer": 1,
+        "explanation": "Glielo."
+      }
+    },
+    {
+      "id": "it-g-b1-12",
+      "title": "Pronouns with infinitive and imperative",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "voglio vederlo / lo voglio vedere; guardami!; non guardarlo",
+      "explanation": "Pronouns attach to infinitives (dropping final -e), gerunds and affirmative imperatives. With modals they can also precede.",
+      "examples": [
+        {
+          "target": "Voglio vederlo stasera.",
+          "en": "I want to see it tonight.",
+          "note": "attached"
+        },
+        {
+          "target": "Ascoltami, per favore.",
+          "en": "Listen to me, please.",
+          "note": "imperative"
+        }
+      ],
+      "commonErrors": [
+        "Keeping infinitive -e: *vedere lo."
+      ],
+      "exercise": {
+        "question": "Choose: Devo ___ . (call her)",
+        "options": [
+          "chiamare la",
+          "la chiamare che",
+          "chiamandola ieri",
+          "chiamarla"
+        ],
+        "answer": 3,
+        "explanation": "Chiamarla."
+      }
+    },
+    {
+      "id": "it-g-b1-13",
+      "title": "Reported speech (present)",
+      "level": "B1",
+      "category": "Reported speech",
+      "form": "dire che + statement; tense unchanged after present reporting verb",
+      "explanation": "After a present reporting verb, tenses remain as in the original. Pronouns may shift.",
+      "examples": [
+        {
+          "target": "Dice che è stanco.",
+          "en": "He says he is tired.",
+          "note": "present kept"
+        },
+        {
+          "target": "Annuncia che partirà.",
+          "en": "She announces she will leave.",
+          "note": "future kept"
+        }
+      ],
+      "commonErrors": [
+        "Backshifting after present reporting verb."
+      ],
+      "exercise": {
+        "question": "Choose: Paolo dice ___ viene.",
+        "options": [
+          "che è che",
+          "che",
+          "se che",
+          "di che"
+        ],
+        "answer": 1,
+        "explanation": "Dire che."
+      }
+    },
+    {
+      "id": "it-g-b1-14",
+      "title": "Indirect questions",
+      "level": "B1",
+      "category": "Questions",
+      "form": "chiedere se / dove / che cosa + statement order",
+      "explanation": "Indirect questions lose inversion. Yes/no questions use se.",
+      "examples": [
+        {
+          "target": "Mi chiedo se verrà.",
+          "en": "I wonder whether he will come.",
+          "note": "se"
+        },
+        {
+          "target": "Dimmi dove abiti.",
+          "en": "Tell me where you live.",
+          "note": "statement order"
+        }
+      ],
+      "commonErrors": [
+        "Keeping direct question punctuation inside."
+      ],
+      "exercise": {
+        "question": "Choose: Sai ___ è partito? (why)",
+        "options": [
+          "perché è che",
+          "che perché",
+          "se perché",
+          "perché"
+        ],
+        "answer": 3,
+        "explanation": "Perché + statement order."
+      }
+    },
+    {
+      "id": "it-g-b1-15",
+      "title": "Gerundio",
+      "level": "B1",
+      "category": "Verb forms",
+      "form": "parlando, leggendo, finendo; stare + gerundio; pur + gerundio",
+      "explanation": "The gerund expresses manner, cause or simultaneity with the same subject. Pur sapendo means even though knowing.",
+      "examples": [
+        {
+          "target": "Ascolta musica lavorando.",
+          "en": "He listens to music while working.",
+          "note": "simultaneous"
+        },
+        {
+          "target": "Pur essendo stanco, ha continuato.",
+          "en": "Although tired, he continued.",
+          "note": "pur + gerund"
+        }
+      ],
+      "commonErrors": [
+        "Different subjects with gerund."
+      ],
+      "exercise": {
+        "question": "Choose: Canta ___ . (while cooking)",
+        "options": [
+          "cucinando",
+          "cucinare",
+          "cucina",
+          "cucinata"
+        ],
+        "answer": 0,
+        "explanation": "Gerund cucinando."
+      }
+    },
+    {
+      "id": "it-g-b1-16",
+      "title": "Participio presente",
+      "level": "B1",
+      "category": "Verb forms",
+      "form": "interessante, seguente, cantante (often noun/adjective)",
+      "explanation": "The present participle survives mainly as adjective or noun. Una storia interessante, il cantante.",
+      "examples": [
+        {
+          "target": "È un'idea interessante.",
+          "en": "It is an interesting idea.",
+          "note": "adjective"
+        },
+        {
+          "target": "Il seguente treno parte alle nove.",
+          "en": "The following train leaves at nine.",
+          "note": "seguente"
+        }
+      ],
+      "commonErrors": [
+        "Using participio presente as a main verb form."
+      ],
+      "exercise": {
+        "question": "Choose: una notizia ___ (surprising)",
+        "options": [
+          "sorprendendo che",
+          "sorprendente",
+          "sorpresa ieri",
+          "sorprende che"
+        ],
+        "answer": 1,
+        "explanation": "Sorprendente."
+      }
+    },
+    {
+      "id": "it-g-b1-17",
+      "title": "Adverb position in compound tenses",
+      "level": "B1",
+      "category": "Adverbs",
+      "form": "già, appena, sempre, mai between auxiliary and participle",
+      "explanation": "Short adverbs sit between auxiliary and participle. Ho già visto questo film.",
+      "examples": [
+        {
+          "target": "Ho già visto questo film.",
+          "en": "I have already seen this film.",
+          "note": "già"
+        },
+        {
+          "target": "Ha dormito bene.",
+          "en": "She slept well.",
+          "note": "bene after"
+        }
+      ],
+      "commonErrors": [
+        "Placing già after participle in neutral style."
+      ],
+      "exercise": {
+        "question": "Choose: Abbiamo ___ capito. (already)",
+        "options": [
+          "già",
+          "già che",
+          "bene che",
+          "mai già"
+        ],
+        "answer": 0,
+        "explanation": "Già between auxiliary and participle."
+      }
+    },
+    {
+      "id": "it-g-b1-18",
+      "title": "Solo / soltanto / non...che",
+      "level": "B1",
+      "category": "Negation",
+      "form": "solo, soltanto, solamente; non...che (formal only)",
+      "explanation": "Solo restricts the statement. Non bevo che acqua is a formal way to say I drink only water.",
+      "examples": [
+        {
+          "target": "Bevo solo acqua.",
+          "en": "I drink only water.",
+          "note": "solo"
+        },
+        {
+          "target": "Non viene che il lunedì. (formal)",
+          "en": "He comes only on Mondays.",
+          "note": "non...che"
+        }
+      ],
+      "commonErrors": [
+        "Adding non with solo in standard style."
+      ],
+      "exercise": {
+        "question": "Choose: Ha ___ dieci euro. (only)",
+        "options": [
+          "non solo che",
+          "soltanto non",
+          "che solo non",
+          "solo"
+        ],
+        "answer": 3,
+        "explanation": "Solo."
+      }
+    },
+    {
+      "id": "it-g-b1-19",
+      "title": "Migliore vs meglio",
+      "level": "B1",
+      "category": "Comparison",
+      "form": "migliore (adjective); meglio (adverb)",
+      "explanation": "Migliore qualifies a noun, meglio qualifies a verb. Questo vino è migliore; canta meglio.",
+      "examples": [
+        {
+          "target": "Questo vino è migliore.",
+          "en": "This wine is better.",
+          "note": "adjective"
+        },
+        {
+          "target": "Canta meglio di me.",
+          "en": "She sings better than me.",
+          "note": "adverb"
+        }
+      ],
+      "commonErrors": [
+        "Saying *parla migliore."
+      ],
+      "exercise": {
+        "question": "Choose: Oggi lavori ___.",
+        "options": [
+          "migliore",
+          "migliora",
+          "il migliore",
+          "meglio"
+        ],
+        "answer": 3,
+        "explanation": "Meglio."
+      }
+    },
+    {
+      "id": "it-g-b1-20",
+      "title": "Indefinites: nessuno, ognuno, alcuni",
+      "level": "B1",
+      "category": "Pronouns",
+      "form": "nessuno/a, ognuno/a, alcuni/e, qualche + singular",
+      "explanation": "Nessuno means nobody/no, ognuno each one, alcuni some (plural). Alcuni studenti, qualche studente.",
+      "examples": [
+        {
+          "target": "Nessuno studente è assente.",
+          "en": "No student is absent.",
+          "note": "nessuno"
+        },
+        {
+          "target": "Ognuno ha la sua opinione.",
+          "en": "Everyone has their own opinion.",
+          "note": "ognuno"
+        }
+      ],
+      "commonErrors": [
+        "Qualche with plural noun."
+      ],
+      "exercise": {
+        "question": "Choose: ___ ha ricevuto un premio. (each one)",
+        "options": [
+          "Nessuno gli",
+          "Alcuni",
+          "Ognuno",
+          "Qualche uno"
+        ],
+        "answer": 2,
+        "explanation": "Ognuno."
+      }
+    },
+    {
+      "id": "it-g-b1-21",
+      "title": "Verb-dependent prepositions",
+      "level": "B1",
+      "category": "Prepositions",
+      "form": "pensare a, sognare di, occuparsi di, partecipare a, dipendere da",
+      "explanation": "The preposition belongs to the verb and decides later pronoun choice. Penso a te → ci penso.",
+      "examples": [
+        {
+          "target": "Penso a te.",
+          "en": "I think of you.",
+          "note": "pensare a"
+        },
+        {
+          "target": "Dipende dal tempo.",
+          "en": "It depends on the weather.",
+          "note": "dipendere da"
+        }
+      ],
+      "commonErrors": [
+        "Translating English preposition literally."
+      ],
+      "exercise": {
+        "question": "Choose: Si occupa ___ bambini.",
+        "options": [
+          "ai",
+          "dei",
+          "i",
+          "dai"
+        ],
+        "answer": 1,
+        "explanation": "Occuparsi di + i = dei."
+      }
+    },
+    {
+      "id": "it-g-b1-22",
+      "title": "Se + present → future",
+      "level": "B1",
+      "category": "Conditionals",
+      "form": "se + presente, futuro (real condition)",
+      "explanation": "For a real possible condition, se takes present and result future. Se piove, resteremo a casa.",
+      "examples": [
+        {
+          "target": "Se piove, resteremo a casa.",
+          "en": "If it rains, we will stay home.",
+          "note": "real"
+        },
+        {
+          "target": "Se studi, riuscirai.",
+          "en": "If you study, you will succeed.",
+          "note": "result"
+        }
+      ],
+      "commonErrors": [
+        "Future after se in this pattern."
+      ],
+      "exercise": {
+        "question": "Choose: Se viene, io ___ contento.",
+        "options": [
+          "sarei ieri",
+          "sarò",
+          "sia",
+          "ero domani"
+        ],
+        "answer": 1,
+        "explanation": "Future result."
+      }
+    },
+    {
+      "id": "it-g-b1-23",
+      "title": "Se + congiuntivo imperfetto → condizionale",
+      "level": "B1",
+      "category": "Conditionals",
+      "form": "se + congiuntivo imperfetto, condizionale presente",
+      "explanation": "Unreal present conditions use imperfect subjunctive after se. Se fossi ricco, viaggerei.",
+      "examples": [
+        {
+          "target": "Se avessimo una macchina, partiremmo.",
+          "en": "If we had a car, we would leave.",
+          "note": "unreal"
+        },
+        {
+          "target": "Al tuo posto, rifiuterei.",
+          "en": "In your place, I would refuse.",
+          "note": "al tuo posto"
+        }
+      ],
+      "commonErrors": [
+        "Conditional after se."
+      ],
+      "exercise": {
+        "question": "Choose: Se io ___ te, partirei.",
+        "options": [
+          "sarei",
+          "sono domani",
+          "fossi",
+          "sia"
+        ],
+        "answer": 2,
+        "explanation": "Fossi."
+      }
+    },
+    {
+      "id": "it-g-b1-24",
+      "title": "Conjunctions with subjunctive",
+      "level": "B1",
+      "category": "Subjunctive",
+      "form": "benché, purché, prima che, affinché + congiuntivo; dopo che + indicativo",
+      "explanation": "Benché and purché always trigger subjunctive. Dopo che takes indicative because the event is factual.",
+      "examples": [
+        {
+          "target": "Benché sia stanco, continua.",
+          "en": "Although he is tired, he continues.",
+          "note": "benché"
+        },
+        {
+          "target": "Parla forte affinché tutti sentano.",
+          "en": "Speak loudly so everyone hears.",
+          "note": "affinché"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after benché."
+      ],
+      "exercise": {
+        "question": "Choose: Benché lei ___ malata, lavora.",
+        "options": [
+          "sia",
+          "è",
+          "sarà",
+          "era"
+        ],
+        "answer": 0,
+        "explanation": "Sia."
+      }
+    },
+    {
+      "id": "it-g-b1-25",
+      "title": "Prima di / dopo aver",
+      "level": "B1",
+      "category": "Structures",
+      "form": "prima di + infinitive; dopo aver/essere + participle",
+      "explanation": "Same subject uses prima di plus infinitive. Dopo requires perfect infinitive: dopo aver finito.",
+      "examples": [
+        {
+          "target": "Lavati le mani prima di mangiare.",
+          "en": "Wash your hands before eating.",
+          "note": "prima di"
+        },
+        {
+          "target": "Dopo aver finito, è uscito.",
+          "en": "After finishing, he went out.",
+          "note": "dopo aver"
+        }
+      ],
+      "commonErrors": [
+        "Saying *dopo finire."
+      ],
+      "exercise": {
+        "question": "Choose: Dopo ___ , partiremo. (eat)",
+        "options": [
+          "aver mangiato",
+          "mangiare ieri",
+          "mangiato aver",
+          "mangiando"
+        ],
+        "answer": 0,
+        "explanation": "Dopo aver mangiato."
+      }
+    },
+    {
+      "id": "it-g-b1-26",
+      "title": "Adjective + a/di + infinitive",
+      "level": "B1",
+      "category": "Structures",
+      "form": "contento di, pronto a, facile da, difficile da",
+      "explanation": "Adjectives take a, di or da before infinitive by expression. Questo libro è facile da leggere.",
+      "examples": [
+        {
+          "target": "Sono contento di vederti.",
+          "en": "I am happy to see you.",
+          "note": "contento di"
+        },
+        {
+          "target": "È pronta a partire.",
+          "en": "She is ready to leave.",
+          "note": "pronto a"
+        }
+      ],
+      "commonErrors": [
+        "Mixing facile da and facile di."
+      ],
+      "exercise": {
+        "question": "Choose: Questo libro è facile ___ leggere.",
+        "options": [
+          "di",
+          "a di",
+          "in",
+          "da"
+        ],
+        "answer": 3,
+        "explanation": "Facile da."
+      }
+    },
+    {
+      "id": "it-g-b1-27",
+      "title": "Articles with countries and languages",
+      "level": "B1",
+      "category": "Articles",
+      "form": "in Italia, in Giappone; negli Stati Uniti; parlare italiano",
+      "explanation": "Countries usually take in, plural countries negli/nelle. Languages after parlare take no article.",
+      "examples": [
+        {
+          "target": "Vivono in Canada.",
+          "en": "They live in Canada.",
+          "note": "in"
+        },
+        {
+          "target": "Parla giapponese e inglese.",
+          "en": "She speaks Japanese and English.",
+          "note": "no article"
+        }
+      ],
+      "commonErrors": [
+        "Saying *a Italia."
+      ],
+      "exercise": {
+        "question": "Choose: Andiamo ___ Messico.",
+        "options": [
+          "a",
+          "alla",
+          "in",
+          "negli"
+        ],
+        "answer": 2,
+        "explanation": "In Messico."
+      }
+    },
+    {
+      "id": "it-g-b1-28",
+      "title": "Feminine professions",
+      "level": "B1",
+      "category": "Nouns",
+      "form": "un attore/un'attrice; un professore/una professoressa; la ministra",
+      "explanation": "Many professions have feminine forms; usage for some titles is evolving. Follow the person's preferred title.",
+      "examples": [
+        {
+          "target": "È ingegnera.",
+          "en": "She is an engineer.",
+          "note": "feminine"
+        },
+        {
+          "target": "La sindaca ha parlato.",
+          "en": "The mayor (f.) spoke.",
+          "note": "la sindaca"
+        }
+      ],
+      "commonErrors": [
+        "Assuming professions stay masculine."
+      ],
+      "exercise": {
+        "question": "Choose: Maria è ___ . (actress)",
+        "options": [
+          "attore",
+          "attricessa",
+          "attora",
+          "attrice"
+        ],
+        "answer": 3,
+        "explanation": "Attrice."
+      }
+    },
+    {
+      "id": "it-g-b1-29",
+      "title": "Discourse connectors (B1)",
+      "level": "B1",
+      "category": "Discourse",
+      "form": "prima, poi, infine; però, tuttavia, quindi, infatti",
+      "explanation": "Connectors sequence a story and signal contrast or consequence. Però and tuttavia introduce opposition.",
+      "examples": [
+        {
+          "target": "Prima abbiamo visitato il museo, poi il parco.",
+          "en": "First we visited the museum, then the park.",
+          "note": "sequence"
+        },
+        {
+          "target": "È ricco, però vive in modo semplice.",
+          "en": "He is rich, but he lives simply.",
+          "note": "contrast"
+        }
+      ],
+      "commonErrors": [
+        "Starting every sentence with e."
+      ],
+      "exercise": {
+        "question": "Contrast: Piove, ___ usciamo.",
+        "options": [
+          "prima",
+          "poi",
+          "però",
+          "infine"
+        ],
+        "answer": 2,
+        "explanation": "Però."
+      }
+    },
+    {
+      "id": "it-g-b1-30",
+      "title": "Pronoun agreement with participle",
+      "level": "B1",
+      "category": "Past tenses",
+      "form": "la lettera che ho scritto / l'ho scritta; li ho visti",
+      "explanation": "With a preceding direct object pronoun, participle agreement is required for lo/la/li/le. L'ho vista ieri.",
+      "examples": [
+        {
+          "target": "La canzone che ho ascoltato.",
+          "en": "The song I listened to.",
+          "note": "che, agreement optional"
+        },
+        {
+          "target": "Le ho viste ieri.",
+          "en": "I saw them (f.) yesterday.",
+          "note": "pronoun agreement"
+        }
+      ],
+      "commonErrors": [
+        "No agreement after le pronoun."
+      ],
+      "exercise": {
+        "question": "Choose: Le mele? Le ho ___ .",
+        "options": [
+          "mangiato",
+          "mangiate",
+          "mangiati",
+          "mangiare"
+        ],
+        "answer": 1,
+        "explanation": "Feminine plural."
+      }
+    },
+    {
+      "id": "it-g-b2-01",
+      "title": "Congiuntivo passato",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "avere/essere (congiuntivo) + participle",
+      "explanation": "The past subjunctive shows the subordinate action preceded the main verb. Sono contento che tu sia venuto.",
+      "examples": [
+        {
+          "target": "Mi dispiace che sia partita.",
+          "en": "I am sorry she has left.",
+          "note": "essere"
+        },
+        {
+          "target": "Benché abbia piovuto, la festa continua.",
+          "en": "Although it rained, the party goes on.",
+          "note": "avere"
+        }
+      ],
+      "commonErrors": [
+        "Present subjunctive for completed prior action."
+      ],
+      "exercise": {
+        "question": "Choose: Bisogna che tu ___ finito entro mezzogiorno.",
+        "options": [
+          "hai",
+          "avrai",
+          "abbia",
+          "avevi"
+        ],
+        "answer": 2,
+        "explanation": "Abbia finito."
+      }
+    },
+    {
+      "id": "it-g-b2-02",
+      "title": "Congiuntivo vs indicativo: certainty",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "è certo che + indicativo; è possibile che + congiuntivo",
+      "explanation": "Certainty takes indicative, possibility and doubt take subjunctive. The main clause meaning decides.",
+      "examples": [
+        {
+          "target": "È evidente che ha ragione.",
+          "en": "It is obvious she is right.",
+          "note": "certainty"
+        },
+        {
+          "target": "È possibile che venga.",
+          "en": "It is possible he will come.",
+          "note": "possibility"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive after è certo che."
+      ],
+      "exercise": {
+        "question": "Choose: Sono sicuro che lui ___ lì.",
+        "options": [
+          "sia",
+          "è",
+          "sarebbe che",
+          "fosse"
+        ],
+        "answer": 1,
+        "explanation": "Certainty → indicative."
+      }
+    },
+    {
+      "id": "it-g-b2-03",
+      "title": "Congiuntivo after emotion and doubt",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "essere felice che, dispiacere che, dubitare che + congiuntivo",
+      "explanation": "Emotions about another's action and doubt trigger subjunctive. Dubito che dica la verità.",
+      "examples": [
+        {
+          "target": "Siamo felici che siate qui.",
+          "en": "We are happy you are here.",
+          "note": "emotion"
+        },
+        {
+          "target": "Dubito che accetti.",
+          "en": "I doubt she will accept.",
+          "note": "doubt"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after dubito che."
+      ],
+      "exercise": {
+        "question": "Choose: Teme che noi ___ in ritardo.",
+        "options": [
+          "siamo",
+          "siamo che ieri",
+          "saremo",
+          "eravamo"
+        ],
+        "answer": 0,
+        "explanation": "Siamo (subjunctive form)."
+      }
+    },
+    {
+      "id": "it-g-b2-04",
+      "title": "Congiuntivo imperfetto",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "parlassi, parlassi, parlasse, parlassimo, parlaste, parlassero; essere: fossi",
+      "explanation": "The imperfect subjunctive appears after past main verbs and in unreal conditions. Volevo che venisse.",
+      "examples": [
+        {
+          "target": "Volevo che lui restasse.",
+          "en": "I wanted him to stay.",
+          "note": "past main"
+        },
+        {
+          "target": "Se fossi in te, partirei.",
+          "en": "If I were you, I would leave.",
+          "note": "condition"
+        }
+      ],
+      "commonErrors": [
+        "Present subjunctive after past volere in careful style."
+      ],
+      "exercise": {
+        "question": "Choose: Speravo che tu ___ . (venire)",
+        "options": [
+          "venga ieri",
+          "verrai",
+          "venissi",
+          "venire"
+        ],
+        "answer": 2,
+        "explanation": "Venissi."
+      }
+    },
+    {
+      "id": "it-g-b2-05",
+      "title": "Periodo ipotetico: three types",
+      "level": "B2",
+      "category": "Conditionals",
+      "form": "realtà: se + presente/futuro; possibilità: se + cong. impf./cond.; irrealtà: se + cong. trapassato/cond. passato",
+      "explanation": "Italian hypotheticals grade from real to impossible. Se avessi studiato, avresti superato l'esame.",
+      "examples": [
+        {
+          "target": "Se piove, resto a casa.",
+          "en": "If it rains, I stay home.",
+          "note": "real"
+        },
+        {
+          "target": "Se avessi studiato, avresti passato l'esame.",
+          "en": "If you had studied, you would have passed.",
+          "note": "unreal past"
+        }
+      ],
+      "commonErrors": [
+        "Conditional in se clause."
+      ],
+      "exercise": {
+        "question": "Choose: Se lei avesse saputo, ___ venuta.",
+        "options": [
+          "fosse",
+          "sarebbe",
+          "è",
+          "sia"
+        ],
+        "answer": 1,
+        "explanation": "Sarebbe venuta."
+      }
+    },
+    {
+      "id": "it-g-b2-06",
+      "title": "Condizionale passato",
+      "level": "B2",
+      "category": "Condizionale",
+      "form": "avrei/sarei + participle",
+      "explanation": "The past conditional expresses regret, reproach and future-in-the-past. Avresti dovuto avvisarmi.",
+      "examples": [
+        {
+          "target": "Avrei voluto vederti.",
+          "en": "I would have liked to see you.",
+          "note": "regret"
+        },
+        {
+          "target": "Ha detto che sarebbe venuto.",
+          "en": "He said he would come.",
+          "note": "future in past"
+        }
+      ],
+      "commonErrors": [
+        "Present conditional for past regret."
+      ],
+      "exercise": {
+        "question": "Choose: Senza di te, ci ___ persi.",
+        "options": [
+          "saremo ieri",
+          "siamo domani",
+          "fossimo",
+          "saremmo"
+        ],
+        "answer": 3,
+        "explanation": "Ci saremmo persi."
+      }
+    },
+    {
+      "id": "it-g-b2-07",
+      "title": "Passive with venire and andare",
+      "level": "B2",
+      "category": "Voice",
+      "form": "venire + participle (process); andare + participle (must be)",
+      "explanation": "Venire passive stresses process in present/past simple tenses. Questo modulo va compilato means must be filled in.",
+      "examples": [
+        {
+          "target": "La porta viene chiusa alle otto.",
+          "en": "The door is closed at eight.",
+          "note": "process"
+        },
+        {
+          "target": "Il documento va firmato.",
+          "en": "The document must be signed.",
+          "note": "obligation"
+        }
+      ],
+      "commonErrors": [
+        "Venire passive in compound tenses."
+      ],
+      "exercise": {
+        "question": "Choose: La sala ___ pulita ogni giorno. (process)",
+        "options": [
+          "va che",
+          "viene",
+          "è stata che",
+          "venire"
+        ],
+        "answer": 1,
+        "explanation": "Viene pulita."
+      }
+    },
+    {
+      "id": "it-g-b2-08",
+      "title": "Si passivante and si impersonale",
+      "level": "B2",
+      "category": "Voice",
+      "form": "si vendono case (passive); si dice che... (impersonal)",
+      "explanation": "Si passivante makes the object the subject with plural agreement. Si impersonale means one/people in general.",
+      "examples": [
+        {
+          "target": "Qui si vendono libri usati.",
+          "en": "Used books are sold here.",
+          "note": "si passivante"
+        },
+        {
+          "target": "Si dice che pioverà.",
+          "en": "They say it will rain.",
+          "note": "impersonal"
+        }
+      ],
+      "commonErrors": [
+        "Singular verb with plural subject in si passivante."
+      ],
+      "exercise": {
+        "question": "Choose: In Italia si ___ bene. (eat)",
+        "options": [
+          "mangiano che",
+          "mangiato",
+          "mangia",
+          "mangiare"
+        ],
+        "answer": 2,
+        "explanation": "Si mangia."
+      }
+    },
+    {
+      "id": "it-g-b2-09",
+      "title": "Relative clauses: il quale, cui possessive",
+      "level": "B2",
+      "category": "Relative clauses",
+      "form": "il cui / la cui + noun = whose; il quale after prepositions",
+      "explanation": "Il cui expresses possession before a noun. Un autore i cui romanzi sono tradotti ovunque.",
+      "examples": [
+        {
+          "target": "Una casa le cui finestre guardano il mare.",
+          "en": "A house whose windows overlook the sea.",
+          "note": "le cui"
+        },
+        {
+          "target": "Il progetto al quale partecipo.",
+          "en": "The project in which I take part.",
+          "note": "al quale"
+        }
+      ],
+      "commonErrors": [
+        "Repeating di after cui."
+      ],
+      "exercise": {
+        "question": "Choose: Un film ___ finale sorprende tutti. (whose)",
+        "options": [
+          "che il",
+          "cui il che",
+          "il cui",
+          "dove il"
+        ],
+        "answer": 2,
+        "explanation": "Il cui finale."
+      }
+    },
+    {
+      "id": "it-g-b2-10",
+      "title": "Combined pronouns: full system",
+      "level": "B2",
+      "category": "Pronouns",
+      "form": "me lo, te li, gliela, ce ne, ve lo, gliene",
+      "explanation": "Combined pronouns fuse indirect/reflexive with direct or ne. Gliene parlo means I talk to him about it.",
+      "examples": [
+        {
+          "target": "Te li mando domani.",
+          "en": "I will send them to you tomorrow.",
+          "note": "te li"
+        },
+        {
+          "target": "Gliene ho parlato.",
+          "en": "I spoke to him about it.",
+          "note": "gliene"
+        }
+      ],
+      "commonErrors": [
+        "Writing combined pronouns separately."
+      ],
+      "exercise": {
+        "question": "Choose: ___ mando. (them to you, m. pl.)",
+        "options": [
+          "Ti li",
+          "Li ti",
+          "Te li",
+          "Te gli"
+        ],
+        "answer": 2,
+        "explanation": "Te li."
+      }
+    },
+    {
+      "id": "it-g-b2-11",
+      "title": "Ne and ci in idiomatic verbs",
+      "level": "B2",
+      "category": "Pronouns",
+      "form": "andarsene, farcela, entrarci, volerci, metterci",
+      "explanation": "Ci and ne form idiomatic verbs with non-literal meanings. Ce la faccio means I can manage it.",
+      "examples": [
+        {
+          "target": "Me ne vado.",
+          "en": "I am leaving.",
+          "note": "andarsene"
+        },
+        {
+          "target": "Non ce la faccio più.",
+          "en": "I cannot take it anymore.",
+          "note": "farcela"
+        }
+      ],
+      "commonErrors": [
+        "Translating ci/ne literally in idioms."
+      ],
+      "exercise": {
+        "question": "Choose: Noi ce ne ___ adesso. (leave)",
+        "options": [
+          "andiamo",
+          "siamo andato",
+          "va",
+          "andando"
+        ],
+        "answer": 0,
+        "explanation": "Ce ne andiamo."
+      }
+    },
+    {
+      "id": "it-g-b2-12",
+      "title": "Messa in rilievo: è...che",
+      "level": "B2",
+      "category": "Emphasis",
+      "form": "è + highlighted element + che; è stato Marco a...",
+      "explanation": "Cleft sentences highlight one element. È domani che partiamo stresses tomorrow.",
+      "examples": [
+        {
+          "target": "È domani che partiamo.",
+          "en": "It is tomorrow that we leave.",
+          "note": "time"
+        },
+        {
+          "target": "È stato Marco a telefonare.",
+          "en": "It was Marco who phoned.",
+          "note": "a + infinitive"
+        }
+      ],
+      "commonErrors": [
+        "Using che after highlighted subject incorrectly in a-structure."
+      ],
+      "exercise": {
+        "question": "Choose: È questo libro ___ cerco.",
+        "options": [
+          "cui",
+          "dove",
+          "che",
+          "chi"
+        ],
+        "answer": 2,
+        "explanation": "Che."
+      }
+    },
+    {
+      "id": "it-g-b2-13",
+      "title": "Concordanza dei tempi (reported past)",
+      "level": "B2",
+      "category": "Reported speech",
+      "form": "present→imperfetto, passato prossimo→trapassato, futuro→condizionale passato",
+      "explanation": "Past reporting shifts tenses back. Ha detto che sarebbe venuto renders he said he would come.",
+      "examples": [
+        {
+          "target": "Ha detto che era stanca.",
+          "en": "She said she was tired.",
+          "note": "backshift"
+        },
+        {
+          "target": "Ha promesso che avrebbe chiamato.",
+          "en": "He promised he would call.",
+          "note": "conditional past"
+        }
+      ],
+      "commonErrors": [
+        "Keeping present after ha detto."
+      ],
+      "exercise": {
+        "question": "Ha detto: « Parto. » → Ha detto che ___.",
+        "options": [
+          "parte",
+          "partirà",
+          "partiva",
+          "parta"
+        ],
+        "answer": 2,
+        "explanation": "Partiva."
+      }
+    },
+    {
+      "id": "it-g-b2-14",
+      "title": "Concession: benché, nonostante, malgrado",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "benché/sebbene + congiuntivo; nonostante/malgrado + noun or congiuntivo",
+      "explanation": "Concession admits a counter-fact. Nonostante la pioggia, siamo usciti; benché piovesse, siamo usciti.",
+      "examples": [
+        {
+          "target": "Nonostante la pioggia, siamo usciti.",
+          "en": "Despite the rain, we went out.",
+          "note": "noun"
+        },
+        {
+          "target": "Sebbene sia giovane, è esperto.",
+          "en": "Although young, he is experienced.",
+          "note": "subjunctive"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after benché."
+      ],
+      "exercise": {
+        "question": "Choose: ___ la sua età, corre veloce.",
+        "options": [
+          "Benché",
+          "Sebbene",
+          "Affinché",
+          "Nonostante"
+        ],
+        "answer": 3,
+        "explanation": "Nonostante + noun."
+      }
+    },
+    {
+      "id": "it-g-b2-15",
+      "title": "Cause: poiché, siccome, dato che",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "siccome/dato che (cause first); poiché (formal); perché (answer)",
+      "explanation": "Siccome and dato che open the sentence with a known cause. Poiché is more formal and flexible.",
+      "examples": [
+        {
+          "target": "Siccome pioveva, siamo rimasti.",
+          "en": "As it was raining, we stayed.",
+          "note": "siccome first"
+        },
+        {
+          "target": "Poiché insisti, accetto.",
+          "en": "Since you insist, I accept.",
+          "note": "poiché"
+        }
+      ],
+      "commonErrors": [
+        "Starting with perché for a known premise in formal writing."
+      ],
+      "exercise": {
+        "question": "Choose: ___ sei qui, aiutami. (since)",
+        "options": [
+          "Perché che",
+          "Quindi",
+          "Però",
+          "Siccome"
+        ],
+        "answer": 3,
+        "explanation": "Siccome."
+      }
+    },
+    {
+      "id": "it-g-b2-16",
+      "title": "Consequence: quindi, perciò, così...che",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "quindi/perciò + clause; così/tanto + adjective + che",
+      "explanation": "Consequence connectors show result. Era così stanca che si è addormentata.",
+      "examples": [
+        {
+          "target": "Ha nevicato, quindi le strade sono chiuse.",
+          "en": "It snowed, so the roads are closed.",
+          "note": "result"
+        },
+        {
+          "target": "Era tanto stanco che dormiva in piedi.",
+          "en": "He was so tired he slept standing.",
+          "note": "tanto...che"
+        }
+      ],
+      "commonErrors": [
+        "Using affinché for real result."
+      ],
+      "exercise": {
+        "question": "Choose: È tardi, ___ sbrighiamoci.",
+        "options": [
+          "benché",
+          "quindi",
+          "affinché",
+          "nonostante"
+        ],
+        "answer": 1,
+        "explanation": "Quindi."
+      }
+    },
+    {
+      "id": "it-g-b2-17",
+      "title": "Purpose: affinché / per + infinitive",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "affinché/perché + congiuntivo; per + infinitive (same subject)",
+      "explanation": "Purpose with different subjects takes subjunctive; same subject takes per plus infinitive.",
+      "examples": [
+        {
+          "target": "Parlo piano affinché tu capisca.",
+          "en": "I speak slowly so you understand.",
+          "note": "different subjects"
+        },
+        {
+          "target": "Risparmia per viaggiare.",
+          "en": "He saves in order to travel.",
+          "note": "same subject"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive with same subject after affinché."
+      ],
+      "exercise": {
+        "question": "Choose: Sussurra per non ___ il bambino.",
+        "options": [
+          "svegli",
+          "svegliata",
+          "svegliare",
+          "svegliando"
+        ],
+        "answer": 2,
+        "explanation": "Per + infinitive."
+      }
+    },
+    {
+      "id": "it-g-b2-18",
+      "title": "Opposition: mentre, invece, al contrario",
+      "level": "B2",
+      "category": "Discourse",
+      "form": "mentre (contrast/time); invece; al contrario",
+      "explanation": "Mentre contrasts two facts or marks simultaneity by context. Invece balances alternatives.",
+      "examples": [
+        {
+          "target": "Lui ama il tè, mentre lei preferisce il caffè.",
+          "en": "He likes tea, whereas she prefers coffee.",
+          "note": "contrast"
+        },
+        {
+          "target": "È caro; invece è molto resistente.",
+          "en": "It is expensive; however, it is very sturdy.",
+          "note": "invece"
+        }
+      ],
+      "commonErrors": [
+        "Confusing mentre temporal and contrastive readings."
+      ],
+      "exercise": {
+        "question": "Choose: Paolo è calmo, ___ suo fratello è nervoso.",
+        "options": [
+          "affinché",
+          "così che",
+          "perché",
+          "mentre"
+        ],
+        "answer": 3,
+        "explanation": "Mentre."
+      }
+    },
+    {
+      "id": "it-g-b2-19",
+      "title": "Nel caso in cui + congiuntivo",
+      "level": "B2",
+      "category": "Conditionals",
+      "form": "nel caso in cui + congiuntivo; in caso di + noun",
+      "explanation": "Nel caso in cui means in case and takes subjunctive, unlike French-style conditional. Prendi l'ombrello nel caso in cui piova.",
+      "examples": [
+        {
+          "target": "Segna il numero nel caso in cui tu abbia problemi.",
+          "en": "Note the number in case you have problems.",
+          "note": "precaution"
+        },
+        {
+          "target": "In caso di pioggia, restiamo.",
+          "en": "In case of rain, we stay.",
+          "note": "noun"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after nel caso in cui."
+      ],
+      "exercise": {
+        "question": "Choose: Nel caso in cui lei ___ , chiamami.",
+        "options": [
+          "chiami",
+          "chiama che",
+          "chiamare",
+          "chiamata"
+        ],
+        "answer": 0,
+        "explanation": "Chiami (subjunctive)."
+      }
+    },
+    {
+      "id": "it-g-b2-20",
+      "title": "Irregular subjunctive stems",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "andare: vada; volere: voglia; potere: possa; sapere: sappia; dare: dia; stare: stia",
+      "explanation": "Several verbs have irregular subjunctive stems to memorise. Bisogna che io vada in banca.",
+      "examples": [
+        {
+          "target": "Bisogna che io vada in banca.",
+          "en": "I must go to the bank.",
+          "note": "vada"
+        },
+        {
+          "target": "Benché vogliamo aiutare, non possiamo.",
+          "en": "Although we want to help, we cannot.",
+          "note": "vogliamo"
+        }
+      ],
+      "commonErrors": [
+        "Using indicative vado after bisogna che."
+      ],
+      "exercise": {
+        "question": "Congiuntivo of potere: che io ___",
+        "options": [
+          "posso",
+          "possa",
+          "potrò",
+          "potevo"
+        ],
+        "answer": 1,
+        "explanation": "Possa."
+      }
+    },
+    {
+      "id": "it-g-b2-21",
+      "title": "Participle agreement: advanced",
+      "level": "B2",
+      "category": "Past tenses",
+      "form": "agreement with preceding lo/la/li/le; optional with che/ne",
+      "explanation": "Agreement is obligatory with direct pronouns lo/la/li/le, common with ne. Ne ho mangiate tre.",
+      "examples": [
+        {
+          "target": "Le ho viste ieri.",
+          "en": "I saw them (f.) yesterday.",
+          "note": "obligatory"
+        },
+        {
+          "target": "Ne ho comprate due.",
+          "en": "I bought two of them (f.).",
+          "note": "ne agreement"
+        }
+      ],
+      "commonErrors": [
+        "No agreement after le."
+      ],
+      "exercise": {
+        "question": "Choose: Le mele che ho ___ erano mature.",
+        "options": [
+          "mangiate",
+          "mangiato che",
+          "mangiati",
+          "mangiare"
+        ],
+        "answer": 0,
+        "explanation": "Mangiate (agreement shown)."
+      }
+    },
+    {
+      "id": "it-g-b2-22",
+      "title": "Perfect infinitive",
+      "level": "B2",
+      "category": "Verb forms",
+      "form": "aver/essere + participle: dopo essere partito, per aver vinto",
+      "explanation": "The perfect infinitive shows completion before the main action. Grazie di essere venuto.",
+      "examples": [
+        {
+          "target": "Dopo essere tornata, ha telefonato.",
+          "en": "After coming home, she phoned.",
+          "note": "essere"
+        },
+        {
+          "target": "È punito per aver copiato.",
+          "en": "He is punished for having cheated.",
+          "note": "per aver"
+        }
+      ],
+      "commonErrors": [
+        "Simple infinitive after dopo."
+      ],
+      "exercise": {
+        "question": "Choose: Grazie di ___ venuto.",
+        "options": [
+          "aver stato che",
+          "sei",
+          "essendo che",
+          "essere"
+        ],
+        "answer": 3,
+        "explanation": "Di essere venuto."
+      }
+    },
+    {
+      "id": "it-g-b2-23",
+      "title": "Adjective position and meaning",
+      "level": "B2",
+      "category": "Adjectives",
+      "form": "un vecchio amico (long-standing) / un amico vecchio (elderly); grande, povero, certo",
+      "explanation": "Position changes meaning for several adjectives. Un pover'uomo is a poor wretch, un uomo povero is not rich.",
+      "examples": [
+        {
+          "target": "Il mio vecchio professore abita qui.",
+          "en": "My long-standing teacher lives here.",
+          "note": "before"
+        },
+        {
+          "target": "Una chiesa antica domina la piazza.",
+          "en": "An ancient church overlooks the square.",
+          "note": "after"
+        }
+      ],
+      "commonErrors": [
+        "Ignoring meaning change."
+      ],
+      "exercise": {
+        "question": "« Un certo signore » means…",
+        "options": [
+          "a certain gentleman",
+          "a sure gentleman only",
+          "a wrong gentleman",
+          "a big gentleman"
+        ],
+        "answer": 0,
+        "explanation": "Certo before noun = certain."
+      }
+    },
+    {
+      "id": "it-g-b2-24",
+      "title": "Complex prepositions",
+      "level": "B2",
+      "category": "Prepositions",
+      "form": "a causa di, grazie a, nonostante, rispetto a, quanto a",
+      "explanation": "A causa di gives negative cause, grazie a positive. Quanto a me introduces a topic shift.",
+      "examples": [
+        {
+          "target": "Grazie al tuo aiuto, ho superato l'esame.",
+          "en": "Thanks to your help, I passed the exam.",
+          "note": "positive"
+        },
+        {
+          "target": "La partita è annullata a causa della neve.",
+          "en": "The match is cancelled because of snow.",
+          "note": "negative"
+        }
+      ],
+      "commonErrors": [
+        "Grazie a for a misfortune."
+      ],
+      "exercise": {
+        "question": "Choose: ___ sciopero, i treni sono cancellati. (because of)",
+        "options": [
+          "Grazie allo",
+          "A causa dello",
+          "Quanto allo",
+          "Nonostante di"
+        ],
+        "answer": 1,
+        "explanation": "A causa dello sciopero."
+      }
+    },
+    {
+      "id": "it-g-b2-25",
+      "title": "Article omission and partitive choice",
+      "level": "B2",
+      "category": "Articles",
+      "form": "professions, in + material/place phrases, senza + noun, lists",
+      "explanation": "Articles drop in set contexts: è medico, senza zucchero, una collana d'argento. Partitive choice varies regionally.",
+      "examples": [
+        {
+          "target": "Lavora senza pausa.",
+          "en": "She works without a break.",
+          "note": "senza"
+        },
+        {
+          "target": "Una collana d'argento.",
+          "en": "A silver necklace.",
+          "note": "material"
+        }
+      ],
+      "commonErrors": [
+        "Saying *è un medico in simple statement is possible but marked."
+      ],
+      "exercise": {
+        "question": "Choose: Beve il caffè senza ___.",
+        "options": [
+          "lo zucchero che",
+          "zucchero",
+          "dello zucchero",
+          "zuccheri"
+        ],
+        "answer": 1,
+        "explanation": "Senza zucchero."
+      }
+    },
+    {
+      "id": "it-g-b2-26",
+      "title": "Nominalisation",
+      "level": "B2",
+      "category": "Style",
+      "form": "decidere → la decisione; arrivare → l'arrivo; sviluppare → lo sviluppo",
+      "explanation": "Nominalisation densifies formal style. La decisione è stata annunciata ieri.",
+      "examples": [
+        {
+          "target": "La decisione è stata annunciata ieri.",
+          "en": "The decision was announced yesterday.",
+          "note": "noun style"
+        },
+        {
+          "target": "Il suo arrivo ha sorpreso tutti.",
+          "en": "His arrival surprised everyone.",
+          "note": "arrivo"
+        }
+      ],
+      "commonErrors": [
+        "Nominal style in casual chat."
+      ],
+      "exercise": {
+        "question": "Nominalisation of sviluppare?",
+        "options": [
+          "lo sviluppo",
+          "lo sviluppa",
+          "la sviluppata",
+          "lo sviluppante"
+        ],
+        "answer": 0,
+        "explanation": "Lo sviluppo."
+      }
+    },
+    {
+      "id": "it-g-b2-27",
+      "title": "Pur + gerundio, anche se",
+      "level": "B2",
+      "category": "Concession",
+      "form": "pur + gerundio; anche se + indicativo (real) / congiuntivo in hypotheses",
+      "explanation": "Pur essendo stanco concedes with the gerund. Anche se piove states a real concession with indicative.",
+      "examples": [
+        {
+          "target": "Pur sapendo la verità, ha taciuto.",
+          "en": "Although knowing the truth, he kept silent.",
+          "note": "pur"
+        },
+        {
+          "target": "Anche se piove, usciamo.",
+          "en": "Even though it is raining, we go out.",
+          "note": "real"
+        }
+      ],
+      "commonErrors": [
+        "Subjunctive after anche se for real fact."
+      ],
+      "exercise": {
+        "question": "Choose: ___ essendo tardi, ha continuato.",
+        "options": [
+          "Anche",
+          "Pur",
+          "Benché che",
+          "Per"
+        ],
+        "answer": 1,
+        "explanation": "Pur essendo."
+      }
+    },
+    {
+      "id": "it-g-b2-28",
+      "title": "Chiunque, qualunque, ovunque + congiuntivo",
+      "level": "B2",
+      "category": "Subjunctive",
+      "form": "chiunque venga; qualunque cosa dica; ovunque vada",
+      "explanation": "Indefinite relatives meaning whoever/whatever/wherever take subjunctive. Chiunque telefoni, digli che sono fuori.",
+      "examples": [
+        {
+          "target": "Qualunque sia la tua scelta, ti sostengo.",
+          "en": "Whatever your choice, I support you.",
+          "note": "qualunque sia"
+        },
+        {
+          "target": "Ovunque vada, porta un libro.",
+          "en": "Wherever she goes, she takes a book.",
+          "note": "ovunque"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after chiunque in this sense."
+      ],
+      "exercise": {
+        "question": "Choose: Quali che ___ le tue ragioni, scrivile.",
+        "options": [
+          "sono",
+          "saranno",
+          "siano",
+          "erano"
+        ],
+        "answer": 2,
+        "explanation": "Siano."
+      }
+    },
+    {
+      "id": "it-g-b2-29",
+      "title": "Reported questions in the past",
+      "level": "B2",
+      "category": "Reported speech",
+      "form": "chiedere se/dove/che cosa + backshifted tense",
+      "explanation": "Past reporting backshifts indirect questions. Mi ha chiesto dove abitassi.",
+      "examples": [
+        {
+          "target": "Mi ha chiesto se venivo.",
+          "en": "She asked me whether I was coming.",
+          "note": "se + imperfetto"
+        },
+        {
+          "target": "Gli ho chiesto che cosa volesse.",
+          "en": "I asked him what he wanted.",
+          "note": "che cosa"
+        }
+      ],
+      "commonErrors": [
+        "Direct question word order in reporting."
+      ],
+      "exercise": {
+        "question": "Choose: Ha chiesto ___ avevo finito. (whether)",
+        "options": [
+          "è che",
+          "se",
+          "che se",
+          "cosa se"
+        ],
+        "answer": 1,
+        "explanation": "Se."
+      }
+    },
+    {
+      "id": "it-g-b2-30",
+      "title": "Fare vs lasciare + infinitive",
+      "level": "B2",
+      "category": "Structures",
+      "form": "far fare (cause); lasciar fare (allow); vedere/sentire + infinitive",
+      "explanation": "Fare causes, lasciare allows, perception verbs take infinitive with own subject. L'ho visto uscire.",
+      "examples": [
+        {
+          "target": "Lasciami parlare.",
+          "en": "Let me speak.",
+          "note": "allow"
+        },
+        {
+          "target": "L'ho sentita cantare.",
+          "en": "I heard her sing.",
+          "note": "perception"
+        }
+      ],
+      "commonErrors": [
+        "Confusing fare and lasciare meanings."
+      ],
+      "exercise": {
+        "question": "Choose: ___ parlare, per favore. (let me)",
+        "options": [
+          "Lasciami",
+          "Fammi che",
+          "Lasciare io",
+          "Fa mi che"
+        ],
+        "answer": 0,
+        "explanation": "Lasciami."
+      }
+    },
+    {
+      "id": "it-g-c1-01",
+      "title": "Passato remoto: regular recognition",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "parlai, parlò, parlarono; finii, finì, finirono; vendei/vendetti",
+      "explanation": "The passato remoto is the narrative past of literature and southern speech. At C1 recognise it in novels and history.",
+      "examples": [
+        {
+          "target": "Entrò, guardò intorno e sorrise.",
+          "en": "He entered, looked around and smiled.",
+          "note": "narrative"
+        },
+        {
+          "target": "Arrivammo al calar della notte.",
+          "en": "We arrived at nightfall.",
+          "note": "noi"
+        }
+      ],
+      "commonErrors": [
+        "Using passato remoto in northern casual conversation."
+      ],
+      "exercise": {
+        "question": "« Lei cantò » is which tense?",
+        "options": [
+          "imperfetto",
+          "futuro",
+          "passato remoto",
+          "congiuntivo"
+        ],
+        "answer": 2,
+        "explanation": "Cantò is passato remoto."
+      }
+    },
+    {
+      "id": "it-g-c1-02",
+      "title": "Passato remoto: irregular verbs",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "essere: fu; avere: ebbe; fare: fece; dire: disse; venire: venne; vedere: vide",
+      "explanation": "Common irregular verbs have distinctive remote forms. Fu, ebbe, fece and disse appear constantly in prose.",
+      "examples": [
+        {
+          "target": "Fu una lunga notte.",
+          "en": "It was a long night.",
+          "note": "essere"
+        },
+        {
+          "target": "Vennero da lontano.",
+          "en": "They came from far away.",
+          "note": "venire"
+        }
+      ],
+      "commonErrors": [
+        "Reading fu as future."
+      ],
+      "exercise": {
+        "question": "« Ebbe paura » means…",
+        "options": [
+          "He became afraid",
+          "He will fear",
+          "He would fear",
+          "He fears now"
+        ],
+        "answer": 0,
+        "explanation": "Ebbe is passato remoto of avere."
+      }
+    },
+    {
+      "id": "it-g-c1-03",
+      "title": "Trapassato remoto",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "ebbe/fu + participle: quando ebbe finito, uscì",
+      "explanation": "The trapassato remoto marks completion just before a passato remoto event, after quando or appena. It is purely literary.",
+      "examples": [
+        {
+          "target": "Appena ebbe chiuso la porta, tornò il silenzio.",
+          "en": "As soon as she had closed the door, silence returned.",
+          "note": "sequence"
+        },
+        {
+          "target": "Quando furono partiti, la casa parve vuota.",
+          "en": "When they had left, the house seemed empty.",
+          "note": "essere"
+        }
+      ],
+      "commonErrors": [
+        "Using it in speech."
+      ],
+      "exercise": {
+        "question": "Trapassato remoto of finire (lui): ___ finito",
+        "options": [
+          "aveva che",
+          "avrà",
+          "ebbe",
+          "abbia"
+        ],
+        "answer": 2,
+        "explanation": "Ebbe finito."
+      }
+    },
+    {
+      "id": "it-g-c1-04",
+      "title": "Congiuntivo trapassato",
+      "level": "C1",
+      "category": "Subjunctive",
+      "form": "avessi/fossi + participle: se avessi saputo; credevo che fosse partito",
+      "explanation": "The pluperfect subjunctive serves unreal past conditions and past subordinate clauses. Se fossi venuto, ti saresti divertito.",
+      "examples": [
+        {
+          "target": "Se avessi studiato, avresti superato l'esame.",
+          "en": "If you had studied, you would have passed.",
+          "note": "unreal past"
+        },
+        {
+          "target": "Pensavo che fosse già partita.",
+          "en": "I thought she had already left.",
+          "note": "reported"
+        }
+      ],
+      "commonErrors": [
+        "Conditional in se clause."
+      ],
+      "exercise": {
+        "question": "Choose: Se tu ___ venuto, ci saremmo divertiti.",
+        "options": [
+          "saresti",
+          "sei domani",
+          "fossi",
+          "sia"
+        ],
+        "answer": 2,
+        "explanation": "Fossi venuto."
+      }
+    },
+    {
+      "id": "it-g-c1-05",
+      "title": "Congiuntivo in relative clauses",
+      "level": "C1",
+      "category": "Subjunctive",
+      "form": "cerco qualcuno che sappia...; il primo che venga; superlative relatives",
+      "explanation": "Indefinite or desired antecedents take subjunctive in relatives. È il miglior libro che abbia letto.",
+      "examples": [
+        {
+          "target": "Cerco un assistente che parli giapponese.",
+          "en": "I am looking for an assistant who speaks Japanese.",
+          "note": "indefinite"
+        },
+        {
+          "target": "È la città più bella che io abbia visto.",
+          "en": "It is the most beautiful city I have seen.",
+          "note": "superlative"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after cerco qualcuno che."
+      ],
+      "exercise": {
+        "question": "Choose: Voglio un libro che mi ___ . (interest, hypothetical)",
+        "options": [
+          "interessa ieri",
+          "interesserà",
+          "interessato",
+          "interessi"
+        ],
+        "answer": 3,
+        "explanation": "Interessi."
+      }
+    },
+    {
+      "id": "it-g-c1-06",
+      "title": "Literary and formal negation",
+      "level": "C1",
+      "category": "Negation",
+      "form": "non...affatto, non...mica, non...punto (literary), né...né",
+      "explanation": "Formal negation is richer than non alone. Non è affatto vero; mica is colloquial-emphatic, punto literary.",
+      "examples": [
+        {
+          "target": "Non è affatto semplice.",
+          "en": "It is not simple at all.",
+          "note": "affatto"
+        },
+        {
+          "target": "Non ha né soldi né tempo.",
+          "en": "He has neither money nor time.",
+          "note": "né...né"
+        }
+      ],
+      "commonErrors": [
+        "Using mica in formal essays."
+      ],
+      "exercise": {
+        "question": "« Non è affatto vero » means…",
+        "options": [
+          "It is not true at all",
+          "It is partly true",
+          "It will be true",
+          "Is it true?"
+        ],
+        "answer": 0,
+        "explanation": "Affatto strengthens negation."
+      }
+    },
+    {
+      "id": "it-g-c1-07",
+      "title": "Congiuntivo after comparative and restrictive",
+      "level": "C1",
+      "category": "Subjunctive",
+      "form": "più di quanto credessi; per quanto ne sappia; che io sappia",
+      "explanation": "Comparative and limiting phrases can trigger subjunctive. Per quanto ne sappia io, non è vero.",
+      "examples": [
+        {
+          "target": "È più difficile di quanto pensassi.",
+          "en": "It is harder than I thought.",
+          "note": "comparison"
+        },
+        {
+          "target": "Che io sappia, non è ancora arrivato.",
+          "en": "As far as I know, he has not arrived yet.",
+          "note": "limiting"
+        }
+      ],
+      "commonErrors": [
+        "Indicative in che io sappia formula."
+      ],
+      "exercise": {
+        "question": "Choose: Per quanto ne ___ , è tutto pronto.",
+        "options": [
+          "so che ieri",
+          "sappia",
+          "saprò",
+          "saputo"
+        ],
+        "answer": 1,
+        "explanation": "Sappia."
+      }
+    },
+    {
+      "id": "it-g-c1-08",
+      "title": "Nuanced connectors: eppure, tuttavia, infatti",
+      "level": "C1",
+      "category": "Discourse",
+      "form": "eppure (and yet); tuttavia (nevertheless); infatti (indeed/in fact); anzi (rather)",
+      "explanation": "Eppure dramatises contrast, anzi corrects and strengthens. Non è debole; anzi, è fortissimo.",
+      "examples": [
+        {
+          "target": "Prometteva di venire; eppure non è mai arrivato.",
+          "en": "He promised to come; yet he never arrived.",
+          "note": "eppure"
+        },
+        {
+          "target": "Non è stanco; anzi, è pieno di energia.",
+          "en": "He is not tired; on the contrary, he is full of energy.",
+          "note": "anzi"
+        }
+      ],
+      "commonErrors": [
+        "Translating infatti as in fact in every context."
+      ],
+      "exercise": {
+        "question": "Connector correcting: « Non è caro; ___ , è economico. »",
+        "options": [
+          "anzi",
+          "quindi che",
+          "affinché",
+          "nonostante"
+        ],
+        "answer": 0,
+        "explanation": "Anzi."
+      }
+    },
+    {
+      "id": "it-g-c1-09",
+      "title": "Avere un bel + infinitive",
+      "level": "C1",
+      "category": "Concession",
+      "form": "avere un bel dire/fare = however much one says/does (in vain)",
+      "explanation": "Avere un bel plus infinitive expresses futile effort. Ha un bel gridare, nessuno sente.",
+      "examples": [
+        {
+          "target": "Ha un bel studiare, dimentica tutto.",
+          "en": "However much she studies, she forgets everything.",
+          "note": "futility"
+        },
+        {
+          "target": "Abbiamo avuto un bel insistere: ha rifiutato.",
+          "en": "We insisted in vain: he refused.",
+          "note": "past"
+        }
+      ],
+      "commonErrors": [
+        "Translating bel as beautiful here."
+      ],
+      "exercise": {
+        "question": "Choose: Hai un bel ___ , non cambierò idea.",
+        "options": [
+          "ripetuto che",
+          "ripeti",
+          "ripetendo",
+          "ripetere"
+        ],
+        "answer": 3,
+        "explanation": "Infinitive."
+      }
+    },
+    {
+      "id": "it-g-c1-10",
+      "title": "Stacked relative clauses",
+      "level": "C1",
+      "category": "Relative clauses",
+      "form": "di cui / al quale chains; clarity in long relatives",
+      "explanation": "Advanced prose chains relatives while keeping reference clear. Repeating prepositions with il quale helps.",
+      "examples": [
+        {
+          "target": "Il rapporto di cui parliamo e al quale il ministro ha accennato...",
+          "en": "The report we discuss and to which the minister alluded...",
+          "note": "chain"
+        },
+        {
+          "target": "Un'opera in cui si mescolano ironia e tenerezza.",
+          "en": "A work in which irony and tenderness mingle.",
+          "note": "inversion"
+        }
+      ],
+      "commonErrors": [
+        "Ambiguous che with two antecedents."
+      ],
+      "exercise": {
+        "question": "Clearest: « il dossier ___ mi riferisco » (a)",
+        "options": [
+          "di cui a",
+          "che a",
+          "chi",
+          "al quale"
+        ],
+        "answer": 3,
+        "explanation": "Riferirsi a → al quale."
+      }
+    },
+    {
+      "id": "it-g-c1-11",
+      "title": "Stylistic inversion",
+      "level": "C1",
+      "category": "Style",
+      "form": "Appena fu entrato che...; Forse verrà; Così finì il racconto",
+      "explanation": "Formal style fronts adverbs and inverts subject-verb order. Così si concluse la vicenda.",
+      "examples": [
+        {
+          "target": "Appena ebbe parlato, la sala applaudì.",
+          "en": "As soon as he had spoken, the hall applauded.",
+          "note": "appena"
+        },
+        {
+          "target": "Forse ha ragione lui.",
+          "en": "Perhaps he is right.",
+          "note": "forse + focus"
+        }
+      ],
+      "commonErrors": [
+        "Random inversion in neutral prose."
+      ],
+      "exercise": {
+        "question": "Choose: Così ___ il racconto.",
+        "options": [
+          "lui finì che",
+          "finire",
+          "finito",
+          "finì"
+        ],
+        "answer": 3,
+        "explanation": "Inversion after così."
+      }
+    },
+    {
+      "id": "it-g-c1-12",
+      "title": "Absolute participial clauses",
+      "level": "C1",
+      "category": "Verb forms",
+      "form": "Tramontato il sole, tornammo; Scritta la lettera, uscì",
+      "explanation": "A participle with its own subject compresses time or cause in literary narration. Finita la cena, si alzarono.",
+      "examples": [
+        {
+          "target": "Calata la notte, il paese tacque.",
+          "en": "Night having fallen, the village fell silent.",
+          "note": "absolute"
+        },
+        {
+          "target": "Fatte le valigie, partirono.",
+          "en": "Suitcases packed, they left.",
+          "note": "absolute"
+        }
+      ],
+      "commonErrors": [
+        "Dangling participles."
+      ],
+      "exercise": {
+        "question": "« Finita la cena, ... » is…",
+        "options": [
+          "a question",
+          "future passive",
+          "imperative",
+          "an absolute participial clause"
+        ],
+        "answer": 3,
+        "explanation": "Absolute clause."
+      }
+    },
+    {
+      "id": "it-g-c1-13",
+      "title": "Gerundio nuances",
+      "level": "C1",
+      "category": "Verb forms",
+      "form": "pur + gerundio; anche + gerundio; gerundio for cause/condition",
+      "explanation": "Modifiers shade the gerund: pur concedes, vedendolo capì shows cause. The subject must match.",
+      "examples": [
+        {
+          "target": "Pur ammettendo i suoi torti, non si scusò.",
+          "en": "While admitting his faults, he did not apologise.",
+          "note": "concession"
+        },
+        {
+          "target": "Vedendola, capì tutto.",
+          "en": "Seeing her, he understood everything.",
+          "note": "cause"
+        }
+      ],
+      "commonErrors": [
+        "Different subjects with gerund."
+      ],
+      "exercise": {
+        "question": "« Pur ammettendo... » signals…",
+        "options": [
+          "future plan",
+          "command",
+          "question",
+          "concession"
+        ],
+        "answer": 3,
+        "explanation": "Concession."
+      }
+    },
+    {
+      "id": "it-g-c1-14",
+      "title": "Condizionale giornalistico",
+      "level": "C1",
+      "category": "Condizionale",
+      "form": "conditional for unconfirmed reported facts",
+      "explanation": "News Italian uses conditional for unverified reports. Il sospetto sarebbe fuggito all'estero.",
+      "examples": [
+        {
+          "target": "L'accordo sarebbe firmato domani, secondo la stampa.",
+          "en": "The agreement will reportedly be signed tomorrow.",
+          "note": "unconfirmed"
+        },
+        {
+          "target": "Ci sarebbero tre feriti.",
+          "en": "There are reportedly three injured.",
+          "note": "report"
+        }
+      ],
+      "commonErrors": [
+        "Reading it as true hypothesis."
+      ],
+      "exercise": {
+        "question": "« Il ministro si dimetterebbe » in news means…",
+        "options": [
+          "certainly resigns now",
+          "reportedly may resign",
+          "resigned for sure yesterday",
+          "must resign"
+        ],
+        "answer": 1,
+        "explanation": "Journalistic conditional."
+      }
+    },
+    {
+      "id": "it-g-c1-15",
+      "title": "Futuro anteriore: supposition",
+      "level": "C1",
+      "category": "Future",
+      "form": "avrò/sarò + participle; supposition about past",
+      "explanation": "Beyond future completion, futuro anteriore guesses about the past. Avrà dimenticato l'appuntamento.",
+      "examples": [
+        {
+          "target": "Quando arriverai, avrò finito.",
+          "en": "When you arrive, I will have finished.",
+          "note": "completion"
+        },
+        {
+          "target": "Avrà perso il treno.",
+          "en": "She must have missed the train.",
+          "note": "supposition"
+        }
+      ],
+      "commonErrors": [
+        "Using it for simple future."
+      ],
+      "exercise": {
+        "question": "Choose: A mezzogiorno ___ il rapporto.",
+        "options": [
+          "finiremo ieri",
+          "abbiamo finito che",
+          "finivamo domani",
+          "avremo finito"
+        ],
+        "answer": 3,
+        "explanation": "Futuro anteriore."
+      }
+    },
+    {
+      "id": "it-g-c1-16",
+      "title": "Passato prossimo vs passato remoto",
+      "level": "C1",
+      "category": "Literary tenses",
+      "form": "remoto = detached narration; prossimo = linked to present, northern speech",
+      "explanation": "Modern novels mix both by stance; journalism and northern speech favour prossimo. Southern speech keeps remoto alive.",
+      "examples": [
+        {
+          "target": "Nacque nel 1900 e morì nel 1980.",
+          "en": "He was born in 1900 and died in 1980.",
+          "note": "historical"
+        },
+        {
+          "target": "Stamattina è partito senza una parola.",
+          "en": "This morning he left without a word.",
+          "note": "present link"
+        }
+      ],
+      "commonErrors": [
+        "Random mixing in one chain."
+      ],
+      "exercise": {
+        "question": "Literary biography most likely uses…",
+        "options": [
+          "futuro prossimo",
+          "imperativo",
+          "passato remoto",
+          "congiuntivo presente"
+        ],
+        "answer": 2,
+        "explanation": "Passato remoto."
+      }
+    },
+    {
+      "id": "it-g-c1-17",
+      "title": "Partitive with abstract nouns",
+      "level": "C1",
+      "category": "Articles",
+      "form": "del coraggio, della pazienza, dare prova di",
+      "explanation": "Abstract qualities take partitive when presented as amount. Ci vuole coraggio; ha dato prova di pazienza.",
+      "examples": [
+        {
+          "target": "Ci vuole pazienza per insegnare.",
+          "en": "Teaching takes patience.",
+          "note": "abstract"
+        },
+        {
+          "target": "Con il senno di poi, tutto si spiega.",
+          "en": "With hindsight, everything is explained.",
+          "note": "idiom"
+        }
+      ],
+      "commonErrors": [
+        "Using il coraggio for amount needed."
+      ],
+      "exercise": {
+        "question": "Choose: Questo lavoro richiede ___ rigore.",
+        "options": [
+          "del",
+          "il che",
+          "un rigori",
+          "dei"
+        ],
+        "answer": 0,
+        "explanation": "Del rigore."
+      }
+    },
+    {
+      "id": "it-g-c1-18",
+      "title": "Pronoun lo neutro and reprise",
+      "level": "C1",
+      "category": "Pronouns",
+      "form": "lo so, lo è; ne/ci reprise in formal prose",
+      "explanation": "Neutral lo stands for a clause or adjective. È pronto? — Lo è. Formal prose uses reprise for cohesion.",
+      "examples": [
+        {
+          "target": "Hai ragione, lo so.",
+          "en": "You are right, I know it.",
+          "note": "clause"
+        },
+        {
+          "target": "Stanca, lo era davvero.",
+          "en": "Tired, she truly was.",
+          "note": "adjective"
+        }
+      ],
+      "commonErrors": [
+        "Omitting lo where formal style expects it."
+      ],
+      "exercise": {
+        "question": "Choose: Lui è contento, e lei ___ anche.",
+        "options": [
+          "lo è che ieri",
+          "ne è che",
+          "ci è",
+          "lo è"
+        ],
+        "answer": 3,
+        "explanation": "Lo è."
+      }
+    },
+    {
+      "id": "it-g-c1-19",
+      "title": "Anaphora and cohesion",
+      "level": "C1",
+      "category": "Discourse",
+      "form": "quest'ultimo, tale, suddetto, pronouns to avoid repetition",
+      "explanation": "Advanced writing chains reference with quest'ultimo (the latter), tale and synonyms. Suddetto is bureaucratic.",
+      "examples": [
+        {
+          "target": "Roma e Milano si contendono il titolo; quest'ultima è cresciuta.",
+          "en": "Rome and Milan compete; the latter has grown.",
+          "note": "quest'ultima"
+        },
+        {
+          "target": "Una tale scelta richiede coraggio.",
+          "en": "Such a choice requires courage.",
+          "note": "tale"
+        }
+      ],
+      "commonErrors": [
+        "Repeating same noun every sentence."
+      ],
+      "exercise": {
+        "question": "« Quest'ultimo » refers to…",
+        "options": [
+          "the first mentioned",
+          "the speaker",
+          "the last mentioned",
+          "the future"
+        ],
+        "answer": 2,
+        "explanation": "The latter."
+      }
+    },
+    {
+      "id": "it-g-c1-20",
+      "title": "Nominal style in formal writing",
+      "level": "C1",
+      "category": "Style",
+      "form": "la messa in opera di, a causa di, in ragione di; dense noun phrases",
+      "explanation": "Administrative Italian packs verbs into noun phrases. La messa in opera del piano è iniziata.",
+      "examples": [
+        {
+          "target": "In ragione dei lavori, la strada è chiusa.",
+          "en": "Due to the works, the street is closed.",
+          "note": "formal"
+        },
+        {
+          "target": "La presa di decisione è stata rinviata.",
+          "en": "Decision-making was postponed.",
+          "note": "nominal"
+        }
+      ],
+      "commonErrors": [
+        "Nominal style in friendly messages."
+      ],
+      "exercise": {
+        "question": "Formal notice equivalent of « perché piove »?",
+        "options": [
+          "a causa della pioggia",
+          "perché pioggia",
+          "a causa piovere",
+          "grazie piovere"
+        ],
+        "answer": 0,
+        "explanation": "A causa della pioggia."
+      }
+    },
+    {
+      "id": "it-g-c1-21",
+      "title": "Word formation: prefixes and suffixes",
+      "level": "C1",
+      "category": "Vocabulary grammar",
+      "form": "ri-, dis-, in-/im-, -zione, -ità, -bile, -oso",
+      "explanation": "Affixes unlock vocabulary and signal gender: la decisione, la rapidità. Illeggibile combines in- and -bile.",
+      "examples": [
+        {
+          "target": "Questo testo è illeggibile.",
+          "en": "This text is unreadable.",
+          "note": "in- + -bile"
+        },
+        {
+          "target": "La rapidità della risposta mi ha sorpreso.",
+          "en": "The speed of the reply surprised me.",
+          "note": "-ità"
+        }
+      ],
+      "commonErrors": [
+        "Guessing -zione nouns masculine."
+      ],
+      "exercise": {
+        "question": "La ___ (from decidere) è stata presa.",
+        "options": [
+          "deciso",
+          "decidente",
+          "decide",
+          "decisione"
+        ],
+        "answer": 3,
+        "explanation": "La decisione."
+      }
+    },
+    {
+      "id": "it-g-c1-22",
+      "title": "Impersonal constructions: si tratta di",
+      "level": "C1",
+      "category": "Verbs",
+      "form": "si tratta di, conviene, occorre, importa, basta",
+      "explanation": "Impersonal constructions dominate formal argument. Si tratta di un problema di fiducia.",
+      "examples": [
+        {
+          "target": "Si tratta di un problema di fiducia.",
+          "en": "It is a matter of trust.",
+          "note": "si tratta di"
+        },
+        {
+          "target": "Conviene verificare le fonti.",
+          "en": "Sources should be checked.",
+          "note": "formal advice"
+        }
+      ],
+      "commonErrors": [
+        "Saying *io si tratta."
+      ],
+      "exercise": {
+        "question": "Choose: ___ di pazienza, prima di tutto.",
+        "options": [
+          "Io tratta",
+          "Tratta io",
+          "Si tratta",
+          "Si tratto"
+        ],
+        "answer": 2,
+        "explanation": "Si tratta di."
+      }
+    },
+    {
+      "id": "it-g-c1-23",
+      "title": "Sequence of subjunctive tenses",
+      "level": "C1",
+      "category": "Subjunctive",
+      "form": "present main → present/past subj.; past main → imperfect/pluperfect subj.",
+      "explanation": "Concordance is stricter in Italian than spoken French. Volevo che venisse; volevo che fosse venuto prima.",
+      "examples": [
+        {
+          "target": "Voglio che venga domani.",
+          "en": "I want him to come tomorrow.",
+          "note": "present main"
+        },
+        {
+          "target": "Volevo che venisse ieri.",
+          "en": "I wanted him to come yesterday.",
+          "note": "past main"
+        }
+      ],
+      "commonErrors": [
+        "Present subjunctive after past main in careful style."
+      ],
+      "exercise": {
+        "question": "Choose: Speravo che tu ___ prima. (arrive, completed)",
+        "options": [
+          "arrivi domani",
+          "arriverai",
+          "arrivare",
+          "fossi arrivato"
+        ],
+        "answer": 3,
+        "explanation": "Fossi arrivato."
+      }
+    },
+    {
+      "id": "it-g-c1-24",
+      "title": "Anche se / quand'anche hypotheses",
+      "level": "C1",
+      "category": "Conditionals",
+      "form": "anche se + indicative (real); quand'anche + subjunctive (formal even if)",
+      "explanation": "Quand'anche introduces a formal concessive hypothesis with subjunctive. Quand'anche insistesse, rifiuterei.",
+      "examples": [
+        {
+          "target": "Quand'anche fosse vero, non cambierebbe nulla.",
+          "en": "Even if it were true, it would change nothing.",
+          "note": "formal"
+        },
+        {
+          "target": "Anche se piove, la gara si farà.",
+          "en": "Even though it is raining, the race will happen.",
+          "note": "real"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after quand'anche."
+      ],
+      "exercise": {
+        "question": "Choose: Quand'anche lui ___ , resterò.",
+        "options": [
+          "viene che",
+          "venire",
+          "venisse",
+          "venuto"
+        ],
+        "answer": 2,
+        "explanation": "Venisse."
+      }
+    },
+    {
+      "id": "it-g-c1-25",
+      "title": "Detached epithet and apposition",
+      "level": "C1",
+      "category": "Style",
+      "form": "Stanca, si sedette; Maria, la direttrice, ha parlato",
+      "explanation": "Comma-set adjectives and appositions add descriptive layers with agreement. Esausti, i viaggiatori tacquero.",
+      "examples": [
+        {
+          "target": "Esausti, i viaggiatori tacquero.",
+          "en": "Exhausted, the travellers fell silent.",
+          "note": "detached"
+        },
+        {
+          "target": "Torino, antica capitale, ospita il vertice.",
+          "en": "Turin, former capital, hosts the summit.",
+          "note": "apposition"
+        }
+      ],
+      "commonErrors": [
+        "Agreement errors in detached adjectives."
+      ],
+      "exercise": {
+        "question": "Choose: ___ , ha continuato. (determined f.)",
+        "options": [
+          "Determinata",
+          "Determinato",
+          "Determinati",
+          "Determinare"
+        ],
+        "answer": 0,
+        "explanation": "Determinata."
+      }
+    },
+    {
+      "id": "it-g-c1-26",
+      "title": "Register: formale vs colloquiale",
+      "level": "C1",
+      "category": "Register",
+      "form": "formale: tuttavia, pertanto, Ella (archaic); colloquiale: però, quindi, dai",
+      "explanation": "Register signals formality across lexicon and syntax. Formal style favours subjunctive precision and richer connectors.",
+      "examples": [
+        {
+          "target": "Pertanto, la richiesta è respinta. (formale)",
+          "en": "Therefore, the request is rejected.",
+          "note": "formal"
+        },
+        {
+          "target": "Quindi niente, dai. (colloquiale)",
+          "en": "So nothing, come on.",
+          "note": "colloquial"
+        }
+      ],
+      "commonErrors": [
+        "Slang in formal letters."
+      ],
+      "exercise": {
+        "question": "« Pertanto » belongs to…",
+        "options": [
+          "slang",
+          "formal register",
+          "child speech",
+          "texting only"
+        ],
+        "answer": 1,
+        "explanation": "Formal."
+      }
+    },
+    {
+      "id": "it-g-c1-27",
+      "title": "Litotes and understatement",
+      "level": "C1",
+      "category": "Style",
+      "form": "non senza, non è falso, non scontento",
+      "explanation": "Litotes affirms by negating the opposite. Non è senza rischi means it is quite risky.",
+      "examples": [
+        {
+          "target": "Il suo aiuto non è stato inutile.",
+          "en": "His help was far from useless.",
+          "note": "litotes"
+        },
+        {
+          "target": "Non sono scontento del risultato.",
+          "en": "I am rather pleased with the result.",
+          "note": "understatement"
+        }
+      ],
+      "commonErrors": [
+        "Reading litotes literally."
+      ],
+      "exercise": {
+        "question": "« Non è senza importanza » means…",
+        "options": [
+          "It has no importance",
+          "It is forbidden",
+          "It is quite important",
+          "It is future"
+        ],
+        "answer": 2,
+        "explanation": "Affirms importance."
+      }
+    },
+    {
+      "id": "it-g-c1-28",
+      "title": "Rhetorical questions",
+      "level": "C1",
+      "category": "Style",
+      "form": "Che fare? Chi lo crederebbe? A che serve insistere?",
+      "explanation": "Rhetorical questions argue rather than ask, often with conditional. A che serve lamentarsi?",
+      "examples": [
+        {
+          "target": "A che serve lamentarsi?",
+          "en": "What is the point of complaining?",
+          "note": "rhetorical"
+        },
+        {
+          "target": "Chi avrebbe previsto un tale finale?",
+          "en": "Who could have foreseen such an end?",
+          "note": "conditional"
+        }
+      ],
+      "commonErrors": [
+        "Answering literally."
+      ],
+      "exercise": {
+        "question": "« A che serve? » expresses…",
+        "options": [
+          "futility",
+          "timetable",
+          "price",
+          "permission"
+        ],
+        "answer": 0,
+        "explanation": "Futility."
+      }
+    },
+    {
+      "id": "it-g-c1-29",
+      "title": "Incises in dialogue",
+      "level": "C1",
+      "category": "Style",
+      "form": "« Vieni, disse lei, partiamo. » inversion and punctuation",
+      "explanation": "Reporting incises invert order in literary dialogue. Punctuation carries tone.",
+      "examples": [
+        {
+          "target": "« Parto, annunciò lui, domani. »",
+          "en": "'I leave,' he announced, 'tomorrow.'",
+          "note": "incise"
+        },
+        {
+          "target": "Esitò... poi rispose.",
+          "en": "She hesitated... then answered.",
+          "note": "ellipsis"
+        }
+      ],
+      "commonErrors": [
+        "No inversion in literary incise."
+      ],
+      "exercise": {
+        "question": "Choose: « No, ___ , mai. » (disse lei)",
+        "options": [
+          "lei disse che",
+          "dicendo lei",
+          "disse lei che",
+          "disse lei"
+        ],
+        "answer": 3,
+        "explanation": "Disse lei."
+      }
+    },
+    {
+      "id": "it-g-c1-30",
+      "title": "Reflexive participle agreement (advanced)",
+      "level": "C1",
+      "category": "Past tenses",
+      "form": "si è lavata le mani / si è lavate le mani (variation); si sono guardate",
+      "explanation": "Agreement with reflexives plus a following object varies; both patterns occur, with agreement to subject common. Reciprocals agree.",
+      "examples": [
+        {
+          "target": "Si è lavata le mani.",
+          "en": "She washed her hands.",
+          "note": "subject agreement"
+        },
+        {
+          "target": "Si sono guardate a lungo.",
+          "en": "They looked at each other for a long time.",
+          "note": "reciprocal"
+        }
+      ],
+      "commonErrors": [
+        "Assuming one rigid rule for body-part objects."
+      ],
+      "exercise": {
+        "question": "Choose: Si sono ___ a lungo. (guardarsi f. pl.)",
+        "options": [
+          "guardato",
+          "guardate",
+          "guardati",
+          "guardare"
+        ],
+        "answer": 1,
+        "explanation": "Guardate."
+      }
+    },
+    {
+      "id": "it-g-c2-01",
+      "title": "Congiuntivo imperfetto: literary deployment",
+      "level": "C2",
+      "category": "Subjunctive",
+      "form": "che parlasse, che fosse, che venissero after past triggers; strict concordance",
+      "explanation": "At C2 deploy imperfect subjunctive consistently in formal and literary prose. Sequence discipline is the mark.",
+      "examples": [
+        {
+          "target": "Ordinò che si chiudessero le porte.",
+          "en": "He ordered the doors to be closed.",
+          "note": "command"
+        },
+        {
+          "target": "Benché sapesse la verità, tacque.",
+          "en": "Although she knew the truth, she kept silent.",
+          "note": "sapesse"
+        }
+      ],
+      "commonErrors": [
+        "Mixing present subjunctive after past triggers in formal prose."
+      ],
+      "exercise": {
+        "question": "Literary: Bisognava che lui ___ . (venire)",
+        "options": [
+          "venisse",
+          "venga ieri",
+          "verrà",
+          "venendo"
+        ],
+        "answer": 0,
+        "explanation": "Venisse."
+      }
+    },
+    {
+      "id": "it-g-c2-02",
+      "title": "Trapassato remoto in subordinate clauses",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "quando/appena/dopo che + trapassato remoto, passato remoto main",
+      "explanation": "The trapassato remoto tightly sequences literary events. Appena ebbe parlato, l'assemblea si sciolse.",
+      "examples": [
+        {
+          "target": "Quando ebbe finito la lettera, la rilesse.",
+          "en": "When she had finished the letter, she reread it.",
+          "note": "sequence"
+        },
+        {
+          "target": "Appena furono entrati, le luci si spensero.",
+          "en": "As soon as they had entered, the lights went out.",
+          "note": "essere"
+        }
+      ],
+      "commonErrors": [
+        "Trapassato prossimo in strict literary sequence."
+      ],
+      "exercise": {
+        "question": "Choose: Appena ___ finito, uscì.",
+        "options": [
+          "abbia",
+          "avrà che",
+          "ebbe",
+          "avesse che"
+        ],
+        "answer": 2,
+        "explanation": "Ebbe finito."
+      }
+    },
+    {
+      "id": "it-g-c2-03",
+      "title": "Passato remoto: archaic and regional forms",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "dette/diede, stette, piacque, nacque; southern living use",
+      "explanation": "Some remote forms vary or survive regionally. Recognising dette, stette and piacque aids older texts.",
+      "examples": [
+        {
+          "target": "Mi piacque subito quella città.",
+          "en": "I liked that city at once.",
+          "note": "piacere"
+        },
+        {
+          "target": "Stette in silenzio a lungo.",
+          "en": "He stayed silent for a long time.",
+          "note": "stare"
+        }
+      ],
+      "commonErrors": [
+        "Treating regional remoto as error."
+      ],
+      "exercise": {
+        "question": "« Stette » is passato remoto of…",
+        "options": [
+          "essere che",
+          "stare",
+          "stare per",
+          "stendere"
+        ],
+        "answer": 1,
+        "explanation": "Stare."
+      }
+    },
+    {
+      "id": "it-g-c2-04",
+      "title": "Congiuntivo in exclamations and wishes",
+      "level": "C2",
+      "category": "Subjunctive",
+      "form": "Magari fosse vero!; Volesse il cielo che...; Che tu sia benedetto",
+      "explanation": "Optative subjunctive expresses wishes, often with magari. Magari venisse anche lui!",
+      "examples": [
+        {
+          "target": "Magari fosse così semplice!",
+          "en": "If only it were that simple!",
+          "note": "wish"
+        },
+        {
+          "target": "Che la fortuna ti assista!",
+          "en": "May luck assist you!",
+          "note": "optative"
+        }
+      ],
+      "commonErrors": [
+        "Indicative after magari for unreal wish."
+      ],
+      "exercise": {
+        "question": "Choose: Magari lui ___ qui!",
+        "options": [
+          "è che ieri",
+          "fosse",
+          "sarà che",
+          "essere"
+        ],
+        "answer": 1,
+        "explanation": "Fosse."
+      }
+    },
+    {
+      "id": "it-g-c2-05",
+      "title": "Archaic pronouns: egli, ella, codesto",
+      "level": "C2",
+      "category": "Pronouns",
+      "form": "egli/ella (literary he/she); codesto (that near listener, Tuscan/formal); costui",
+      "explanation": "Older and formal pronouns mark register and region. Codesto survives in Tuscan and bureaucratic use.",
+      "examples": [
+        {
+          "target": "Egli tacque a lungo. (literary)",
+          "en": "He was silent for a long time.",
+          "note": "egli"
+        },
+        {
+          "target": "Codesto documento va firmato. (formal)",
+          "en": "That document (near you) must be signed.",
+          "note": "codesto"
+        }
+      ],
+      "commonErrors": [
+        "Using egli in casual speech."
+      ],
+      "exercise": {
+        "question": "« Codesto » traditionally means…",
+        "options": [
+          "that near the listener",
+          "this near me only",
+          "whoever",
+          "tomorrow"
+        ],
+        "answer": 0,
+        "explanation": "Near listener."
+      }
+    },
+    {
+      "id": "it-g-c2-06",
+      "title": "Nominal subject inversion (literary)",
+      "level": "C2",
+      "category": "Style",
+      "form": "Venne la sera; Restava una domanda; verb before heavy subject",
+      "explanation": "Literary Italian fronts the verb before a heavy noun subject for rhythm. Così cominciò il lungo viaggio.",
+      "examples": [
+        {
+          "target": "Improvvisamente apparve una figura.",
+          "en": "Suddenly a figure appeared.",
+          "note": "inversion"
+        },
+        {
+          "target": "Restava da convincere gli ultimi scettici.",
+          "en": "There remained convincing the last sceptics.",
+          "note": "restava"
+        }
+      ],
+      "commonErrors": [
+        "Inverting light pronoun subjects this way."
+      ],
+      "exercise": {
+        "question": "Choose: Allora ___ la notte. (cadde, literary)",
+        "options": [
+          "lei cadde che",
+          "cadere",
+          "caduta",
+          "cadde"
+        ],
+        "answer": 3,
+        "explanation": "Cadde."
+      }
+    },
+    {
+      "id": "it-g-c2-07",
+      "title": "Il quale as subject in legal style",
+      "level": "C2",
+      "category": "Relative clauses",
+      "form": "il quale ha dichiarato... (legal disambiguation)",
+      "explanation": "Legal Italian uses il quale as relative subject to avoid ambiguity. Everyday Italian prefers che.",
+      "examples": [
+        {
+          "target": "Il testimone, il quale ha prestato giuramento, ha dichiarato...",
+          "en": "The witness, who took the oath, stated...",
+          "note": "legal"
+        },
+        {
+          "target": "I documenti, i quali sono allegati al fascicolo...",
+          "en": "The documents, which are attached to the file...",
+          "note": "legal plural"
+        }
+      ],
+      "commonErrors": [
+        "Il quale subject in casual speech."
+      ],
+      "exercise": {
+        "question": "Legal: « l'imputato, ___ nega i fatti »",
+        "options": [
+          "di cui che",
+          "dove",
+          "cosa",
+          "il quale"
+        ],
+        "answer": 3,
+        "explanation": "Il quale."
+      }
+    },
+    {
+      "id": "it-g-c2-08",
+      "title": "Dislocation and tonic pronouns",
+      "level": "C2",
+      "category": "Pronouns",
+      "form": "Io, non ci credo; A me, mi piace (colloquial doubling); quanto a lui",
+      "explanation": "Dislocation fronts topics for contrast; pronoun doubling is colloquial but widespread. Formal writing avoids a me mi.",
+      "examples": [
+        {
+          "target": "Io, non ci credo proprio.",
+          "en": "Me, I really do not believe it.",
+          "note": "contrast"
+        },
+        {
+          "target": "Quanto a lui, ha già deciso.",
+          "en": "As for him, he has already decided.",
+          "note": "topic"
+        }
+      ],
+      "commonErrors": [
+        "A me mi in formal essays."
+      ],
+      "exercise": {
+        "question": "Choose: ___ a lei, è d'accordo. (as for)",
+        "options": [
+          "A quanto che",
+          "Per quanto di",
+          "Quanto",
+          "Quanto di"
+        ],
+        "answer": 2,
+        "explanation": "Quanto a lei."
+      }
+    },
+    {
+      "id": "it-g-c2-09",
+      "title": "Zero article in proverbs",
+      "level": "C2",
+      "category": "Articles",
+      "form": "Pietra che rotola non fa muschio; a buon intenditor poche parole",
+      "explanation": "Proverbs preserve article-less and elliptical syntax. Recognising them prevents hypercorrection.",
+      "examples": [
+        {
+          "target": "Cosa promessa, cosa dovuta.",
+          "en": "A promise is a promise.",
+          "note": "proverb"
+        },
+        {
+          "target": "A caval donato non si guarda in bocca.",
+          "en": "Do not look a gift horse in the mouth.",
+          "note": "proverb"
+        }
+      ],
+      "commonErrors": [
+        "Adding articles inside proverbs."
+      ],
+      "exercise": {
+        "question": "« A buon intenditor... » lacks articles because…",
+        "options": [
+          "mistake",
+          "future",
+          "proverbial fixed form",
+          "plural"
+        ],
+        "answer": 2,
+        "explanation": "Fixed proverb."
+      }
+    },
+    {
+      "id": "it-g-c2-10",
+      "title": "Substantivised infinitive",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "il ridere, il sapere, il divenire, sul far della sera",
+      "explanation": "Infinitives become masculine nouns naming concepts. Il divenire del paese preoccupa gli osservatori.",
+      "examples": [
+        {
+          "target": "Il sapere si condivide.",
+          "en": "Knowledge is shared.",
+          "note": "noun"
+        },
+        {
+          "target": "Sul far della sera, tornammo.",
+          "en": "Towards evening, we returned.",
+          "note": "fixed"
+        }
+      ],
+      "commonErrors": [
+        "Agreeing il ridere feminine."
+      ],
+      "exercise": {
+        "question": "Choose: ___ del bambino risuonava. (laughter)",
+        "options": [
+          "Il ridere",
+          "La ridere",
+          "Ridere la",
+          "I ridere"
+        ],
+        "answer": 0,
+        "explanation": "Il ridere."
+      }
+    },
+    {
+      "id": "it-g-c2-11",
+      "title": "Absolute participle: literary compression",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "Detto questo, uscì; Chiusa la porta, regnò il silenzio",
+      "explanation": "Terse absolute participles compress narration. Detto ciò, si alzò is a classic transition.",
+      "examples": [
+        {
+          "target": "Detto questo, passiamo all'essenziale.",
+          "en": "That said, let us move to essentials.",
+          "note": "transition"
+        },
+        {
+          "target": "Gettati i dadi, attese.",
+          "en": "The die cast, he waited.",
+          "note": "absolute"
+        }
+      ],
+      "commonErrors": [
+        "Ambiguous absolutes."
+      ],
+      "exercise": {
+        "question": "« Detto questo » functions as…",
+        "options": [
+          "a concessive transition",
+          "command",
+          "question",
+          "future"
+        ],
+        "answer": 0,
+        "explanation": "Transition."
+      }
+    },
+    {
+      "id": "it-g-c2-12",
+      "title": "Gerundio in fixed and archaic phrases",
+      "level": "C2",
+      "category": "Verb forms",
+      "form": "cammin facendo (rare); detto fatto; volente o nolente",
+      "explanation": "Fixed participial phrases preserve older syntax. Volente o nolente means willing or not.",
+      "examples": [
+        {
+          "target": "Volente o nolente, dovette accettare.",
+          "en": "Willing or not, he had to accept.",
+          "note": "fixed"
+        },
+        {
+          "target": "Detto fatto: in un'ora era pronto.",
+          "en": "No sooner said than done: in an hour it was ready.",
+          "note": "fixed"
+        }
+      ],
+      "commonErrors": [
+        "Analysing fixed phrases as normal clauses."
+      ],
+      "exercise": {
+        "question": "« Volente o nolente » means…",
+        "options": [
+          "wanting tomorrow",
+          "willing or not",
+          "do it!",
+          "having wanted"
+        ],
+        "answer": 1,
+        "explanation": "Willing or not."
+      }
+    },
+    {
+      "id": "it-g-c2-13",
+      "title": "Hypothesis with inverted conditional structures",
+      "level": "C2",
+      "category": "Conditionals",
+      "form": "Fosse venuta prima, tutto sarebbe cambiato (se omitted, literary)",
+      "explanation": "Literary Italian can omit se and front the subjunctive. Avesse parlato, lo avremmo aiutato.",
+      "examples": [
+        {
+          "target": "Fosse arrivata prima, tutto sarebbe cambiato.",
+          "en": "Had she arrived earlier, everything would have changed.",
+          "note": "se omitted"
+        },
+        {
+          "target": "Avessero insistito, avremmo ceduto.",
+          "en": "Had they insisted, we would have yielded.",
+          "note": "plural"
+        }
+      ],
+      "commonErrors": [
+        "Using this in everyday conversation."
+      ],
+      "exercise": {
+        "question": "« Avesse parlato » alone at clause start equals…",
+        "options": [
+          "parlerà",
+          "parla!",
+          "parla ora",
+          "se avesse parlato"
+        ],
+        "answer": 3,
+        "explanation": "Se omitted."
+      }
+    },
+    {
+      "id": "it-g-c2-14",
+      "title": "Futuro anteriore as narrative conjecture",
+      "level": "C2",
+      "category": "Future",
+      "form": "avrà voluto...; narrator's probable explanation",
+      "explanation": "Narrators conjecture motives with futuro anteriore. Avrà temuto di disturbare.",
+      "examples": [
+        {
+          "target": "Avrà preferito tacere.",
+          "en": "He probably preferred to stay silent.",
+          "note": "conjecture"
+        },
+        {
+          "target": "Avranno frainteso le sue parole.",
+          "en": "His words were probably misunderstood.",
+          "note": "supposition"
+        }
+      ],
+      "commonErrors": [
+        "Reading conjecture as certainty."
+      ],
+      "exercise": {
+        "question": "« Avrà dimenticato » (narrator) suggests…",
+        "options": [
+          "order",
+          "certain future",
+          "probable explanation",
+          "question"
+        ],
+        "answer": 2,
+        "explanation": "Conjecture."
+      }
+    },
+    {
+      "id": "it-g-c2-15",
+      "title": "Archaic sequence and concordance",
+      "level": "C2",
+      "category": "Literary tenses",
+      "form": "passato remoto main → congiuntivo imperfetto/trapassato subordinate",
+      "explanation": "Classical prose observes strict concordance after remote triggers. Volle che venisse e che avesse tutto preparato.",
+      "examples": [
+        {
+          "target": "Esigette che gli si obbedisse.",
+          "en": "He demanded to be obeyed.",
+          "note": "sequence"
+        },
+        {
+          "target": "Temette che fosse già partito.",
+          "en": "She feared he had already left.",
+          "note": "pluperfect subj."
+        }
+      ],
+      "commonErrors": [
+        "Modern present subjunctive in classical pastiche."
+      ],
+      "exercise": {
+        "question": "Classical: Volle che lei ___.",
+        "options": [
+          "venisse",
+          "venga domani",
+          "verrà",
+          "venire"
+        ],
+        "answer": 0,
+        "explanation": "Venisse."
+      }
+    },
+    {
+      "id": "it-g-c2-16",
+      "title": "Register shifting as stylistic tool",
+      "level": "C2",
+      "category": "Register",
+      "form": "formal narration + colloquial dialogue contrast",
+      "explanation": "Writers shift register to characterise speakers against narration. The contrast carries meaning.",
+      "examples": [
+        {
+          "target": "Rimase interdetto. « E allora? » buttò lì lei.",
+          "en": "He stood speechless. 'So what?' she tossed out.",
+          "note": "contrast"
+        },
+        {
+          "target": "Il rapporto conclude sobriamente: « Non regge. »",
+          "en": "The report concludes soberly: 'It does not hold.'",
+          "note": "mix"
+        }
+      ],
+      "commonErrors": [
+        "Unintentional clash in formal writing."
+      ],
+      "exercise": {
+        "question": "Deliberate register contrast serves…",
+        "options": [
+          "spelling",
+          "plurals",
+          "characterisation and tone",
+          "negation"
+        ],
+        "answer": 2,
+        "explanation": "Tone."
+      }
+    },
+    {
+      "id": "it-g-c2-17",
+      "title": "Slang, regionalisms and youth syntax",
+      "level": "C2",
+      "category": "Register",
+      "form": "regional lexicon, borrowed forms, che polivalente (colloquial)",
+      "explanation": "Recognising colloquial che polivalente and regionalisms aids comprehension. Production stays context-aware.",
+      "examples": [
+        {
+          "target": "Il giorno che ci siamo conosciuti... (colloquial che)",
+          "en": "The day we met...",
+          "note": "che polivalente"
+        },
+        {
+          "target": "Dai, sbrigati! (colloquial)",
+          "en": "Come on, hurry up!",
+          "note": "dai"
+        }
+      ],
+      "commonErrors": [
+        "Slang in professional correspondence."
+      ],
+      "exercise": {
+        "question": "Che polivalente is typical of…",
+        "options": [
+          "colloquial speech",
+          "legal codes",
+          "poetry only",
+          "spelling rules"
+        ],
+        "answer": 0,
+        "explanation": "Colloquial."
+      }
+    },
+    {
+      "id": "it-g-c2-18",
+      "title": "Idiomatic pronominal verbs",
+      "level": "C2",
+      "category": "Verbs",
+      "form": "prendersela, rendersene conto, aspettarsi, fare a meno di",
+      "explanation": "Pronominal idioms have non-literal meanings. Fare a meno di means do without.",
+      "examples": [
+        {
+          "target": "Mi rendo conto del mio errore.",
+          "en": "I realise my mistake.",
+          "note": "rendersi conto"
+        },
+        {
+          "target": "Faremo a meno della macchina.",
+          "en": "We will do without the car.",
+          "note": "fare a meno"
+        }
+      ],
+      "commonErrors": [
+        "Translating pronouns literally."
+      ],
+      "exercise": {
+        "question": "Choose: Si aspetta ___ risposta rapida.",
+        "options": [
+          "a una che",
+          "in una che",
+          "una",
+          "per una che"
+        ],
+        "answer": 2,
+        "explanation": "Aspettarsi una risposta."
+      }
+    },
+    {
+      "id": "it-g-c2-19",
+      "title": "Agreement by sense (syllepsis)",
+      "level": "C2",
+      "category": "Agreement",
+      "form": "la maggior parte sono venuti; una folla di gente aspettava/aspettavano",
+      "explanation": "Agreement sometimes follows meaning with collectives. Careful writers choose consistently.",
+      "examples": [
+        {
+          "target": "La maggior parte degli studenti ha superato l'esame.",
+          "en": "Most students passed the exam.",
+          "note": "collective singular verb also common"
+        },
+        {
+          "target": "Una folla di curiosi si accalcava.",
+          "en": "A crowd of onlookers pressed forward.",
+          "note": "collective"
+        }
+      ],
+      "commonErrors": [
+        "Inconsistent agreement in one sentence."
+      ],
+      "exercise": {
+        "question": "Choose: La maggior parte ___ partita. (singular agreement)",
+        "options": [
+          "sono che ieri",
+          "sia che",
+          "saranno ieri",
+          "è"
+        ],
+        "answer": 3,
+        "explanation": "È partita."
+      }
+    },
+    {
+      "id": "it-g-c2-20",
+      "title": "Compound colour adjectives",
+      "level": "C2",
+      "category": "Adjectives",
+      "form": "blu chiaro, verde scuro, grigio-blu: invariable",
+      "explanation": "Modified colour adjectives stay invariable. Scarpe rosso vivo, occhi verde scuro.",
+      "examples": [
+        {
+          "target": "Porta scarpe rosso vivo.",
+          "en": "She wears bright-red shoes.",
+          "note": "invariable"
+        },
+        {
+          "target": "Pareti grigio-blu.",
+          "en": "Grey-blue walls.",
+          "note": "compound"
+        }
+      ],
+      "commonErrors": [
+        "Pluralising: *rosse vive for shoes."
+      ],
+      "exercise": {
+        "question": "Choose: camicie ___ (light blue)",
+        "options": [
+          "azzurro chiaro",
+          "azzurre chiare",
+          "azzurro chiare",
+          "azzurre chiaro"
+        ],
+        "answer": 0,
+        "explanation": "Invariable."
+      }
+    },
+    {
+      "id": "it-g-c2-21",
+      "title": "Plural of compound nouns",
+      "level": "C2",
+      "category": "Nouns",
+      "form": "un arcobaleno/arcobaleni; un portavoce/portavoce; un capostazione/capistazione",
+      "explanation": "Compound plurals depend on element roles; verb+noun often invariable. Capostazione becomes capistazione.",
+      "examples": [
+        {
+          "target": "Arcobaleni dopo il temporale.",
+          "en": "Rainbows after the storm.",
+          "note": "regular"
+        },
+        {
+          "target": "I portavoce hanno risposto.",
+          "en": "The spokespersons answered.",
+          "note": "invariable"
+        }
+      ],
+      "commonErrors": [
+        "Pluralising every element."
+      ],
+      "exercise": {
+        "question": "Plural of un capolavoro?",
+        "options": [
+          "capi lavoro che",
+          "capolavori",
+          "capolavora",
+          "capilavori"
+        ],
+        "answer": 1,
+        "explanation": "Capolavori."
+      }
+    },
+    {
+      "id": "it-g-c2-22",
+      "title": "Nouns with variable gender/plural",
+      "level": "C2",
+      "category": "Nouns",
+      "form": "il braccio/le braccia; il dito/le dita; l'uovo/le uova",
+      "explanation": "Some body-part and common nouns have feminine plurals from Latin neuters. Le braccia, le dita, le uova.",
+      "examples": [
+        {
+          "target": "Le braccia mi fanno male.",
+          "en": "My arms hurt.",
+          "note": "feminine plural"
+        },
+        {
+          "target": "Le uova sono fresche.",
+          "en": "The eggs are fresh.",
+          "note": "uova"
+        }
+      ],
+      "commonErrors": [
+        "Saying *i bracci for arms (bracci are armrests/branches)."
+      ],
+      "exercise": {
+        "question": "Plural of il dito (fingers)?",
+        "options": [
+          "le dita",
+          "i diti che",
+          "le dite",
+          "i dita"
+        ],
+        "answer": 0,
+        "explanation": "Le dita."
+      }
+    },
+    {
+      "id": "it-g-c2-23",
+      "title": "Archaic prepositions and forms",
+      "level": "C2",
+      "category": "Prepositions",
+      "form": "in guisa di, a mo' di, lunghesso (archaic), testé",
+      "explanation": "Archaic forms survive in literature and fixed phrases. A mo' di esempio means by way of example.",
+      "examples": [
+        {
+          "target": "A mo' di conclusione, ringraziò tutti.",
+          "en": "By way of conclusion, he thanked everyone.",
+          "note": "a mo' di"
+        },
+        {
+          "target": "Testé giunto, si sedette. (literary)",
+          "en": "Just arrived, he sat down.",
+          "note": "testé"
+        }
+      ],
+      "commonErrors": [
+        "Using archaic forms productively in modern prose."
+      ],
+      "exercise": {
+        "question": "« A mo' di » means…",
+        "options": [
+          "without",
+          "by way of / as",
+          "towards tomorrow",
+          "and"
+        ],
+        "answer": 1,
+        "explanation": "By way of."
+      }
+    },
+    {
+      "id": "it-g-c2-24",
+      "title": "Archaic time adverbs",
+      "level": "C2",
+      "category": "Adverbs",
+      "form": "un tempo, oramai, testé, dianzi (literary), oggidì",
+      "explanation": "Literary time adverbs mark elevated register. Oggidì and oramai appear in formal prose.",
+      "examples": [
+        {
+          "target": "Un tempo, questo porto viveva di pesca.",
+          "en": "Once, this port lived from fishing.",
+          "note": "un tempo"
+        },
+        {
+          "target": "Oramai è tardi per cambiare.",
+          "en": "By now it is too late to change.",
+          "note": "oramai"
+        }
+      ],
+      "commonErrors": [
+        "Using dianzi for tomorrow."
+      ],
+      "exercise": {
+        "question": "« Dianzi » (literary) means…",
+        "options": [
+          "tomorrow",
+          "never",
+          "always",
+          "a short while ago"
+        ],
+        "answer": 3,
+        "explanation": "Recently."
+      }
+    },
+    {
+      "id": "it-g-c2-25",
+      "title": "Legal conjunctions: visto che, considerato che",
+      "level": "C2",
+      "category": "Discourse",
+      "form": "visto che / considerato che / atteso che + indicative (legal grounds)",
+      "explanation": "Judgments state grounds with visto che and considerato che clauses. The decision follows.",
+      "examples": [
+        {
+          "target": "Visto che il termine è scaduto, la domanda è respinta.",
+          "en": "Whereas the deadline expired, the request is rejected.",
+          "note": "legal"
+        },
+        {
+          "target": "Considerato che i fatti sono accertati, il tribunale decide.",
+          "en": "Considering the facts established, the court decides.",
+          "note": "legal"
+        }
+      ],
+      "commonErrors": [
+        "Legal conjunctions in casual speech."
+      ],
+      "exercise": {
+        "question": "Visto che in a judgment introduces…",
+        "options": [
+          "grounds",
+          "a joke",
+          "future plan",
+          "command"
+        ],
+        "answer": 0,
+        "explanation": "Grounds."
+      }
+    },
+    {
+      "id": "it-g-c2-26",
+      "title": "Periodic sentence and hypotaxis",
+      "level": "C2",
+      "category": "Style",
+      "form": "long subordination delaying main clause; agreement across distance",
+      "explanation": "Classical periods stack subordinate clauses before resolving. Controlling agreement across distance is the challenge.",
+      "examples": [
+        {
+          "target": "Quando, dopo lunghe esitazioni, finalmente si decise, tutto era cambiato.",
+          "en": "When, after long hesitation, he finally decided, everything had changed.",
+          "note": "delayed main"
+        },
+        {
+          "target": "Benché stanco, sebbene in ritardo, rilesse ogni pagina.",
+          "en": "Though tired, though late, he reread every page.",
+          "note": "stacked concession"
+        }
+      ],
+      "commonErrors": [
+        "Losing main verb."
+      ],
+      "exercise": {
+        "question": "Hypotaxis means…",
+        "options": [
+          "short fragments",
+          "only questions",
+          "rhyme",
+          "subordinate clause layering"
+        ],
+        "answer": 3,
+        "explanation": "Subordination."
+      }
+    },
+    {
+      "id": "it-g-c2-27",
+      "title": "Ellipsis, zeugma, anacoluthon",
+      "level": "C2",
+      "category": "Style",
+      "form": "ellipsis, zeugma, anacoluthon (broken construction)",
+      "explanation": "Stylistics names deliberate syntactic breaks. Controlled anacoluthon mimics speech or emotion.",
+      "examples": [
+        {
+          "target": "Lui, il mare; lei, la montagna. (ellipsis)",
+          "en": "He, the sea; she, the mountains.",
+          "note": "omitted verb"
+        },
+        {
+          "target": "Prese il cappello e la fuga. (zeugma)",
+          "en": "He took his hat and flight.",
+          "note": "zeugma"
+        }
+      ],
+      "commonErrors": [
+        "Accidental anacoluthon in essays."
+      ],
+      "exercise": {
+        "question": "Zeugma joins…",
+        "options": [
+          "two questions",
+          "one verb to unlike objects",
+          "only adjectives",
+          "past and future"
+        ],
+        "answer": 1,
+        "explanation": "Unlike objects."
+      }
+    },
+    {
+      "id": "it-g-c2-28",
+      "title": "Free indirect style",
+      "level": "C2",
+      "category": "Style",
+      "form": "narration borrowing character voice: Domani, finalmente, sarebbe partita!",
+      "explanation": "Free indirect style blends narrator and character without quotation marks. Tense and deictics signal the blend.",
+      "examples": [
+        {
+          "target": "Guardò la stazione. Domani, finalmente, sarebbe partita.",
+          "en": "She looked at the station. Tomorrow, at last, she would leave.",
+          "note": "free indirect"
+        },
+        {
+          "target": "Sorrise. Che idea assurda, davvero!",
+          "en": "He smiled. What an absurd idea, really!",
+          "note": "character voice"
+        }
+      ],
+      "commonErrors": [
+        "Confusing with direct quotation."
+      ],
+      "exercise": {
+        "question": "Free indirect style lacks…",
+        "options": [
+          "quotation marks/reporting clause",
+          "verbs",
+          "meaning",
+          "tense"
+        ],
+        "answer": 0,
+        "explanation": "No reporting frame."
+      }
+    },
+    {
+      "id": "it-g-c2-29",
+      "title": "Hyperbaton and emphatic word order",
+      "level": "C2",
+      "category": "Style",
+      "form": "Grande fu la sua sorpresa; Di questa vicenda, nulla trapelò",
+      "explanation": "Fronting complements creates emphasis and rhythm in elevated prose. The displaced element carries focus.",
+      "examples": [
+        {
+          "target": "Rari sono coloro che lo sanno.",
+          "en": "Rare are those who know it.",
+          "note": "fronted adjective"
+        },
+        {
+          "target": "Di questo segreto, nessuno parlò.",
+          "en": "Of this secret, no one spoke.",
+          "note": "fronted complement"
+        }
+      ],
+      "commonErrors": [
+        "Random order without focus."
+      ],
+      "exercise": {
+        "question": "« Rari sono coloro... » fronts…",
+        "options": [
+          "the adjective for emphasis",
+          "the question",
+          "negation only",
+          "the article"
+        ],
+        "answer": 0,
+        "explanation": "Emphatic fronting."
+      }
+    },
+    {
+      "id": "it-g-c2-30",
+      "title": "Modal nuance: dovere, potere, sapere in past",
+      "level": "C2",
+      "category": "Modality",
+      "form": "è dovuto partire (must have); avrebbe potuto; ha saputo convincere (managed)",
+      "explanation": "Past modals carry inference and achievement. Ha saputo convincere means he managed to convince.",
+      "examples": [
+        {
+          "target": "È dovuta partire presto.",
+          "en": "She must have left early.",
+          "note": "inference"
+        },
+        {
+          "target": "Ha saputo mantenere la calma.",
+          "en": "He managed to stay calm.",
+          "note": "achievement"
+        }
+      ],
+      "commonErrors": [
+        "Translating dovuto only as obligation."
+      ],
+      "exercise": {
+        "question": "« Ha saputo rispondere » implies…",
+        "options": [
+          "he will answer",
+          "answer!",
+          "he asks",
+          "he managed to answer well"
+        ],
+        "answer": 3,
+        "explanation": "Achievement."
+      }
+    }
+  ]
+}
