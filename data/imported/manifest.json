@@ -1,0 +1,669 @@
+{
+ "version": 2,
+ "updated_at": "2026-12-15",
+ "brand": "Sachin Language World",
+ "packs": {
+  "ja": {
+   "language": "ja",
+   "source": "JMdict",
+   "source_url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+   "license": "CC BY-SA 4.0",
+   "attribution": "JMdict/EDICT project, Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0; JLPT levels (unofficial estimates): Jonathan Waller, tanos.co.uk, CC BY, via open-anki-jlpt-decks (Jamie Sinclair, MIT)",
+   "version": "2026-12-15",
+   "imported_at": "2026-12-15",
+   "total": 219524,
+   "level_note": "JLPT levels are unofficial estimates from Jonathan Waller's tanos.co.uk lists (CC BY), via open-anki-jlpt-decks (MIT). Official JLPT publishes no vocabulary list.",
+   "chunks": [
+    {
+     "file": "ja-N5.json",
+     "level": "N5",
+     "count": 704,
+     "bytes": 78051
+    },
+    {
+     "file": "ja-N4.json",
+     "level": "N4",
+     "count": 652,
+     "bytes": 76057
+    },
+    {
+     "file": "ja-N3.json",
+     "level": "N3",
+     "count": 2060,
+     "bytes": 234736
+    },
+    {
+     "file": "ja-N2.json",
+     "level": "N2",
+     "count": 1691,
+     "bytes": 197944
+    },
+    {
+     "file": "ja-N1.json",
+     "level": "N1",
+     "count": 2655,
+     "bytes": 307216
+    },
+    {
+     "file": "ja-extra-1.json",
+     "level": "",
+     "count": 16470,
+     "bytes": 1799926
+    },
+    {
+     "file": "ja-extra-2.json",
+     "level": "",
+     "count": 18193,
+     "bytes": 1799957
+    },
+    {
+     "file": "ja-extra-3.json",
+     "level": "",
+     "count": 18803,
+     "bytes": 1799958
+    },
+    {
+     "file": "ja-extra-4.json",
+     "level": "",
+     "count": 18803,
+     "bytes": 1799964
+    },
+    {
+     "file": "ja-extra-5.json",
+     "level": "",
+     "count": 17211,
+     "bytes": 1799956
+    },
+    {
+     "file": "ja-extra-6.json",
+     "level": "",
+     "count": 16432,
+     "bytes": 1799946
+    },
+    {
+     "file": "ja-extra-7.json",
+     "level": "",
+     "count": 16746,
+     "bytes": 1799910
+    },
+    {
+     "file": "ja-extra-8.json",
+     "level": "",
+     "count": 17092,
+     "bytes": 1799890
+    },
+    {
+     "file": "ja-extra-9.json",
+     "level": "",
+     "count": 16466,
+     "bytes": 1799795
+    },
+    {
+     "file": "ja-extra-10.json",
+     "level": "",
+     "count": 16453,
+     "bytes": 1799935
+    },
+    {
+     "file": "ja-extra-11.json",
+     "level": "",
+     "count": 16612,
+     "bytes": 1799830
+    },
+    {
+     "file": "ja-extra-12.json",
+     "level": "",
+     "count": 16741,
+     "bytes": 1799956
+    },
+    {
+     "file": "ja-extra-13.json",
+     "level": "",
+     "count": 5740,
+     "bytes": 714941
+    }
+   ]
+  },
+  "zh": {
+   "language": "zh",
+   "source": "CC-CEDICT",
+   "source_url": "https://cc-cedict.org/",
+   "license": "CC BY-SA 4.0",
+   "attribution": "CC-CEDICT, via MDBG; HSK levels from Complete HSK Vocabulary (MIT); frequency ranking from FrequencyWords (CC BY-SA 4.0)",
+   "version": "1.0 2026-12-14T02:06:03Z",
+   "imported_at": "2026-12-15",
+   "total": 121840,
+   "level_note": "HSK levels from Complete HSK Vocabulary (MIT). HSK 7-9 is one official combined band; the 7/8/9 split here is an estimate by frequency rank.",
+   "chunks": [
+    {
+     "file": "zh-HSK1.json",
+     "level": "HSK1",
+     "count": 506,
+     "bytes": 50254
+    },
+    {
+     "file": "zh-HSK2.json",
+     "level": "HSK2",
+     "count": 750,
+     "bytes": 76464
+    },
+    {
+     "file": "zh-HSK3.json",
+     "level": "HSK3",
+     "count": 953,
+     "bytes": 98199
+    },
+    {
+     "file": "zh-HSK4.json",
+     "level": "HSK4",
+     "count": 972,
+     "bytes": 99279
+    },
+    {
+     "file": "zh-HSK5.json",
+     "level": "HSK5",
+     "count": 1059,
+     "bytes": 108096
+    },
+    {
+     "file": "zh-HSK6.json",
+     "level": "HSK6",
+     "count": 1123,
+     "bytes": 114190
+    },
+    {
+     "file": "zh-HSK7.json",
+     "level": "HSK7",
+     "count": 1869,
+     "bytes": 187024
+    },
+    {
+     "file": "zh-HSK8.json",
+     "level": "HSK8",
+     "count": 1869,
+     "bytes": 195676
+    },
+    {
+     "file": "zh-HSK9.json",
+     "level": "HSK9",
+     "count": 1868,
+     "bytes": 216694
+    },
+    {
+     "file": "zh-extra-1.json",
+     "level": "",
+     "count": 17312,
+     "bytes": 1747169
+    },
+    {
+     "file": "zh-extra-2.json",
+     "level": "",
+     "count": 15987,
+     "bytes": 1747102
+    },
+    {
+     "file": "zh-extra-3.json",
+     "level": "",
+     "count": 15432,
+     "bytes": 1747162
+    },
+    {
+     "file": "zh-extra-4.json",
+     "level": "",
+     "count": 15744,
+     "bytes": 1747212
+    },
+    {
+     "file": "zh-extra-5.json",
+     "level": "",
+     "count": 17067,
+     "bytes": 1747238
+    },
+    {
+     "file": "zh-extra-6.json",
+     "level": "",
+     "count": 12996,
+     "bytes": 1747177
+    },
+    {
+     "file": "zh-extra-7.json",
+     "level": "",
+     "count": 11634,
+     "bytes": 1747225
+    },
+    {
+     "file": "zh-extra-8.json",
+     "level": "",
+     "count": 4699,
+     "bytes": 929374
+    }
+   ],
+   "level_source": {
+    "name": "Complete HSK Vocabulary (drkameleon)",
+    "url": "https://github.com/drkameleon/complete-hsk-vocabulary",
+    "commit": "7ac65bf1a6387d35f1ade478906172a19311c7f9",
+    "license": "MIT",
+    "attribution": "HSK 3.0 level lists from Complete HSK Vocabulary by Yanis Zafirópulos (drkameleon), MIT License",
+    "note": "Levels 1-6 are the source's exclusive HSK 3.0 lists. Official HSK 7-9 is one combined band (source list 'new-7'); HSK7/HSK8/HSK9 here are an estimated split of that band into equal thirds by frequency rank, not an official division."
+   }
+  },
+  "de": {
+   "language": "de",
+   "source": "Kaikki / Wiktextract (Wiktionary)",
+   "source_url": "https://kaikki.org/dictionary/German/",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+   "version": "2026-10-30",
+   "imported_at": "2026-12-15",
+   "total": 14142,
+   "level_note": "frequency-based estimate, not official CEFR",
+   "chunks": [
+    {
+     "file": "de-A1.json",
+     "level": "A1",
+     "count": 897,
+     "bytes": 92730
+    },
+    {
+     "file": "de-A2.json",
+     "level": "A2",
+     "count": 710,
+     "bytes": 82928
+    },
+    {
+     "file": "de-B1.json",
+     "level": "B1",
+     "count": 1274,
+     "bytes": 152402
+    },
+    {
+     "file": "de-B2.json",
+     "level": "B2",
+     "count": 1117,
+     "bytes": 137593
+    },
+    {
+     "file": "de-C1.json",
+     "level": "C1",
+     "count": 1557,
+     "bytes": 193691
+    },
+    {
+     "file": "de-C2.json",
+     "level": "C2",
+     "count": 1464,
+     "bytes": 184358
+    },
+    {
+     "file": "de-extra-1.json",
+     "level": "",
+     "count": 6000,
+     "bytes": 750182
+    },
+    {
+     "file": "de-extra-2.json",
+     "level": "",
+     "count": 1123,
+     "bytes": 142981
+    }
+   ],
+   "level_method": "frequency-based estimate, not official CEFR: A1 ranks 1-1000, A2 1001-2000, B1 2001-4000, B2 4001-6000, C1 6001-9000, C2 9001-12000 (FrequencyWords 2018 rank); beyond 12000 = extra, level ''"
+  },
+  "es": {
+   "language": "es",
+   "source": "Kaikki / Wiktextract (Wiktionary)",
+   "source_url": "https://kaikki.org/dictionary/Spanish/",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+   "version": "2026-10-30",
+   "imported_at": "2026-12-15",
+   "total": 11913,
+   "level_note": "frequency-based estimate, not official CEFR",
+   "chunks": [
+    {
+     "file": "es-A1.json",
+     "level": "A1",
+     "count": 911,
+     "bytes": 92037
+    },
+    {
+     "file": "es-A2.json",
+     "level": "A2",
+     "count": 668,
+     "bytes": 73805
+    },
+    {
+     "file": "es-B1.json",
+     "level": "B1",
+     "count": 1094,
+     "bytes": 123008
+    },
+    {
+     "file": "es-B2.json",
+     "level": "B2",
+     "count": 924,
+     "bytes": 103677
+    },
+    {
+     "file": "es-C1.json",
+     "level": "C1",
+     "count": 1300,
+     "bytes": 147888
+    },
+    {
+     "file": "es-C2.json",
+     "level": "C2",
+     "count": 1236,
+     "bytes": 140949
+    },
+    {
+     "file": "es-extra-1.json",
+     "level": "",
+     "count": 5780,
+     "bytes": 653623
+    }
+   ],
+   "level_method": "frequency-based estimate, not official CEFR: A1 ranks 1-1000, A2 1001-2000, B1 2001-4000, B2 4001-6000, C1 6001-9000, C2 9001-12000 (FrequencyWords 2018 rank); beyond 12000 = extra, level ''"
+  },
+  "fr": {
+   "language": "fr",
+   "source": "Kaikki / Wiktextract (Wiktionary)",
+   "source_url": "https://kaikki.org/dictionary/French/",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+   "version": "2026-10-30",
+   "imported_at": "2026-12-15",
+   "total": 13380,
+   "level_note": "frequency-based estimate, not official CEFR",
+   "chunks": [
+    {
+     "file": "fr-A1.json",
+     "level": "A1",
+     "count": 933,
+     "bytes": 89043
+    },
+    {
+     "file": "fr-A2.json",
+     "level": "A2",
+     "count": 732,
+     "bytes": 78288
+    },
+    {
+     "file": "fr-B1.json",
+     "level": "B1",
+     "count": 1240,
+     "bytes": 136562
+    },
+    {
+     "file": "fr-B2.json",
+     "level": "B2",
+     "count": 1073,
+     "bytes": 117911
+    },
+    {
+     "file": "fr-C1.json",
+     "level": "C1",
+     "count": 1453,
+     "bytes": 161338
+    },
+    {
+     "file": "fr-C2.json",
+     "level": "C2",
+     "count": 1375,
+     "bytes": 158113
+    },
+    {
+     "file": "fr-extra-1.json",
+     "level": "",
+     "count": 6000,
+     "bytes": 679067
+    },
+    {
+     "file": "fr-extra-2.json",
+     "level": "",
+     "count": 574,
+     "bytes": 66634
+    }
+   ],
+   "level_method": "frequency-based estimate, not official CEFR: A1 ranks 1-1000, A2 1001-2000, B1 2001-4000, B2 4001-6000, C1 6001-9000, C2 9001-12000 (FrequencyWords 2018 rank); beyond 12000 = extra, level ''"
+  },
+  "it": {
+   "language": "it",
+   "source": "Kaikki / Wiktextract (Wiktionary)",
+   "source_url": "https://kaikki.org/dictionary/Italian/",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Wiktionary contributors via Wiktextract/Kaikki",
+   "version": "2026-10-30",
+   "imported_at": "2026-12-15",
+   "total": 14219,
+   "level_note": "frequency-based estimate, not official CEFR",
+   "chunks": [
+    {
+     "file": "it-A1.json",
+     "level": "A1",
+     "count": 923,
+     "bytes": 88510
+    },
+    {
+     "file": "it-A2.json",
+     "level": "A2",
+     "count": 741,
+     "bytes": 81193
+    },
+    {
+     "file": "it-B1.json",
+     "level": "B1",
+     "count": 1237,
+     "bytes": 138616
+    },
+    {
+     "file": "it-B2.json",
+     "level": "B2",
+     "count": 1081,
+     "bytes": 123322
+    },
+    {
+     "file": "it-C1.json",
+     "level": "C1",
+     "count": 1578,
+     "bytes": 179093
+    },
+    {
+     "file": "it-C2.json",
+     "level": "C2",
+     "count": 1462,
+     "bytes": 169498
+    },
+    {
+     "file": "it-extra-1.json",
+     "level": "",
+     "count": 6000,
+     "bytes": 679592
+    },
+    {
+     "file": "it-extra-2.json",
+     "level": "",
+     "count": 1197,
+     "bytes": 135636
+    }
+   ],
+   "level_method": "frequency-based estimate, not official CEFR: A1 ranks 1-1000, A2 1001-2000, B1 2001-4000, B2 4001-6000, C1 6001-9000, C2 9001-12000 (FrequencyWords 2018 rank); beyond 12000 = extra, level ''"
+  }
+ },
+ "examples": {
+  "ja": {
+   "file": "examples-ja.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 309244
+  },
+  "zh": {
+   "file": "examples-zh.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 301429
+  },
+  "de": {
+   "file": "examples-de.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 280056
+  },
+  "es": {
+   "file": "examples-es.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 311549
+  },
+  "fr": {
+   "file": "examples-fr.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 279715
+  },
+  "it": {
+   "file": "examples-it.json",
+   "count": 3000,
+   "source": "Tatoeba",
+   "license": "CC BY 2.0 FR (Tatoeba default; some records CC0 1.0, marked per entry)",
+   "bytes": 260962
+  }
+ },
+ "grammar": {
+  "ja": {
+   "file": "../grammar/ja.json",
+   "count": 200,
+   "per_level": {
+    "N5": 40,
+    "N4": 40,
+    "N3": 40,
+    "N2": 40,
+    "N1": 40
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  },
+  "zh": {
+   "file": "../grammar/zh.json",
+   "count": 393,
+   "per_level": {
+    "HSK1": 47,
+    "HSK2": 45,
+    "HSK3": 43,
+    "HSK4": 44,
+    "HSK5": 44,
+    "HSK6": 43,
+    "HSK7": 43,
+    "HSK8": 42,
+    "HSK9": 42
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  },
+  "de": {
+   "file": "../grammar/de.json",
+   "count": 180,
+   "per_level": {
+    "A1": 30,
+    "A2": 30,
+    "B1": 30,
+    "B2": 30,
+    "C1": 30,
+    "C2": 30
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  },
+  "es": {
+   "file": "../grammar/es.json",
+   "count": 180,
+   "per_level": {
+    "A1": 30,
+    "A2": 30,
+    "B1": 30,
+    "B2": 30,
+    "C1": 30,
+    "C2": 30
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  },
+  "fr": {
+   "file": "../grammar/fr.json",
+   "count": 180,
+   "per_level": {
+    "A1": 30,
+    "A2": 30,
+    "B1": 30,
+    "B2": 30,
+    "C1": 30,
+    "C2": 30
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  },
+  "it": {
+   "file": "../grammar/it.json",
+   "count": 180,
+   "per_level": {
+    "A1": 30,
+    "A2": 30,
+    "B1": 30,
+    "B2": 30,
+    "C1": 30,
+    "C2": 30
+   },
+   "source": "Sachin Language World grammar pack (original)",
+   "license": "CC BY 4.0 (project content)",
+   "ai_assisted": true,
+   "human_reviewed": false
+  }
+ },
+ "kanji": {
+  "source": "KANJIDIC2",
+  "source_url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+  "license": "CC BY-SA 4.0",
+  "attribution": "KANJIDIC2, Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0; JLPT levels (unofficial estimates): Jonathan Waller, tanos.co.uk, CC BY, via kanji-data (David Gouveia, MIT)",
+  "version": "2026-349 (2026-12-15)",
+  "imported_at": "2026-12-15",
+  "total": 13108,
+  "chunks": [
+   {
+    "file": "kanji-1.json",
+    "count": 13108,
+    "bytes": 1081001
+   }
+  ]
+ },
+ "hanzi": {
+  "source": "CC-CEDICT (character set derived)",
+  "source_url": "https://cc-cedict.org/",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Character set, readings and meanings derived from CC-CEDICT, via MDBG; HSK levels from Complete HSK Vocabulary (MIT); frequency ordering from FrequencyWords (CC BY-SA 4.0)",
+  "version": "1.0 2026-12-14T02:06:03Z",
+  "imported_at": "2026-12-15",
+  "total": 10768,
+  "chunks": [
+   {
+    "file": "hanzi-1.json",
+    "count": 10768,
+    "bytes": 611995
+   }
+  ]
+ }
+}
