@@ -1,34 +1,32 @@
-name: Deploy Sachin Language World to GitHub Pages
-
+name: Deploy Sachin Language World v4 School to Pages
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: pages
-  cancel-in-progress: false
-
+  cancel-in-progress: true
 jobs:
   deploy:
-    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-      - name: Upload repository root as the site
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - name: Unpack site
+        run: |
+          cat site.zip.part-* > site.zip
+          unzip -q site.zip -d _unpack
+          mv _unpack/sachin-language-world-v4 _site
+          ls _site | head
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
-      - name: Deploy to GitHub Pages
-        id: deployment
+          path: _site
+      - id: deployment
         uses: actions/deploy-pages@v4
